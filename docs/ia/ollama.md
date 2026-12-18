@@ -344,3 +344,6 @@ Si necesitas rapidez y facilidad, Ollama suele ser el punto de entrada adecuado.
 - [API y compatibilidad con OpenAI](https://docs.ollama.com/api/openai-compatibility)
 - [Preguntas frecuentes y privacidad](https://docs.ollama.com/faq)
 - [Proyecto llama.cpp](https://github.com/ggml-org/llama.cpp)
+
+
+Get-CimInstance Win32_VideoController | Select-Object Name, DriverVersion
