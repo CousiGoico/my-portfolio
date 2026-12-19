@@ -14,9 +14,9 @@ description: "Requerimientos técnicos Una suscripción de Azure, para ejecutar 
 ## Requerimientos técnicos
 
 - Una suscripción de Azure, para ejecutar plantillas ARM y Azure Automation.
-- PowerShell con el módulo de Azure PowerShell ([Azure PowerShell](https://learn.microsoft.com/en-us/powershell/azure/install-azure-powershell?view=azps-11.2.0&viewFallbackFrom=azps-7.3.0)
+- [PowerShell](../../otro/conceptos-tecnicos.md#powershell) con el módulo de Azure [PowerShell](../../otro/conceptos-tecnicos.md#powershell) ([Azure PowerShell](https://learn.microsoft.com/en-us/powershell/azure/install-azure-powershell?view=azps-11.2.0&viewFallbackFrom=azps-7.3.0)
   ).
-- Azure CLI para ejecutar plantillas ARM ([Azure CLI](https://docs.microsoft.com/en-us/cli/azure/)
+- Azure [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) para ejecutar plantillas ARM ([Azure CLI](https://docs.microsoft.com/en-us/cli/azure/)
   ).
 
 ## Teniendo todo como código
@@ -25,7 +25,7 @@ La causa más común de una deriva de configuración es un cambio manual. Cuando
 
 > Tip
 >
-> Declarativo e imperativo son dos enfoques principales adopatados para implementar **Infrastructure as Code (IaC)** y **Configuration as Code (Cac)**.
+> Declarativo e imperativo son dos enfoques principales adopatados para implementar **Infrastructure as Code ([IaC](../../otro/conceptos-tecnicos.md#infraestructura-como-codigo-iac))** y **Configuration as Code (Cac)**.
 
 El primer paso para hacer esto es especificando el estado deseado de la configuración e infraestructura. El estado deseado es entonces alimentado dentro de la configuración gestionada que refuerza esta configuración en tu infraestructura. Especificando solo el estado deseado es llamado un acercamiento declarativo, con el que difiere de un acercamiento imperativo, donde tu especificas todos lso pasos que necesitas ser dados.
 
@@ -35,13 +35,13 @@ Algunas de esas herramientas son a menudo capaces de comprobar el estado actual 
 >
 > Una operación es idempotete is puede ser repetida una o más veces, mientras la salida siempre sea la misma.
 
-Cuando adpotas IaC y CaC, tú puedes ir más rápido para recrear la infraestructura completa antes de desplegar una aplicación, desplegando una aplicación en una nueva infraestructura y entonces sin tener en cuenta la antigua infraestructura después cambiando al nuevo despliegue. El beneficio añadido de este enforque es que tu ahora estas garantizado que no habrá rastros de algúna configuración o binarios del despliegue previo.
+Cuando adpotas [IaC](../../otro/conceptos-tecnicos.md#infraestructura-como-codigo-iac) y CaC, tú puedes ir más rápido para recrear la infraestructura completa antes de desplegar una aplicación, desplegando una aplicación en una nueva infraestructura y entonces sin tener en cuenta la antigua infraestructura después cambiando al nuevo despliegue. El beneficio añadido de este enforque es que tu ahora estas garantizado que no habrá rastros de algúna configuración o binarios del despliegue previo.
 
-Es importante entender que eso es complementario y es usado junto a menudo. Las plantillas ARM pueden ser usadas para crear máquinas virtuales en Azure, PowerShell DSC o Ansible pueden ser usadas para configurar esas máquinas virtuales.
+Es importante entender que eso es complementario y es usado junto a menudo. Las plantillas ARM pueden ser usadas para crear máquinas virtuales en Azure, [PowerShell](../../otro/conceptos-tecnicos.md#powershell) DSC o Ansible pueden ser usadas para configurar esas máquinas virtuales.
 
 ## Trabajando con plantillas ARM
 
-Las plantillas ARM son escritas en JSON
+Las plantillas ARM son escritas en [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript)
 
 ```
         {
@@ -58,7 +58,7 @@ Las plantillas ARM son escritas en JSON
         }
 ```
 
-La propiedad **$schema** es requerido y el número de la versión depende del ambiente de despliegue y del editor JSON. La propiedad **contentVersion** especifica la versió del contenido.
+La propiedad **$schema** es requerido y el número de la versión depende del ambiente de despliegue y del editor [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript). La propiedad **contentVersion** especifica la versió del contenido.
 
 ### Parámetros
 
@@ -90,7 +90,7 @@ Otras proiedades que pueden ser especificadas:
 
 ### Parámetros de fichero
 
-Puedes hacer uso de un fichero JSON que contiene los parámetors especificandolos como valores en tu script. Una simple plantilla es acompañado por más de un parámetro de fichero, por ejemplo, uno para test y otro para producción.
+Puedes hacer uso de un fichero [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) que contiene los parámetors especificandolos como valores en tu script. Una simple plantilla es acompañado por más de un parámetro de fichero, por ejemplo, uno para test y otro para producción.
 
 ```
         {
@@ -104,7 +104,7 @@ Puedes hacer uso de un fichero JSON que contiene los parámetors especificandolo
         }
 ```
 
-Cada parámetro de fichero es un objeto JSON con las propiedades requeridas **$schema** y **contentVersion**. La tercera propiedad **parameters** es usada para especificar uno o más parámetros, especificando nombre como clave y objeto como valor.
+Cada parámetro de fichero es un objeto [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) con las propiedades requeridas **$schema** y **contentVersion**. La tercera propiedad **parameters** es usada para especificar uno o más parámetros, especificando nombre como clave y objeto como valor.
 
 Esta solución no es últil para secretos.
 
@@ -133,7 +133,7 @@ Cuando desplieguas la plantilla, este secreto es tomado desde el key vault y usa
 
 > Tip
 >
-> Algún rol que incluya permisos *Microsoft.KeyVault/vaults/deploy/action* podrá trabajarlo. Puedes crear roles personalizados que incluya esta acción.
+> Algún [rol](../../otro/conceptos-tecnicos.md#rol) que incluya permisos *Microsoft.KeyVault/vaults/deploy/action* podrá trabajarlo. Puedes crear roles personalizados que incluya esta acción.
 
 ### Variables
 
@@ -187,7 +187,7 @@ Una plantilla ARM puede contener secciones, comentarios y metadatos.
 
 > Tip
 >
-> Para desplegar plantillas con textos multilinea y comentar, usa Azure PowerShell o Azure CLI. Para CLI usa la versión 2.3.0 or posterior, y especifica el formato –handle-exteded-json.
+> Para desplegar plantillas con textos multilinea y comentar, usa Azure [PowerShell](../../otro/conceptos-tecnicos.md#powershell) o Azure [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos). Para [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) usa la versión 2.3.0 or posterior, y especifica el formato –handle-exteded-[json](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript).
 
 #### Metadata
 
@@ -212,7 +212,7 @@ Los recursos son la parte principal de la plantilla, donde todos los recursos pa
 ```
 
 - El tipo de recurso para ser creado o modificado necesita ser especificado. *resourceProvider* y el nombre del tipo de recurso que pertenece.
-- La versión del REST API para usar este recurso.
+- La versión del REST [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) para usar este recurso.
 - El nombre para el recurso: cada tipo de recurso tiene sus reglas para determinar un nombre válido.
 - Requiere una localización, debes especificar uno para cada recurso. La localización debe ser una región de Azure.
 
@@ -277,13 +277,13 @@ Otro tipo especial de recurso son las plantillas anidadas, que pueden lanzar el 
         }
 ```
 
-La localización de las plantillas y ficheros de parámetros son HTTP y HTTPS con un **Identificador uniforme de recursos - Uniform Resource Identifier (URI)**, pero tienen que ser localizaciones publicas. La plantilla URI necesita ser accedida externamente. Para ganar acceso durante el despliegue, añade token SAS a la plantilla como alternativa, una propiedad de plantilla puede ser especificada. No puedes usar ambos, parámetros en linea y un vínculo de un fichero de parámetros.
+La localización de las plantillas y ficheros de parámetros son [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto) y HTTPS con un **Identificador uniforme de recursos - Uniform Resource Identifier ([URI](../../otro/conceptos-tecnicos.md#uri-identificador-de-recurso-uniforme))**, pero tienen que ser localizaciones publicas. La plantilla [URI](../../otro/conceptos-tecnicos.md#uri-identificador-de-recurso-uniforme) necesita ser accedida externamente. Para ganar acceso durante el despliegue, añade [token](../../otro/conceptos-tecnicos.md#token) SAS a la plantilla como alternativa, una propiedad de plantilla puede ser especificada. No puedes usar ambos, parámetros en linea y un vínculo de un fichero de parámetros.
 
 ### Salidas
 
 Las claves son retornadas al llamante de la plantilla. El llamante puede usar esos valores para iniciar otra tarea o script y usar una o más de los valores creados o usarlos por la plantilla.
 
-El principal uso de esto es prevenir harcodear nombres y otros valores dinámicos, especialmente IP’s en una automatización. La sección de salida es un objeto JSON.
+El principal uso de esto es prevenir harcodear nombres y otros valores dinámicos, especialmente IP’s en una automatización. La sección de salida es un objeto [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript).
 
 ```
         {
@@ -313,7 +313,7 @@ Resultado:
 
 ## Desplegando plantillas ARM
 
-Hay cmdlet en PowerSHell y comandos de Azure CLI disponible para aplicar una plantilla ARM desde el entorno de scripting. Azure Pipelines puede ser usado para desplegar no sólo código, también plantillas ARM. Otras alternativas son Azure portal, Azure CLI, REST API, y Azure Cloud Shell o specificaciones de las plantillas ARM.
+Hay cmdlet en [PowerSHell](../../otro/conceptos-tecnicos.md#powershell) y comandos de Azure [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) disponible para aplicar una plantilla ARM desde el entorno de scripting. Azure Pipelines puede ser usado para desplegar no sólo código, también plantillas ARM. Otras alternativas son Azure portal, Azure [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos), REST [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones), y Azure [Cloud](../../otro/conceptos-tecnicos.md#cloud-computacion-en-la-nube) Shell o specificaciones de las plantillas ARM.
 
 Tienes el modo de despliegue: *Incremental* o *Complete*. En el modo incremental, todos los recursos especificados en la plantilla serán creados en Azure o sus propiedades serán modificadas si el recuroso ya existe. En el modo completo, los recursos no definidos en la plantilla ARM serán eliminados.
 
@@ -321,7 +321,7 @@ El modo por defecto es el *Incremental*.
 
 ### PowerShell
 
-Para el entorno local y testear plantillas ARM en una máquina local, PowerShell tiene un comando rápido para aplicar una plantilla ARM:
+Para el entorno local y testear plantillas ARM en una máquina local, [PowerShell](../../otro/conceptos-tecnicos.md#powershell) tiene un comando rápido para aplicar una plantilla ARM:
 
 ```
         New-AzResourceGroupDeployment -ResourceGroupName myResourceGrRoup -TemplateFile "c:\my\template.json" -TemplateParameterFile "c:\my\parameters.json"
@@ -335,7 +335,7 @@ El comando desplegará y aplicará el fichero de parémtros en el grupo de recur
 
 ### Azure CLI
 
-El beneficio de CLI es que es para todas las plataformas y corre en Windows, macOS y Linux.
+El beneficio de [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) es que es para todas las plataformas y corre en Windows, macOS y Linux.
 
 ```
         az group deployment create -resource-group myResourceGroup -template-file "c:\my\template.json" -parameters "c:\my\parameters.json"
@@ -353,19 +353,19 @@ El primer despliegue que crearás para crear toda la infraestructura que necesit
 
 ### ARM REST API
 
-ARM provee una API REST para desplegar y gestionar infraestructura para Azure.
+ARM provee una [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) REST para desplegar y gestionar infraestructura para Azure.
 
 ```
     GET https://management.azure.com/subscriptions/{subscriptionId}/resources?api-version-2021-04-01
 ```
 
-Puedes usar ARMClient, una línea de comandos para enviar llamadas HTTP a la nueva REST API:
+Puedes usar ARMClient, una línea de comandos para enviar llamadas [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto) a la nueva REST [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones):
 
 ```
     armclient GET /subscriptions/{subscriptionId}/resources?api-version=2021-04-01
 ```
 
-El comando precedido obtiene una lista de recursos de la suscripción. ARM client no es una herramienta oficial de Microsoft. Es un proyecto OOSS que es mantenido en GitHub.
+El comando precedido obtiene una lista de recursos de la suscripción. ARM client no es una herramienta oficial de Microsoft. Es un proyecto OOSS que es mantenido en [GitHub](../../otro/conceptos-tecnicos.md#github).
 
 Puedes usar el comando az rest para eejcutar esos comandos.
 
@@ -375,7 +375,7 @@ Puedes usar el comando az rest para eejcutar esos comandos.
 
 ### Azure Cloud Shell
 
-Azure Cloud Shell provee un Bash y PowerShell experiencia para gestionar y desplegar recursos de Azure.
+Azure [Cloud](../../otro/conceptos-tecnicos.md#cloud-computacion-en-la-nube) Shell provee un Bash y [PowerShell](../../otro/conceptos-tecnicos.md#powershell) experiencia para gestionar y desplegar recursos de Azure.
 
 ```
     az deployment group create --resource-group testrg --name rollout01 --template-uri https://myresource/azuredeploy.json --parameters @myparameters.json
@@ -394,11 +394,11 @@ Generará una plantilla ARM del estado actual del grupo de recursos. No todos lo
 
 #### Usando Resource Explorer
 
-Para recueprar el JSON de un recurso, puedes usar Resource Explorer. La opción Resource Explorer tiene dos paneles, uno a la izquierda en el que puedes navegar por las subscripciones, grupos de recursos y por sus recursos. Por cada recurso seleccionado, el JSON aparecerá a la derecha. Este JSON puede ser usado en el array de recursos de na plantilla ARM exceptuando el elemento ID.
+Para recueprar el [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) de un recurso, puedes usar Resource Explorer. La opción Resource Explorer tiene dos paneles, uno a la izquierda en el que puedes navegar por las subscripciones, grupos de recursos y por sus recursos. Por cada recurso seleccionado, el [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) aparecerá a la derecha. Este [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) puede ser usado en el array de recursos de na plantilla ARM exceptuando el elemento ID.
 
 > Important
 >
-> La salida JSON y la plantilla del recurso pueden variar.
+> La salida [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) y la plantilla del recurso pueden variar.
 
 #### Plantillas a nivel suscripción
 
@@ -439,15 +439,15 @@ Claves diferentes entre Blueprints y plantilla ARM:
 - Es posible marcar la asignación como bloqueada. Todos los recursos deslegados mediante blueprint no puede ser eliminado o editado a lo largo que el blueprint es aplicado.
 - HAy alguna construcción en blueprints disponible que puede ser usado para implementar controles desde el conoceimiento como ISO, NIST o HIPAA.
 
-USando blueprints puedes instalar roles RBAC, plantillas ARM, y politicas de azure todo como uno y asignado para un cierto ámbito. Eliminando la asignación eliminas o remueves los recursos, de este modo esto se convierte en tedioso, y Azure DevOps no tiene tareas o automatización para gestionar blueprints en escala.
+USando blueprints puedes instalar roles RBAC, plantillas ARM, y politicas de azure todo como uno y asignado para un cierto ámbito. Eliminando la asignación eliminas o remueves los recursos, de este modo esto se convierte en tedioso, y Azure [DevOps](../../otro/conceptos-tecnicos.md#devops) no tiene tareas o automatización para gestionar blueprints en escala.
 
 #### Bicep
 
 Es un lenguaje específico de dominio **(DSL - Domain-Specic Language)** que permite el despliegue declarativo de recursos de Azure.
 
-Bicep provee todos los tipos de recursos y versiones de API. Provee una mejor experiencia de autoridad, soporttipos seguros y sintaxis simple declaraitiva. Los ficheros Bicep son idempotentes, y un fichero representa el estado deseado. Usa ese fichero para repetidamente desplegar tu infraestructura de una manera constante.
+Bicep provee todos los tipos de recursos y versiones de [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones). Provee una mejor experiencia de autoridad, soporttipos seguros y sintaxis simple declaraitiva. Los ficheros Bicep son idempotentes, y un fichero representa el estado deseado. Usa ese fichero para repetidamente desplegar tu infraestructura de una manera constante.
 
-Bicep es una abastracción transparente sobre las plantillas ARM en JSON y soporte capcidadees de las plantillas JSON. El CLI de Bicep convierte a los ficheros Bicep en plantillas ARM. <https://aka.ms/bicepdemo>
+Bicep es una abastracción transparente sobre las plantillas ARM en [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) y soporte capcidadees de las plantillas [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript). El [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) de Bicep convierte a los ficheros Bicep en plantillas ARM. <https://aka.ms/bicepdemo>
 
 ```
         az bicep decompile --file deployment.json
@@ -465,7 +465,7 @@ Esos recursos son compartidos a nivel de la cuenta de automatización y por ello
 
 La primera construcción es ejecutar como cuenta (Run As account). Esta cuenta es un servicio principal que será creada en AAD que la suscripción de Azure contiene la cuenta de automatización asociada. Las credenciales para autenticarse como este servicio principal son almacenadas de forma segura con la cuenta de automatización. Manuales pueden ahora ser configuradas para ejecutar usando esta cuenta. Puede ser automaticamente creada cuando creas la cuenta de automatización.
 
-Ejecutar como cuenta se mantiene para la actual y nuevas cuentas de Automatización. Ha sido reemplazado con identidades gestionadas. Las identidades gestionadas es una manera de autenticación recomendada en tus manuales y la autenticación por defecto para tu cuenta de automatización. Las credenciales no son salvadas, la identidad gestionada es más segura y fácil de usar. Debes chambiarlo para usar para usar identidades gestionadas.
+Ejecutar como cuenta se mantiene para la actual y nuevas cuentas de Automatización. Ha sido reemplazado con identidades gestionadas. Las identidades gestionadas es una manera de [autenticación](../../otro/conceptos-tecnicos.md#autenticacion) recomendada en tus manuales y la [autenticación](../../otro/conceptos-tecnicos.md#autenticacion) por defecto para tu cuenta de automatización. Las credenciales no son salvadas, la identidad gestionada es más segura y fácil de usar. Debes chambiarlo para usar para usar identidades gestionadas.
 
 ##### Horarios
 
@@ -473,9 +473,9 @@ Una manera común de automatizar flujos de trabajo es programandolos para ejecut
 
 ##### Módulos
 
-Los manuales son escritos en PowerSHell o Pythno. PowerShell tiene modulos con funcioanlidades predefinidas que pueden ser usadas. Sólo los módulos que tienen que ser subidos a la sección de módulosp ara ser usados. Fijar la versión del módulo a usar garantiza mantener trabajando y no romper en caso de actualizacaciones.
+Los manuales son escritos en [PowerSHell](../../otro/conceptos-tecnicos.md#powershell) o Pythno. [PowerShell](../../otro/conceptos-tecnicos.md#powershell) tiene modulos con funcioanlidades predefinidas que pueden ser usadas. Sólo los módulos que tienen que ser subidos a la sección de módulosp ara ser usados. Fijar la versión del módulo a usar garantiza mantener trabajando y no romper en caso de actualizacaciones.
 
-Los módulos de PowerShell interactuan con Azure siendo por defecto installado en cada cuenta de automatización. Más módulos puedes ser añadidos, y módulos existentes pueden ser mejorados o eliminados por el administador.
+Los módulos de [PowerShell](../../otro/conceptos-tecnicos.md#powershell) interactuan con Azure siendo por defecto installado en cada cuenta de automatización. Más módulos puedes ser añadidos, y módulos existentes pueden ser mejorados o eliminados por el administador.
 
 ##### Variables
 
@@ -497,7 +497,7 @@ Puede tener consecuencias no esperadas. Si una variable que es usada en multiple
 
 ##### Credenciales
 
-Un tipo especial de variable es la credencial. Las credenciales contienen un nombre de usuario y una constraseña. Son tratados como secretos. Esto significa que ellos no aparecerán en logs y que tienen que ser recuperados usando una sintaxis específica de PowerShell.
+Un tipo especial de variable es la credencial. Las credenciales contienen un nombre de usuario y una constraseña. Son tratados como secretos. Esto significa que ellos no aparecerán en logs y que tienen que ser recuperados usando una sintaxis específica de [PowerShell](../../otro/conceptos-tecnicos.md#powershell).
 
 ```
         $myCredential = Get-AutomationPSCredential -Name 'MyCredential'
@@ -515,17 +515,17 @@ Para conectar con uno o más servicios externos desde un manual. Las cuentas de 
 
 ##### Manuales
 
-Azure automatización soporte un nnumero de tipos de manuales: PowerShell, Python 2 y gráfico. Manaules gráficos permiten componer un manual desde todos los módulos de PowerShell subidos, activos, y manuales existentes usando arrastrar y soltar.
+Azure automatización soporte un nnumero de tipos de manuales: [PowerShell](../../otro/conceptos-tecnicos.md#powershell), [Python](../../otro/conceptos-tecnicos.md#python) 2 y gráfico. Manaules gráficos permiten componer un manual desde todos los módulos de [PowerShell](../../otro/conceptos-tecnicos.md#powershell) subidos, activos, y manuales existentes usando arrastrar y soltar.
 
-El flujo de trabajo de PowerShell y el flujo de trabajo de gráfico son tipos disponibles. La diferencia entre manuales y manuales de flujos de trabajo es que estos últimos soportan paralelismo. Los flujos de trabajo de PowerShell soporta el uso de puntos de control.
+El flujo de trabajo de [PowerShell](../../otro/conceptos-tecnicos.md#powershell) y el flujo de trabajo de gráfico son tipos disponibles. La diferencia entre manuales y manuales de flujos de trabajo es que estos últimos soportan paralelismo. Los flujos de trabajo de [PowerShell](../../otro/conceptos-tecnicos.md#powershell) soporta el uso de puntos de control.
 
 ###### Ejecución de manuales
 
-- **Manualmente**: los manuales pueden ser ejecutados abriendolos desde el portal de Azure y presionando Inicio. También esta disponibel usando PowerShell o Azure CLI.
-- **Adjuntando a webhook**: una vez el manual haya es publicado, uno o más manuales pueden ser generados para ejecutar el manual. Puede ser hablitado o deshabilitado o obteniendo una fecha de expiración. Permiten a un nuevo webhook ser generado para cada usuario. En el futuro, el acceso debe no ser acordado por un usuario particular.
+- **Manualmente**: los manuales pueden ser ejecutados abriendolos desde el portal de Azure y presionando Inicio. También esta disponibel usando [PowerShell](../../otro/conceptos-tecnicos.md#powershell) o Azure [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos).
+- **Adjuntando a [webhook](../../otro/conceptos-tecnicos.md#webhook)**: una vez el manual haya es publicado, uno o más manuales pueden ser generados para ejecutar el manual. Puede ser hablitado o deshabilitado o obteniendo una fecha de expiración. Permiten a un nuevo [webhook](../../otro/conceptos-tecnicos.md#webhook) ser generado para cada usuario. En el futuro, el acceso debe no ser acordado por un usuario particular.
 - **En un horario**: puede ser adjuntado para uno o más de los compartidos horarios.
 
-Cuando ejecutas un manual desde un webhook o en un horario, la opción para ejecutarlo manualmente estará disponible.
+Cuando ejecutas un manual desde un [webhook](../../otro/conceptos-tecnicos.md#webhook) o en un horario, la opción para ejecutarlo manualmente estará disponible.
 
 ##### Jobs
 
@@ -543,7 +543,7 @@ Antes que ejecutes un nuevo manual que has creado o importado, debes publicarlo 
 
 Es una noción para espeicificar la configuración de los servidores. Esta configuración es almacenada en un servidor externo, donde puede ser accedido por uno o más máquinas virtuales. Esas máquinas virtuales son conifguradas para comprobar ese servidor en un intervalo especifico para la última configuración DSC y actualizar ellos mismos para completar con su configuración.
 
-PowerShell DSC es una extensión de la especificación del lenguaje PowerShell que es usada para escribir los estados deseados de configuraciones. Habilita los estados deseados en uno o más nodos para ser espeficiados. Un nodo especificado con servidor, o conjunto de servidores es para ser configurado. La configuración para un nodo es escrito en el formulario para uno o más recursos.
+[PowerShell](../../otro/conceptos-tecnicos.md#powershell) DSC es una extensión de la especificación del lenguaje [PowerShell](../../otro/conceptos-tecnicos.md#powershell) que es usada para escribir los estados deseados de configuraciones. Habilita los estados deseados en uno o más nodos para ser espeficiados. Un nodo especificado con servidor, o conjunto de servidores es para ser configurado. La configuración para un nodo es escrito en el formulario para uno o más recursos.
 
 ```
         configuration serverFarmConfig {
@@ -562,11 +562,11 @@ PowerShell DSC es una extensión de la especificación del lenguaje PowerShell q
         }
 ```
 
-La primera, del tipo *WindowsFeature*, con el nombre **Internet Inofrmation Services (IIS)**, asegura que IIS es instalado conjuntamente con todas sus subcarácteristicas. El segundo recurso, de tipo *File*, asegura que el directorio *c:\logs* existe. El tipo de recurso de *IIS* y *File* and alguno más son construidos dentro de la especificación PowerShell DSC.
+La primera, del tipo *WindowsFeature*, con el nombre **Internet Inofrmation Services (IIS)**, asegura que IIS es instalado conjuntamente con todas sus subcarácteristicas. El segundo recurso, de tipo *File*, asegura que el directorio *c:\logs* existe. El tipo de recurso de *IIS* y *File* and alguno más son construidos dentro de la especificación [PowerShell](../../otro/conceptos-tecnicos.md#powershell) DSC.
 
 ##### Compilando y aplicando PowerShell DSC
 
-Los ficheros PowerShell DSC son guardados en texto plano, a menudo en ficheros *.ps1*. Pueden ser compilados dentro de ficheros **Managed Object Format (MOF)**. Pueden ser puestos para uno o más servidores para modificar el estado del servidor para el estado descrito en el fichero MOF. Esto es llamado **push mode**.
+Los ficheros [PowerShell](../../otro/conceptos-tecnicos.md#powershell) DSC son guardados en texto plano, a menudo en ficheros *.ps1*. Pueden ser compilados dentro de ficheros **Managed Object Format (MOF)**. Pueden ser puestos para uno o más servidores para modificar el estado del servidor para el estado descrito en el fichero MOF. Esto es llamado **push mode**.
 
 Otra manera de desplegar ficheros MOF es almacenandolos en un servidor central, con el que es llamado **pull server**. El pull server tiene un registro completo de todas las configuraciones y definiciones de nodos con esas configuraciones.
 
@@ -574,7 +574,7 @@ Una vez que el pull server es levantado y ejecutado, servidores individuale son 
 
 ##### Usando PowerShell DSC con Azure Automatización
 
-Azure automatización tiene capacidades compilar para PowerShell DSC y puede rellenar el role del pull server para una o más máquinas virtuales.
+Azure automatización tiene capacidades compilar para [PowerShell](../../otro/conceptos-tecnicos.md#powershell) DSC y puede rellenar el role del pull server para una o más máquinas virtuales.
 
 Para iniciar usando la compilación de las capacidades, sube uno o más ifcheros de configuración a al cuenta de automatización.
 
@@ -588,17 +588,17 @@ Para iniciar usando la compilación de las capacidades, sube uno o más ifcheros
 8. La configuración local gestionada en esa máquina será configurada para refrescar la configuración de intervalos fijados.
 9. Cuando sea la configuración es refrescada, será reaplicada al servidor.
 
-Azure automatización hablita usuarios para gestionar las máquinas virtuales. Cuando trabajas con ofertas PaaS, esto no puede ser hecho usando tecnicas como PowerShell DSC; otras técnicas deben de usarse para gestionar los ajustes de la aplicación.
+Azure automatización hablita usuarios para gestionar las máquinas virtuales. Cuando trabajas con ofertas PaaS, esto no puede ser hecho usando tecnicas como [PowerShell](../../otro/conceptos-tecnicos.md#powershell) DSC; otras técnicas deben de usarse para gestionar los ajustes de la aplicación.
 
 #### Gestionando los ajustes de la aplicación
 
-Otra parte de la infraestructura es la configuración de la aplicación. Un número de enfoques para almacenar y cargar la configuración de la aplicación para un Azure App Service.
+Otra parte de la infraestructura es la configuración de la aplicación. Un número de enfoques para almacenar y cargar la configuración de la aplicación para un Azure [App Service](../../otro/conceptos-tecnicos.md#app-service).
 
 - Almacenando la configuración en un App Settings.
 - Usando una combinación de identidades gestionadas y key vault.
 - Usando el servicio Azure App Configuration.
 
-La desventaja del primer enfoque es que la configuración de la aplicaciónp uede ser leída poralgún usuario quien tiene acceso administrativo (lectura) para el App service que es configurado.
+La desventaja del primer enfoque es que la configuración de la aplicaciónp uede ser leída poralgún usuario quien tiene acceso administrativo (lectura) para el [App service](../../otro/conceptos-tecnicos.md#app-service) que es configurado.
 
 #### Ajustes Azure App Service desde una plantilla ARM
 
@@ -621,9 +621,9 @@ Los adjustes son un recurso dentro de la plantilla ARM. Esto debe ser especifica
 
 El uso de la fucnión *listKeys* es especialmente usado en estos escenarios. Esto permite directamente copiar los secretos desde un servicio soportado a los ajustes de la aplicación sin almacenarlos en una solución intermedia. Para secretos que no vuelven desde fuentes Azure, los parámetros de la plantilla deben ser usados.
 
-La configuración especifica en la plantilla ARM corresponde para la configuración e un appservice. Sobreescriben los ajustes de los ficheros *appserttings.json* o *appsettings.config*. Actualizando automáticamente la configuración recargas la aplicación.
+La configuración especifica en la plantilla ARM corresponde para la configuración e un appservice. Sobreescriben los ajustes de los ficheros *appserttings.[json](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript)* o *appsettings.config*. Actualizando automáticamente la configuración recargas la aplicación.
 
-Algún usuario con acceso de lectura al app service puede recuperar todos los secretos de esta manera.
+Algún usuario con acceso de lectura al [app service](../../otro/conceptos-tecnicos.md#app-service) puede recuperar todos los secretos de esta manera.
 
 ##### Cargando ajustes en tiempo de ejecución desde un key vault
 
@@ -635,7 +635,7 @@ La aplicación primero tiene habilitado la autencicación mediante AAD. Esto pue
 >
 > El problema de securizar secretos almacenados pero obteniendo otros secretos en retorno para acceder a aellos es a menudo referidos como el problma de las *turtles all the way down*.
 
-Con las identidades gestionadas de azure habilitadas en el app service, Azure automaticamente genera un servicio principal con un nombre de usuario y contraseña quno son recuperables. Sólo en tiempo de ejecución, usando un código especifico, puede una aplicación autenticarse como principal. Azure asegurara que esto sólo trabajará para el código que estas ejecutando con el app service que gestiona la identidad gestionada.
+Con las identidades gestionadas de azure habilitadas en el [app service](../../otro/conceptos-tecnicos.md#app-service), Azure automaticamente genera un servicio principal con un nombre de usuario y contraseña quno son recuperables. Sólo en tiempo de ejecución, usando un código especifico, puede una aplicación autenticarse como principal. Azure asegurara que esto sólo trabajará para el código que estas ejecutando con el [app service](../../otro/conceptos-tecnicos.md#app-service) que gestiona la identidad gestionada.
 
 Esa identidad tiene el acceos garantizado al key vault. Esto puede ser echo en la descripción key vault en una plantilla ARM.
 
@@ -709,7 +709,7 @@ Otras herramientas disponibles para gestionar la infraestructura y la configurac
 
 ##### CloudFormation
 
-Es un lenguage IaC para la nube AWS. Las plantillas son escritas en JSON o YAML.
+Es un lenguage [IaC](../../otro/conceptos-tecnicos.md#infraestructura-como-codigo-iac) para la nube AWS. Las plantillas son escritas en [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) o [YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language).
 
 ```
         Resources:
@@ -719,7 +719,7 @@ Es un lenguage IaC para la nube AWS. Las plantillas son escritas en JSON o YAML.
             AccessControl: PublicRead
 ```
 
-Existe una extensión disponible que permite la ejecución de CloudFormation en AWS desde Azuer DevOps para crear, modificar o eliminar recursos en AWS.
+Existe una extensión disponible que permite la ejecución de CloudFormation en AWS desde Azuer [DevOps](../../otro/conceptos-tecnicos.md#devops) para crear, modificar o eliminar recursos en AWS.
 
 ##### Chef
 
@@ -729,7 +729,7 @@ Definiendo el estado deseado para un servidor es echo usando un número de const
 
 La interacción con *Chef server* es usando una herraienta de línea de ocmandos llamada *knife*.
 
-Hay conceptos paralelos entre PowerShell DSC y chef.
+Hay conceptos paralelos entre [PowerShell](../../otro/conceptos-tecnicos.md#powershell) DSC y chef.
 
 ##### Puppet
 
@@ -739,21 +739,21 @@ El bloque base de construcción se llama **resource**, que es definido especific
 
 Puede ser instalado en máquinas virtuales de Linux o Windows en Azure. También existen imágenes precargadas en el Azure Marketplace.
 
-Chef, PowerShell DSC y Puppet tienen un modelo comparable para describir el estado deseado y sirven al mismo propósito.
+Chef, [PowerShell](../../otro/conceptos-tecnicos.md#powershell) DSC y Puppet tienen un modelo comparable para describir el estado deseado y sirven al mismo propósito.
 
 ##### Ansible
 
-Es la herramienta de gestión de configuración más usado en Linux pero también soporta Windows. No tiene un servidor centralizado para todos los hosts, y tampoco trabaja con agentes. Todos los compandos ejecutados por Ansible son ejecutados usando SSH u otros protocolos HTTP(S), WinRM u otros.
+Es la herramienta de gestión de configuración más usado en Linux pero también soporta Windows. No tiene un servidor centralizado para todos los hosts, y tampoco trabaja con agentes. Todos los compandos ejecutados por Ansible son ejecutados usando [SSH](../../otro/conceptos-tecnicos.md#ssh-secure-shell) u otros protocolos [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto)(S), WinRM u otros.
 
 Algún servidor puede iniciar el despleigue de un *playbook* contra uno o más *items* en un *inventory*. Un inventario contiene todos los servidores gestionados, yse puede agrupar en uno o más grupos. CAda servidor individual y cada grupo es un elemento de inventario. El estado es descrito en playbooks, que es una serie de tareas o roles que necesita para ser ejecutado en el servidor objetivo. Un role es un grupo de tareas, que son entendidas para ser reusadas en más de una plabook y debe ser suficientemente general para ser usada en multiples situaciones. Los roles son idempotentes. Esto significa que las tareas en el role deben asegurar que la devolución de la ejecución de un playbook es el mismo, sin tener encuenta el número de veces ejecutado.
 
-Los scripts de Ansible pueden ser ejecutados usando herramientas de línea de comandos o una extensión de Azure DevOps que envuelve esta herramienta. Ansible Tower provee a una interfaz gráfica en el top de las capacidades de herramientas de líneas de comandos de Ansible.
+Los scripts de Ansible pueden ser ejecutados usando herramientas de línea de comandos o una extensión de Azure [DevOps](../../otro/conceptos-tecnicos.md#devops) que envuelve esta herramienta. Ansible Tower provee a una interfaz gráfica en el top de las capacidades de herramientas de líneas de comandos de Ansible.
 
 ##### Terraform
 
-Es una solución de gestión de infraestructura multicloud. Es comparalbe con ARM templates o Bicep, la diferencia está que sólo soporta Amazon Web Services Google Cloud Platform, y otros servicios de nubes soportados. Usa un fichero de formato personalizado especificanod uno o más recursos para ser creadosusando uno o más proveedores.
+Es una solución de gestión de infraestructura multicloud. Es comparalbe con ARM templates o Bicep, la diferencia está que sólo soporta Amazon Web Services Google [Cloud](../../otro/conceptos-tecnicos.md#cloud-computacion-en-la-nube) Platform, y otros servicios de nubes soportados. Usa un fichero de formato personalizado especificanod uno o más recursos para ser creadosusando uno o más proveedores.
 
-Puedes usar el formato JSON propietario de Terraform llamado **HashiCorp Configuration Language (HCL)**.
+Puedes usar el formato [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) propietario de Terraform llamado **HashiCorp Configuration Language (HCL)**.
 
 Los ficheros de configuración de Terraform son ejecutados usando CLIs.
 

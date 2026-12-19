@@ -22,7 +22,7 @@ Pulse incluye una lista de solicitudes de incorporación de cambios abiertas y c
 
 ### Acceder a Pulse
 
-1. En GitHub, navegue hasta la página principal del repositorio.
+1. En [GitHub](../../otro/conceptos-tecnicos.md#github), navegue hasta la página principal del repositorio.
 2. En el nombre del repositorio, haga clic en `Información`.
 3. Opcionalmente, para elegir otro período de tiempo, selecciona el menú desplegable `Período` en la esquina superior derecha de la información general de Pulse.
 

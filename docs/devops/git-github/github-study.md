@@ -38,11 +38,11 @@ description: "Contenido Tipos de cuentas Cuenta de usuario Cuentas personales Cu
 
 ### Cuenta de usuario
 
-Cada persona que usa GitHub inicia sesión en una cuenta de usuario. Su cuenta de usuario es su identidad en GitHub y tiene un nombre de usuario y perfil.
+Cada persona que usa [GitHub](../../otro/conceptos-tecnicos.md#github) inicia sesión en una cuenta de usuario. Su cuenta de usuario es su identidad en [GitHub](../../otro/conceptos-tecnicos.md#github) y tiene un nombre de usuario y perfil.
 
-Su cuenta de usuario puede poseer recursos como repositorios, paquetes y proyectos. Cada vez que realiza alguna acción en GitHub, como crear un problema o revisar una solicitud de extracción, la acción se atribuye a su cuenta de usuario.
+Su cuenta de usuario puede poseer recursos como repositorios, paquetes y proyectos. Cada vez que realiza alguna acción en [GitHub](../../otro/conceptos-tecnicos.md#github), como crear un problema o revisar una solicitud de extracción, la acción se atribuye a su cuenta de usuario.
 
-Puede crear cuentas (usuario de máquina) para automatizar la actividad en GitHub, como automatizar los flujos de trabajo de integración continua (CI)
+Puede crear cuentas (usuario de máquina) para automatizar la actividad en [GitHub](../../otro/conceptos-tecnicos.md#github), como automatizar los flujos de trabajo de integración continua (CI)
 
 Tipos de cuenta de usuario:
 
@@ -51,16 +51,16 @@ Tipos de cuenta de usuario:
 
 #### Cuentas personales
 
-Si se inscribió en su propia cuenta en GitHub.com, está utilizando una cuenta personal. Cada cuenta personal utiliza uno de los siguientes planes de pago:
+Si se inscribió en su propia cuenta en [GitHub](../../otro/conceptos-tecnicos.md#github).com, está utilizando una cuenta personal. Cada cuenta personal utiliza uno de los siguientes planes de pago:
 
-- GitHub Free
-- GitHub Pro.
+- [GitHub](../../otro/conceptos-tecnicos.md#github) Free
+- [GitHub](../../otro/conceptos-tecnicos.md#github) Pro.
 
 Todas las cuentas personales pueden poseer un número ilimitado de repositorios públicos y privados, con un número ilimitado de colaboradores en esos repositorios.
 
 #### Cuentas de usuario administradas
 
-Si una empresa creó su cuenta en GitHub Enterprise Cloud para usted, está utilizando una cuenta de usuario administrada.
+Si una empresa creó su cuenta en [GitHub](../../otro/conceptos-tecnicos.md#github) Enterprise [Cloud](../../otro/conceptos-tecnicos.md#cloud-computacion-en-la-nube) para usted, está utilizando una cuenta de usuario administrada.
 
 - Algunos de los detalles y configuraciones de su cuenta son administrados por su empresa.
 - Debe iniciar sesión en su cuenta de usuario administrada para acceder a organizaciones y repositorios propiedad de la empresa.
@@ -78,7 +78,7 @@ Los usuarios dentro de una organización pueden tener diferentes roles en la org
 
 - Repositorio: brindan a los miembros de la organización, colaboradores
   externos y equipos de personas diferentes niveles de acceso a los repositorios.
-- Equipo: son roles que otorgan permisos para administrar un equipo. Puede otorgar a cualquier miembro individual de un equipo el rol de mantenedor del equipo, lo que le da al miembro una serie de permisos administrativos sobre un equipo.
+- Equipo: son roles que otorgan permisos para administrar un equipo. Puede otorgar a cualquier miembro individual de un equipo el [rol](../../otro/conceptos-tecnicos.md#rol) de mantenedor del equipo, lo que le da al miembro una serie de permisos administrativos sobre un equipo.
 - Organización: son conjuntos de permisos que se pueden asignar a individuos o equipos para administrar una organización y los repositorios, equipos y configuraciones de la organización.
 
 #### Roles predefinidos de una organización
@@ -97,11 +97,11 @@ Puedes asignar a las personas diversos roles de nivel de organización para cont
 
 ##### Propietarios
 
-Los propietarios de las organizaciones tienen acceso administrativo integral en tu organización. Este rol debe limitarse a dos personas, por lo mucho, en tu organización.
+Los propietarios de las organizaciones tienen acceso administrativo integral en tu organización. Este [rol](../../otro/conceptos-tecnicos.md#rol) debe limitarse a dos personas, por lo mucho, en tu organización.
 
 ##### Miembros
 
-El rol no administrativo predeterminado para las personas en una organización. Los miembros de las organizaciones tienen varios permisos, incluyendo la capacidad de crear repositorios y proyectos.
+El [rol](../../otro/conceptos-tecnicos.md#rol) no administrativo predeterminado para las personas en una organización. Los miembros de las organizaciones tienen varios permisos, incluyendo la capacidad de crear repositorios y proyectos.
 
 ##### Moderadores
 
@@ -113,11 +113,11 @@ Son usuarios que pueden administrar los ajustes de facturación de tu organizaci
 
 ##### Administradores de seguridad
 
-Es un rol de nivel de organización que los propietarios de la organización pueden asignar a cualquier miembro o equipo de la organización. Cuando se aplica, concede permiso para ver las alertas de seguridad y administrar la configuración de las características de seguridad en toda la organización, así como permiso de lectura para todos los repositorios de la organización.
+Es un [rol](../../otro/conceptos-tecnicos.md#rol) de nivel de organización que los propietarios de la organización pueden asignar a cualquier miembro o equipo de la organización. Cuando se aplica, concede permiso para ver las alertas de seguridad y administrar la configuración de las características de seguridad en toda la organización, así como permiso de lectura para todos los repositorios de la organización.
 
 ##### GitHub App administradores
 
-Permite que más usuarios administren los registros de GitHub App propiedad de una organización, un propietario puede otorgarles permisos de administrador de GitHub App. No concede a los usuarios acceso para instalar y desinstalar GitHub Apps en una organización.
+Permite que más usuarios administren los registros de [GitHub](../../otro/conceptos-tecnicos.md#github) App propiedad de una organización, un propietario puede otorgarles permisos de administrador de [GitHub](../../otro/conceptos-tecnicos.md#github) App. No concede a los usuarios acceso para instalar y desinstalar [GitHub](../../otro/conceptos-tecnicos.md#github) Apps en una organización.
 
 ##### Colaboradores externos
 
@@ -131,10 +131,10 @@ Los administradores de la cuenta empresarial pueden:
 
 - Ver y administrar la membresía empresarial
 - Administrar facturación y uso
-- Configure la seguridad, como el inicio de sesión único, las listas de permisos IP, las autoridades de certificación SSH y la autenticación de dos factores
-- Auditoría de flujo y datos de eventos de Git
+- Configure la seguridad, como el inicio de sesión único, las listas de permisos IP, las autoridades de certificación [SSH](../../otro/conceptos-tecnicos.md#ssh-secure-shell) y la [autenticación](../../otro/conceptos-tecnicos.md#autenticacion) de dos factores
+- Auditoría de flujo y datos de eventos de [Git](../../otro/conceptos-tecnicos.md#git)
 - Usar repositorios internos
-- Acceda a características como GitHub Copilot Enterprise y los productos Advanced Security
+- Acceda a características como [GitHub](../../otro/conceptos-tecnicos.md#github) Copilot Enterprise y los productos Advanced Security
 - Hacer cumplir las políticas.
 
 ## Fusión de múltiples cuentas personales
@@ -142,12 +142,12 @@ Los administradores de la cuenta empresarial pueden:
 Recomendamos usar solo una cuenta personal para administrar repositorios personales y profesionales.
 
 - Los permisos de acceso a la organización y al repositorio no son transferibles entre cuentas. Si la cuenta que desea eliminar tiene un permiso de acceso existente, el propietario de una organización o el administrador del repositorio deberán invitar a la cuenta que desea conservar.
-- Cualquier compromiso escrito con un GitHub-proporcionado noreply la dirección de correo electrónico no se puede transferir de una cuenta a otra. Si la cuenta que desea eliminar utilizó el Mantenga mi dirección de correo electrónico privada opción, no será posible transferir los commits escritos por la cuenta que está eliminando a la cuenta que desea conservar.
+- Cualquier compromiso escrito con un [GitHub](../../otro/conceptos-tecnicos.md#github)-proporcionado noreply la dirección de correo electrónico no se puede transferir de una cuenta a otra. Si la cuenta que desea eliminar utilizó el Mantenga mi dirección de correo electrónico privada opción, no será posible transferir los commits escritos por la cuenta que está eliminando a la cuenta que desea conservar.
 - Los problemas, las solicitudes de extracción y las discusiones no se atribuirán a la nueva cuenta.
 - Los logros no se pueden transferir entre cuentas.
 
 1. Transfiera cualquier repositorio desde la cuenta que desea eliminar hasta la cuenta que desea conservar. También se transfieren problemas, solicitudes de extracción y wikis. Verifique que los repositorios existan en la cuenta que desea conservar.
-2. Actualizar las URL remotas en cualquier clón local de los repositorios que se movieron.
+2. Actualizar las [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) remotas en cualquier clón local de los repositorios que se movieron.
 3. Para atribuir las confirmaciones anteriores a la nueva cuenta, agregue la dirección de correo electrónico que utilizó para crear las confirmaciones a la cuenta que mantiene. Para obtener más información, consulte ¿Por qué mis contribuciones no aparecen en mi perfil?
 4. Eliminar la cuenta ya no quieres usar.
 
@@ -163,8 +163,8 @@ Puede crear una plantilla a partir de un repositorio existente. Cualquier person
 
 > Tip
 >
-> También puedes crear un repositorio a partir de una plantilla con la GitHub CLI. Para más información, vea [`gh repo create`](https://cli.github.com/manual/gh_repo_create)
-> en la documentación de GitHub CLI.
+> También puedes crear un repositorio a partir de una plantilla con la [GitHub](../../otro/conceptos-tecnicos.md#github) [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos). Para más información, vea [`gh repo create`](https://cli.github.com/manual/gh_repo_create)
+> en la documentación de [GitHub](../../otro/conceptos-tecnicos.md#github) [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos).
 
 Puedes elegir incluir la estructura de directorio y archivos únicamente desde la rama predeterminada del repositorio plantilla o incluir todas las ramas. Las ramas que se creen a partir de una plantilla tienen historiales sin relación, lo cual significa que no puedes crear solicitudes de cambio ni hacer fusiones entre las ramas.
 
@@ -194,11 +194,11 @@ Una vez que conviertas tu repositorio en una plantilla, cualquier usuario con ac
 
 > Note
 >
-> El repositorio de plantillas no puede incluir archivos que se almacenen mediante Git LFS.
+> El repositorio de plantillas no puede incluir archivos que se almacenen mediante [Git](../../otro/conceptos-tecnicos.md#git) LFS.
 
 > Note
 >
-> Puedes usar un repositorio de plantillas como el código inicial de una asignación en GitHub Classroom. [Crear una tarea desde un repositorio de plantilla](https://docs.github.com/es/education/manage-coursework-with-github-classroom/teach-with-github-classroom/create-an-assignment-from-a-template-repository)
+> Puedes usar un repositorio de plantillas como el código inicial de una asignación en [GitHub](../../otro/conceptos-tecnicos.md#github) Classroom. [Crear una tarea desde un repositorio de plantilla](https://docs.github.com/es/education/manage-coursework-with-github-classroom/teach-with-github-classroom/create-an-assignment-from-a-template-repository)
 
 1. Navegue hasta la página del repositorio.
 2. En el nombre del repositorio, haz clic en **Configuración**.

@@ -15,25 +15,25 @@ Proporciona una plataforma para desarrolladores con tecnología de inteligencia 
 
 <!-- Imagen pendiente: GitHub.png -->
 
-Es una plataforma basada en la nube que usa Git, simplifica el proceso de colaborar en proyectos y proporciona un sitio web, herramientas de línea de comandos y un flujo global que permite a los desarrolladores y usuarios trabajar juntos.
+Es una plataforma basada en la nube que usa [Git](../../otro/conceptos-tecnicos.md#git), simplifica el proceso de colaborar en proyectos y proporciona un sitio web, herramientas de línea de comandos y un flujo global que permite a los desarrolladores y usuarios trabajar juntos.
 
 ### Colaboración
 
-La colaboración es la base de todo lo que hace GitHub. GitHub tiene un conjunto de herramientas sin fisuras que permiten colaborar sin esfuerzo.
+La colaboración es la base de todo lo que hace [GitHub](../../otro/conceptos-tecnicos.md#github). [GitHub](../../otro/conceptos-tecnicos.md#github) tiene un conjunto de herramientas sin fisuras que permiten colaborar sin esfuerzo.
 
 Los repositorios, las incidencias, las solicitudes de incorporación de cambios y otras herramientas ayudan a los desarrolladores, administradores de proyectos, líderes de operaciones y otros usuarios de la misma empresa. Les permite trabajar juntos con mayor rapidez, reducir los tiempos de aprobación y realizar las entregas más rápidamente.
 
 ### Productividad
 
-Se acelera con la automatización que proporciona la plataforma GitHub Enterprise. Con las herramientas de CI/CD (integración continua y entrega continua) integradas directamente en el flujo de trabajo. Esto proporciona a los desarrolladores más tiempo para crear soluciones innovadoras.
+Se acelera con la automatización que proporciona la plataforma [GitHub](../../otro/conceptos-tecnicos.md#github) Enterprise. Con las herramientas de CI/CD (integración continua y entrega continua) integradas directamente en el flujo de trabajo. Esto proporciona a los desarrolladores más tiempo para crear soluciones innovadoras.
 
 ### Seguridad
 
-La plataforma GitHub Enterprise incluye características de seguridad nativas y de primera entidad que minimizan el riesgo de seguridad con una solución de seguridad integrada. Al mismo tiempo, puede aprovechar las ventajas de la información general de seguridad y Dependabot.
+La plataforma [GitHub](../../otro/conceptos-tecnicos.md#github) Enterprise incluye características de seguridad nativas y de primera entidad que minimizan el riesgo de seguridad con una solución de seguridad integrada. Al mismo tiempo, puede aprovechar las ventajas de la información general de seguridad y Dependabot.
 
 ### Escala
 
-La plataforma GitHub Enterprise se centra en la experiencia del desarrollador. Tiene la escala necesaria para ofrecer perspectivas que cambian el sector, capacidades de colaboración para una eficiencia transformadora, las herramientas para aumentar la productividad, seguridad en cada paso y la inteligencia artificial para impulsarlo todo a nuevas cotas en una única plataforma integrada.
+La plataforma [GitHub](../../otro/conceptos-tecnicos.md#github) Enterprise se centra en la experiencia del desarrollador. Tiene la escala necesaria para ofrecer perspectivas que cambian el sector, capacidades de colaboración para una eficiencia transformadora, las herramientas para aumentar la productividad, seguridad en cada paso y la inteligencia artificial para impulsarlo todo a nuevas cotas en una única plataforma integrada.
 
 ## Introducción a los repositorios
 
@@ -53,7 +53,7 @@ Un repositorio contiene todos los archivos de tu proyecto y el historial de revi
 
 ### Adición de un archivo al repositorio
 
-1. En GitHub.com, vaya a la página principal del repositorio.
+1. En [GitHub](../../otro/conceptos-tecnicos.md#github).com, vaya a la página principal del repositorio.
 2. En su repositorio, vaya a la carpeta donde quiere crear un archivo seleccionando el vínculo crear un nuevo archivo o cargar un archivo existente.
 3. Una vez agregado, encima de la lista de archivos seleccione el menú desplegable Agregar archivo ᐁ. Después seleccione Crear nuevo archivo.
 4. En el campo de nombre, teclea el nombre y la extensión del archivo. Para crear subdirectorios, escriba el separador de directorios /.
@@ -61,7 +61,7 @@ Un repositorio contiene todos los archivos de tu proyecto y el historial de revi
 6. Para revisar el nuevo contenido, encima del contenido del archivo, seleccione Vista previa.
 7. Seleccione Commit changes (Confirmar cambios).
 8. En el campo Confirmar mensaje, escriba un mensaje de confirmación breve y significativo que describa el cambio realizado en el archivo. Puedes atribuir el cambio a mas de un autor en el mensaje del mismo.
-9. Si tiene más de una dirección de correo electrónico asociada a su cuenta en GitHub.com, seleccione el menú desplegable de dirección de correo electrónico. Después, seleccione la dirección de correo electrónico que desea usar como dirección de autor de Git. Únicamente las direcciones de correo electrónico verificadas aparecen en el menú desplegable. Si ha habilitado la privacidad de la dirección de correo electrónico, entonces [nombreDeUsuario]@usuarios.noreply.github.com es la dirección de correo electrónico predeterminada del autor de la confirmación.
+9. Si tiene más de una dirección de correo electrónico asociada a su cuenta en [GitHub](../../otro/conceptos-tecnicos.md#github).com, seleccione el menú desplegable de dirección de correo electrónico. Después, seleccione la dirección de correo electrónico que desea usar como dirección de autor de [Git](../../otro/conceptos-tecnicos.md#git). Únicamente las direcciones de correo electrónico verificadas aparecen en el menú desplegable. Si ha habilitado la privacidad de la dirección de correo electrónico, entonces [nombreDeUsuario]@usuarios.noreply.[github](../../otro/conceptos-tecnicos.md#github).com es la dirección de correo electrónico predeterminada del autor de la confirmación.
 10. Debajo de los campos Mensaje de confirmación, decida si desea agregar la confirmación a la rama actual o a una nueva rama. Si su rama actual es la rama predeterminada, deberá elegir crear una nueva rama para su confirmación y después crear una solicitud de cambios.
 11. Seleccione Confirmar cambios o Proponer cambios.
 
@@ -69,7 +69,7 @@ Un repositorio contiene todos los archivos de tu proyecto y el historial de revi
 
 Las gists son una forma simplificada de compartir fragmentos de código con otras personas.
 
-Cada gist es un repositorio Git, que puede bifurcar y clonar y que puede ser público o secreto. Los gists públicos se muestran públicamente, donde se pueden consultar los nuevos a medida que se crean. Los gists secretos no se pueden buscar, pero no son completamente privados. Si envía la dirección URL de un gist secreto a un amigo, podrá verlo.
+Cada gist es un repositorio [Git](../../otro/conceptos-tecnicos.md#git), que puede bifurcar y clonar y que puede ser público o secreto. Los gists públicos se muestran públicamente, donde se pueden consultar los nuevos a medida que se crean. Los gists secretos no se pueden buscar, pero no son completamente privados. Si envía la dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) de un gist secreto a un amigo, podrá verlo.
 
 ### ¿Qué son las wikis?
 
@@ -87,15 +87,15 @@ La rama es un lugar seguro para experimentar con nuevas características o corre
 
 Una confirmación es un cambio en uno o varios archivos de una rama. Cada vez que se crea una confirmación, se le asigna un identificador único y se realiza un seguimiento de ella, junto con la hora y el colaborador. Las confirmaciones proporcionan un registro de auditoría claro para todas las personas que revisen el historial de un archivo o un elemento vinculado, como una incidencia o una solicitud de incorporación de cambios.
 
-Los estados principales de un archivo en un repositorio Git son Sin seguimiento y Con seguimiento.
+Los estados principales de un archivo en un repositorio [Git](../../otro/conceptos-tecnicos.md#git) son Sin seguimiento y Con seguimiento.
 
-- Sin seguimiento: estado inicial de un archivo cuando aún no forma parte del repositorio de Git. Git desconoce su existencia.
-- Con seguimiento: un archivo con seguimiento es aquel que Git supervisa activamente. Puede estar en uno de los siguientes subestados:
+- Sin seguimiento: estado inicial de un archivo cuando aún no forma parte del repositorio de [Git](../../otro/conceptos-tecnicos.md#git). [Git](../../otro/conceptos-tecnicos.md#git) desconoce su existencia.
+- Con seguimiento: un archivo con seguimiento es aquel que [Git](../../otro/conceptos-tecnicos.md#git) supervisa activamente. Puede estar en uno de los siguientes subestados:
 
   - Sin modificar: se realiza un seguimiento del archivo, pero no se ha modificado desde la última confirmación.
   - Modificado: el archivo se ha cambiado desde la última confirmación, pero estos cambios aún no están almacenados provisionalmente para la siguiente confirmación.
   - Almacenado provisionalmente: el archivo se ha modificado y los cambios se han agregado al área de almacenamiento provisional (también conocida como índice). Estos cambios están listos para confirmarse.
-  - Confirmado: el archivo se encuentra en la base de datos del repositorio. Representa la versión confirmada más reciente del archivo.
+  - Confirmado: el archivo se encuentra en la [base de datos](../../otro/conceptos-tecnicos.md#database-base-de-datos) del repositorio. Representa la versión confirmada más reciente del archivo.
 
 ### ¿Qué son las solicitudes de incorporación de cambios o pull requests?
 
@@ -109,7 +109,7 @@ Una vez que los cambios se han aprobado, la rama de origen de la solicitud de in
 
 <!-- Imagen pendiente: GitHubFlow.png -->
 
-El flujo de GitHub se puede definir como un flujo de trabajo ligero que permite experimentar de forma segura.
+El flujo de [GitHub](../../otro/conceptos-tecnicos.md#github) se puede definir como un flujo de trabajo ligero que permite experimentar de forma segura.
 
 1. Comience por crear una rama para que los cambios, características y correcciones que cree no afecten a la rama principal.
 2. Realice los cambios. Se recomienda implementar cambios en la rama de características antes de combinarlos en la rama principal.
@@ -122,13 +122,13 @@ El flujo de GitHub se puede definir como un flujo de trabajo ligero que permite 
 
 ### Issues
 
-Las Incidencias de GitHub se crearon para realizar un seguimiento de ideas, comentarios, tareas o errores para trabajar en GitHub. Las incidencias se pueden crear de varias maneras, por lo que puede elegir el método más conveniente para su flujo de trabajo. Maneras de crear una incidencia:
+Las Incidencias de [GitHub](../../otro/conceptos-tecnicos.md#github) se crearon para realizar un seguimiento de ideas, comentarios, tareas o errores para trabajar en [GitHub](../../otro/conceptos-tecnicos.md#github). Las incidencias se pueden crear de varias maneras, por lo que puede elegir el método más conveniente para su flujo de trabajo. Maneras de crear una incidencia:
 
 - Un elemento de una lista de tareas.
 - Una nota en un proyecto.
 - Un comentario en una incidencia o una solicitud de incorporación de cambios.
 - Una línea de código específica.
-- Una consulta de dirección URL.
+- Una [consulta](../../otro/conceptos-tecnicos.md#query-consulta) de dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme).
 
 #### Crear una propuesta desde un repositorio
 
@@ -147,7 +147,7 @@ Los debates son para conversaciones que deben ser accesibles para todos los usua
 
 #### Hablitación de un debate en el repositorio
 
-Los propietarios de repositorios y los usuarios con acceso de escritura pueden habilitar los Debates de GitHub para una comunidad en sus repositorios públicos y privados. La visibilidad de un debate se hereda del repositorio en el que se crea el debate.
+Los propietarios de repositorios y los usuarios con acceso de escritura pueden habilitar los Debates de [GitHub](../../otro/conceptos-tecnicos.md#github) para una comunidad en sus repositorios públicos y privados. La visibilidad de un debate se hereda del repositorio en el que se crea el debate.
 
 1. Ir a la página principal del repositorio.
 2. En el nombre del repositorio, seleccione Configuración.
@@ -175,17 +175,17 @@ Cada categoría debe tener un nombre único, un emparejamiento de emojis y una d
 
 ### Administración de las notificaciones y suscripciones
 
-Puede optar por recibir actualizaciones continuas sobre actividades específicas en GitHub.com a través de una suscripción. Las notificaciones son las actualizaciones que se reciben sobre la actividad específica a la que el usuario se ha suscrito.
+Puede optar por recibir actualizaciones continuas sobre actividades específicas en [GitHub](../../otro/conceptos-tecnicos.md#github).com a través de una suscripción. Las notificaciones son las actualizaciones que se reciben sobre la actividad específica a la que el usuario se ha suscrito.
 
 #### Opciones de suscripción
 
 - Una conversación sobre un informe de problemas, solicitud de extracción o gist específico.
-- Actividades de CI, tales como el estado de los flujos de trabajo en los repositorios configurados con Acciones de GitHub.
+- Actividades de CI, tales como el estado de los flujos de trabajo en los repositorios configurados con Acciones de [GitHub](../../otro/conceptos-tecnicos.md#github).
 - Problemas del repositorio, solicitudes de incorporación de cambios, versiones, alertas de seguridad o discusiones (si están habilitados).
 - Toda la actividad de un repositorio.
 
 ### Qué son las págians de GitHub
 
-Puede usar páginas de GitHub para publicitar y hospedar un sitio web sobre usted, su organización o su proyecto directamente desde un repositorio de GitHub.com.
+Puede usar páginas de [GitHub](../../otro/conceptos-tecnicos.md#github) para publicitar y hospedar un sitio web sobre usted, su organización o su proyecto directamente desde un repositorio de [GitHub](../../otro/conceptos-tecnicos.md#github).com.
 
-GitHub Pages es un servicio de hospedaje de sitios estáticos que toma archivos HTML, CSS y JavaScript directamente desde un repositorio de GitHub. Opcionalmente, puede ejecutar los archivos a través de un proceso de compilación y publicar un sitio web. Edite e introduzca los cambios y ya está, su proyecto estará disponible para el público de una manera visualmente organizada.
+[GitHub](../../otro/conceptos-tecnicos.md#github) Pages es un servicio de hospedaje de sitios estáticos que toma archivos HTML, CSS y [JavaScript](../../otro/conceptos-tecnicos.md#javascript) directamente desde un repositorio de [GitHub](../../otro/conceptos-tecnicos.md#github). Opcionalmente, puede ejecutar los archivos a través de un proceso de compilación y publicar un sitio web. Edite e introduzca los cambios y ya está, su proyecto estará disponible para el público de una manera visualmente organizada.

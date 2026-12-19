@@ -14,7 +14,7 @@ description: "gh Status Definici처n Muestra informaci처n la siguiente informaci�
 
 #### Definici처n
 
-Muestra informaci처n la siguiente informaci처n sobre GitHub:
+Muestra informaci처n la siguiente informaci처n sobre [GitHub](../../otro/conceptos-tecnicos.md#github):
 
 - Incidencias asignadas
 - Pull request asignados

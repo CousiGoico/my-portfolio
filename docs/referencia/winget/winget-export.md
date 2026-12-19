@@ -12,7 +12,7 @@ description: "Definición Exporta a un fichero JSON un listado de las aplicacion
 
 ## Definición
 
-Exporta a un fichero JSON un listado de las aplicaciones instaladas en la máquina.
+Exporta a un fichero [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) un listado de las aplicaciones instaladas en la máquina.
 
 ## Uso
 
@@ -22,7 +22,7 @@ Exporta a un fichero JSON un listado de las aplicaciones instaladas en la máqui
 
 ## Argumentos u opciones
 
--o, –output: ruta del fichero JSON a crear.
+-o, –output: ruta del fichero [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) a crear.
 
 -s, –source: [opcional] especifica la fuente del fichero a exportar.
 
@@ -54,7 +54,7 @@ Exporta a un fichero JSON un listado de las aplicaciones instaladas en la máqui
 | Valor | Descripción |
 | --- | --- |
 | Type | El tipo de instalador |
-| Download Url | Url del instalador |
+| Download [Url](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) | [Url](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) del instalador |
 | Locale | Idioma del instalador |
 | SHA256 | Código SHA256 de la aplicación |
 

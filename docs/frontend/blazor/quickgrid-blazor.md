@@ -6,11 +6,11 @@
 
 ## Introducción
 
-QuickGrid es un componente Razor con el que podremos visualizar una grid de manera rápida. Este componente está oficialmente soportado para la versión 8 de .NET.
+[QuickGrid](../../otro/conceptos-tecnicos.md#quickgrid) es un componente Razor con el que podremos visualizar una grid de manera rápida. Este componente está oficialmente soportado para la versión 8 de .NET.
 
 ## Instalación
 
-Para instalarlo en nuestro proyecto será necesario instalar el paquete nuget **Microsoft.AspNet.Componentes.QuickGrid** de una de las siguientes maneras:
+Para instalarlo en nuestro proyecto será necesario instalar el paquete nuget **Microsoft.AspNet.Componentes.[QuickGrid](../../otro/conceptos-tecnicos.md#quickgrid)** de una de las siguientes maneras:
 
 ### Añadiendo un paquete NuGet:
 
@@ -20,7 +20,7 @@ dotnet add package Microsoft.AspNetCore.Components.QuickGrid
 
 ### Desde Visual Studio
 
-Abre el Gestor de Paquetes NuGet y busca el siguiente paquete: **Microsoft.AspNetCore.Components.QuickGrid**.
+Abre el Gestor de Paquetes NuGet y busca el siguiente paquete: **Microsoft.AspNetCore.Components.[QuickGrid](../../otro/conceptos-tecnicos.md#quickgrid)**.
 
 ## Código
 
@@ -66,4 +66,4 @@ Para utilizar el componente, una vez instalado, será necesario usar el siguient
 - [QuickGrid for Blazor](https://aspnet.github.io/quickgridsamples/getstarted)
 - [GitHub](https://github.com/dotnet/aspnetcore/blob/main/src/Components/test/testassets/BasicTestApp/QuickGridTest/SampleQuickGridComponent.razor)
 
-**Tags:** .NET, Asp.Net Core, Blazor, Microsoft, Netcore, QuickGrid
+**Tags:** .NET, Asp.Net Core, [Blazor](../../otro/conceptos-tecnicos.md#blazor), Microsoft, Netcore, [QuickGrid](../../otro/conceptos-tecnicos.md#quickgrid)

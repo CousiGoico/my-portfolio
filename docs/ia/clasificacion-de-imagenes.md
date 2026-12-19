@@ -13,21 +13,21 @@ description: "Aprovisionar recursos de Azure para Custom Vision de Azure AI El s
 
 ## Aprovisionar recursos de Azure para Custom Vision de Azure AI
 
-El servicio **Custom Vision de Azure AI** le permite crear sus propios modelos de Computer Vision para la clasificación de imágenes o la detección de objetos.
+El servicio **[Custom Vision](../otro/conceptos-tecnicos.md#custom-vision) de Azure AI** le permite crear sus propios modelos de Computer Vision para la clasificación de imágenes o la detección de objetos.
 
-La creación de una solución de Custom Vision de Azure AI implica dos tareas:
+La creación de una solución de [Custom Vision](../otro/conceptos-tecnicos.md#custom-vision) de Azure AI implica dos tareas:
 
-1. El uso de imágenes existentes (etiquetadas) para entrenar un modelo de Custom Vision de Azure AI.
+1. El uso de imágenes existentes (etiquetadas) para entrenar un modelo de [Custom Vision](../otro/conceptos-tecnicos.md#custom-vision) de Azure AI.
 2. La creación de una aplicación cliente que envíe nuevas imágenes al modelo para generar predicciones.
 
-Para usar el servicio Custom Vision de Azure AI, debe aprovisionar dos tipos de recursos de Azure
+Para usar el servicio [Custom Vision](../otro/conceptos-tecnicos.md#custom-vision) de Azure AI, debe aprovisionar dos tipos de recursos de Azure
 
 - Un recurso de entrenamiento (que se usa para entrenar los modelos). Puede ser:
   - Recurso de servicios múltiples de Servicios de Azure AI.
-  - Un recurso de Custom Vision de Azure AI (entrenamiento).
+  - Un recurso de [Custom Vision](../otro/conceptos-tecnicos.md#custom-vision) de Azure AI (entrenamiento).
 - Un recurso de predicción, usado por las aplicaciones cliente para obtener predicciones del modelo. Puede ser:
   - Recurso de servicios múltiples de Servicios de Azure AI.
-  - Un recurso de Custom Vision de Azure AI (predicción).
+  - Un recurso de [Custom Vision](../otro/conceptos-tecnicos.md#custom-vision) de Azure AI (predicción).
 
 Puede utilizar un recurso de Servicios de Azure AI multiservicio tanto para el entrenamiento como para la predicción, y puede mezclar y combinar tipos de recursos para entrenar un modelo que después publicará utilizando un recurso de (**Servicios de Azure AI multiservicio**). Si usa un recurso de varios servicios, la clave y el punto de conexión para el entrenamiento y la predicción serán los mismos
 
@@ -39,9 +39,9 @@ Los modelos se pueden entrenar para la clasificación multiclase o clasificació
 
 ## Entrenar un clasificador de imágenes
 
-Para entrenar un modelo de clasificación de imágenes con el servicio Custom Vision de Azure AI, puede usar el portal de Custom Vision de Azure AI, la API de REST o el SDK de Custom Vision o una combinación de ambos enfoques.
+Para entrenar un modelo de clasificación de imágenes con el servicio [Custom Vision](../otro/conceptos-tecnicos.md#custom-vision) de Azure AI, puede usar el portal de [Custom Vision](../otro/conceptos-tecnicos.md#custom-vision) de Azure AI, la [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) de REST o el SDK de [Custom Vision](../otro/conceptos-tecnicos.md#custom-vision) o una combinación de ambos enfoques.
 
-En la mayoría de los casos, normalmente usará el portal de Custom Vision de Azure AI para entrenar el modelo.
+En la mayoría de los casos, normalmente usará el portal de [Custom Vision](../otro/conceptos-tecnicos.md#custom-vision) de Azure AI para entrenar el modelo.
 
 El portal proporciona una interfaz gráfica que puede usar para hacer lo siguiente:
 
@@ -52,4 +52,4 @@ El portal proporciona una interfaz gráfica que puede usar para hacer lo siguien
 5. Probar un modelo entrenado.
 6. Publicar un modelo entrenado en un recurso de predicción.
 
-La API de REST y los SDK permiten realizar las mismas tareas escribiendo código, lo que resulta útil si necesita automatizar el entrenamiento y la publicación de modelos como parte de un proceso DevOps.
+La [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) de REST y los SDK permiten realizar las mismas tareas escribiendo código, lo que resulta útil si necesita automatizar el entrenamiento y la publicación de modelos como parte de un proceso [DevOps](../otro/conceptos-tecnicos.md#devops).

@@ -1,6 +1,6 @@
 # Introducción a Python para Backend
 
-Python se ha convertido en uno de los lenguajes más populares para desarrollo backend. En este artículo, exploraremos por qué y cómo comenzar.
+[Python](../../otro/conceptos-tecnicos.md#python) se ha convertido en uno de los lenguajes más populares para desarrollo [backend](../../otro/conceptos-tecnicos.md#backend). En este artículo, exploraremos por qué y cómo comenzar.
 
 ## 📌 Resumen
 
@@ -10,7 +10,7 @@ Python se ha convertido en uno de los lenguajes más populares para desarrollo b
 
 ## ¿Por qué Python para Backend?
 
-Python es excelente para desarrollo backend por varias razones:
+[Python](../../otro/conceptos-tecnicos.md#python) es excelente para desarrollo [backend](../../otro/conceptos-tecnicos.md#backend) por varias razones:
 
 1. **Sintaxis clara y legible**
 2. **Ecosistema rico de librerías**
@@ -88,7 +88,7 @@ mi-proyecto/
 
 ## Conclusión
 
-Python ofrece herramientas poderosas y accesibles para cualquier desarrollador backend. ¡Comienza hoy mismo y construye aplicaciones increíbles!
+[Python](../../otro/conceptos-tecnicos.md#python) ofrece herramientas poderosas y accesibles para cualquier desarrollador [backend](../../otro/conceptos-tecnicos.md#backend). ¡Comienza hoy mismo y construye aplicaciones increíbles!
 
 ---
 

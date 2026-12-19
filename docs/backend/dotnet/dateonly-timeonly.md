@@ -33,7 +33,7 @@ Representa una fecha sin hora, por lo que corresponde a un día completo. Se le 
 
 - El valor de la fecha no puede ser modificada por la zona horaria, lo que si ocurría con el tipo de datos **DateTime**.
 - Al serializar un valor de tipo **DateOnly** serializa menos datos que el tipo **DateTime**.
-- Este valor coincide mejor con el tipo de base de datos **Date** de SqlServer.
+- Este valor coincide mejor con el tipo de [base de datos](../../otro/conceptos-tecnicos.md#database-base-de-datos) **Date** de SqlServer.
 
 #### Ejemplos
 

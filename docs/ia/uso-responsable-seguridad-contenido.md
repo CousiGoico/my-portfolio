@@ -44,9 +44,9 @@ Se usa un nivel de gravedad para cada categoría para determinar si el contenido
 ### Protección del contenido de texto
 
 - **Texto moderado** examina texto en cuatro categorías: violencia, odio de voz, contenido sexual y auto-daño. Se devuelve un nivel de gravedad de 0 a 6 para cada categoría. Este nivel ayuda a priorizar lo que necesita atención inmediata por parte de las personas y la urgencia. También puede crear una lista de bloqueados para buscar términos específicos de su situación.
-- **Escudos de aviso** es una API unificada para identificar y bloquear ataques de liberación de entradas a LLMs. Incluye tanto la entrada del usuario como los documentos. Estos ataques son avisos a los LLM que intentan omitir las características de seguridad integradas del modelo. Las solicitudes de usuario se prueban para asegurarse de que la entrada en LLM es segura. Los documentos se prueban para asegurarse de que no contienen instrucciones no seguras insertadas en el texto.
+- **Escudos de aviso** es una [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) unificada para identificar y bloquear ataques de liberación de entradas a LLMs. Incluye tanto la entrada del usuario como los documentos. Estos ataques son avisos a los [LLM](../otro/conceptos-tecnicos.md#llm-large-language-model) que intentan omitir las características de seguridad integradas del modelo. Las solicitudes de usuario se prueban para asegurarse de que la entrada en [LLM](../otro/conceptos-tecnicos.md#llm-large-language-model) es segura. Los documentos se prueban para asegurarse de que no contienen instrucciones no seguras insertadas en el texto.
 - **Detección de materiales protegidos** comprueba el texto generado por IA para texto protegido, como recetas, letras de canciones protegidas u otro material original.
-- **Detección de terreno** protege frente a respuestas inexactas en texto generado por IA por LLMs. Los LLM públicos usan los datos disponibles en el momento en que se entrenaron. Sin embargo, los datos se pueden introducir después del entrenamiento original del modelo o se pueden compilar en datos privados. Una respuesta con base es una en la que la salida del modelo se basa en la información de origen. Una respuesta en primer plano es una en la que la salida del modelo varía de la información de origen. La detección de la base incluye una opción de razonamiento en la respuesta de la API. Esto agrega un razonamiento campo que explica cualquier detección de no en primer plano. Sin embargo, el razonamiento aumenta el tiempo de procesamiento y los costos.
+- **Detección de terreno** protege frente a respuestas inexactas en texto generado por IA por LLMs. Los [LLM](../otro/conceptos-tecnicos.md#llm-large-language-model) públicos usan los datos disponibles en el momento en que se entrenaron. Sin embargo, los datos se pueden introducir después del entrenamiento original del modelo o se pueden compilar en datos privados. Una respuesta con base es una en la que la salida del modelo se basa en la información de origen. Una respuesta en primer plano es una en la que la salida del modelo varía de la información de origen. La detección de la base incluye una opción de razonamiento en la respuesta de la [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones). Esto agrega un razonamiento campo que explica cualquier detección de no en primer plano. Sin embargo, el razonamiento aumenta el tiempo de procesamiento y los costos.
 
 ### Protección del contenido de la imagen
 
@@ -81,7 +81,7 @@ Seguridad del contenido de Azure AI es un servicio de inteligencia artificial di
 
 ### Educación
 
-El número de plataformas de aprendizaje y sitios educativos en línea crece rápidamente, y cada vez se agrega más información. Los educadores deben estar seguros de que los estudiantes no están expuestos a contenidos inapropiados ni están introduciendo solicitudes perjudiciales en los LLM.
+El número de plataformas de aprendizaje y sitios educativos en línea crece rápidamente, y cada vez se agrega más información. Los educadores deben estar seguros de que los estudiantes no están expuestos a contenidos inapropiados ni están introduciendo solicitudes perjudiciales en los [LLM](../otro/conceptos-tecnicos.md#llm-large-language-model).
 
 ### Redes sociales
 
@@ -89,7 +89,7 @@ Las plataformas de redes sociales son dinámicas y rápidas, lo que requiere mod
 
 ### Marcas
 
-El material ofensivo puede dañar una marca y evitar que los clientes contribuyan. Quieren tener la seguridad de que el material inapropiado puede identificarse y eliminarse rápidamente. Las marcas también están agregando servicios de IA generativa para ayudar a las personas a comunicarse con ellas y, por lo tanto, necesitan protegerse de los malos actores que intentan explotar los modelos de lenguaje grandes (LLM).
+El material ofensivo puede dañar una marca y evitar que los clientes contribuyan. Quieren tener la seguridad de que el material inapropiado puede identificarse y eliminarse rápidamente. Las marcas también están agregando servicios de [IA generativa](../otro/conceptos-tecnicos.md#ia-generativa) para ayudar a las personas a comunicarse con ellas y, por lo tanto, necesitan protegerse de los malos actores que intentan explotar los modelos de lenguaje grandes ([LLM](../otro/conceptos-tecnicos.md#llm-large-language-model)).
 
 ### Comercio electrónico
 
@@ -101,7 +101,7 @@ Los juegos son un ámbito difícil de moderar debido a sus gráficos muy visuale
 
 ### Servicios de IA generativa
 
-Las organizaciones usan cada vez más servicios de IA generativa para permitir el acceso a datos internos más fácilmente. Para mantener la integridad y la seguridad de los datos internos, se deben comprobar las indicaciones del usuario y las salidas generadas por la IA para evitar el uso malintencionado de estos sistemas.
+Las organizaciones usan cada vez más servicios de [IA generativa](../otro/conceptos-tecnicos.md#ia-generativa) para permitir el acceso a datos internos más fácilmente. Para mantener la integridad y la seguridad de los datos internos, se deben comprobar las indicaciones del usuario y las salidas generadas por la IA para evitar el uso malintencionado de estos sistemas.
 
 ### Noticias
 

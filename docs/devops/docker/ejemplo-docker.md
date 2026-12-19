@@ -1,12 +1,12 @@
 # Docker: Containerización para Principiantes
 
-Aprende cómo containerizar tus aplicaciones con Docker y simplifica el deployment.
+Aprende cómo containerizar tus aplicaciones con [Docker](../../otro/conceptos-tecnicos.md#docker) y simplifica el deployment.
 
 ## 📌 Resumen
 
 - **Dificultad**: Intermedio
 - **Tiempo de lectura**: 15 minutos
-- **Requisitos**: Docker instalado
+- **Requisitos**: [Docker](../../otro/conceptos-tecnicos.md#docker) instalado
 
 ## ¿Qué es Docker?
 
@@ -16,7 +16,7 @@ Aprende cómo containerizar tus aplicaciones con Docker y simplifica el deployme
 
 ✅ Consistencia entre desarrollo y producción  
 ✅ Aislamiento de aplicaciones  
-✅ Escalabilidad fácil  
+✅ [Escalabilidad](../../otro/conceptos-tecnicos.md#escalabilidad) fácil  
 ✅ Deployment rápido  
 
 ## Conceptos básicos
@@ -28,7 +28,7 @@ Una imagen es una plantilla que define cómo debe ser tu [contenedor](../../otro
 Un [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) es una instancia en ejecución de una imagen.
 
 ### Registros
-Repositorios centralizados de imágenes ([Container Registry](../../otro/conceptos-tecnicos.md#container-registry), [Docker Hub](../../otro/conceptos-tecnicos.md#docker), GitHub Container Registry).
+Repositorios centralizados de imágenes ([Container Registry](../../otro/conceptos-tecnicos.md#container-registry), [Docker Hub](../../otro/conceptos-tecnicos.md#docker), [GitHub](../../otro/conceptos-tecnicos.md#github) [Container Registry](../../otro/conceptos-tecnicos.md#container-registry)).
 
 ## Tu primer Dockerfile
 
@@ -147,7 +147,7 @@ if __name__ == '__main__':
 
 ## Conclusión
 
-Docker es esencial en el desarrollo moderno. Aprende a containerizar tus aplicaciones y simplifica toda tu pipeline de deployment.
+[Docker](../../otro/conceptos-tecnicos.md#docker) es esencial en el desarrollo moderno. Aprende a containerizar tus aplicaciones y simplifica toda tu pipeline de deployment.
 
 ---
 

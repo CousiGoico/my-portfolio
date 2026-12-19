@@ -11,13 +11,13 @@ tags:
 description: "Trabaja con las caches de Github Actions. gh cache delete Definición Elimina las caches de Github Actions Sintaxis gh cache delete [| | –all] [flags] Argumentos -a, –all: elimina todas las caches. -R, –repo <[HOST/]OWNER/REPO>: selecciona otro repositorio usando el formato [HOST/]OWNER/REPO. Ejemplos gh cache delete 1234 // By id gh cache delete cache-key // By cache-key gh cache delete 1234 --repo cli/cli gh cache delete --all gh cache list Definición Lista las caches de Github Actions."
 ---
 
-Trabaja con las caches de Github Actions.
+Trabaja con las caches de [Github](../../otro/conceptos-tecnicos.md#github) Actions.
 
 ## gh cache delete
 
 #### Definición
 
-Elimina las caches de Github Actions
+Elimina las caches de [Github](../../otro/conceptos-tecnicos.md#github) Actions
 
 #### Sintaxis
 
@@ -45,7 +45,7 @@ gh cache delete [|  | –all] [flags]
 
 #### Definición
 
-Lista las caches de Github Actions.
+Lista las caches de [Github](../../otro/conceptos-tecnicos.md#github) Actions.
 
 #### Sintaxis
 

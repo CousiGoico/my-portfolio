@@ -1,4 +1,4 @@
-# Conceptos Técnicos
+# Glosario de Conceptos Técnicos
 
 ## 📋 Índice
 
@@ -33,6 +33,18 @@
 
 ## A
 
+### App Service
+Servicio administrado de Azure para alojar aplicaciones web, APIs y trabajos. Proporciona despliegues con ranuras, integración continua, escalado automático y compatibilidad con varios runtimes.
+
+### Application Insights
+Servicio de Azure Monitor que recopila telemetría de aplicaciones, como solicitudes, excepciones, métricas y dependencias. Permite supervisar el rendimiento y diagnosticar fallos.
+
+### Azure AI Foundry
+Plataforma unificada de Microsoft para explorar, crear, probar y desplegar soluciones de inteligencia artificial. Incluye modelos, herramientas de evaluación y seguridad de contenido.
+
+### Azure OpenAI
+Servicio de Azure para utilizar modelos de OpenAI en la generación de texto, código e imágenes mediante API REST y SDK.
+
 ### API (Interfaz de Programación de Aplicaciones)
 Conjunto de reglas y protocolos que permite que diferentes aplicaciones se comuniquen entre sí. Una API define los métodos y formatos de datos que las aplicaciones pueden usar para solicitar y intercambiar información. Por ejemplo, una API REST permite acceder a recursos a través de endpoints HTTP.
 
@@ -45,6 +57,9 @@ Proceso de verificar la identidad de un usuario o sistema. Confirma que la perso
 ---
 
 ## B
+
+### Blazor
+Framework de Microsoft para crear interfaces web interactivas con C# y Razor. Puede ejecutarse con WebAssembly en el navegador o mediante una conexión interactiva con el servidor.
 
 ### Backend
 Parte del software que se ejecuta en el servidor. Es responsable de la lógica de negocio, procesamiento de datos y comunicación con bases de datos. Los usuarios no interactúan directamente con el backend, pero todo lo que ven en el frontend depende de él.
@@ -61,6 +76,21 @@ Aplicación automatizada que interactúa con usuarios en Telegram. Puede recibir
 
 ### C#
 Lenguaje de programación orientado a objetos desarrollado por Microsoft. Se ejecuta en .NET Framework o .NET Core. Combina la potencia de C++ con la simplicidad de Visual Basic, con características modernas como LINQ y programación asincrónica.
+
+### C# 13
+Versión introducida con .NET 9. Añade mejoras como parámetros params sobre colecciones, tipos lock mejorados, propiedades parciales y capacidades ampliadas para tipos ref struct.
+
+### C# 14
+Versión introducida con .NET 10. Introduce miembros de extensión, la palabra clave field, modificadores en expresiones lambda y mejoras para Span y tipos parciales.
+
+### C# 15
+Versión preparada para .NET 11. Amplía el lenguaje con tipos unión, jerarquías cerradas, indexadores de extensión, control de flujo etiquetado y mejoras en memoria unsafe.
+
+### Custom Vision
+Servicio de Azure AI para entrenar clasificadores de imágenes y detectores de objetos personalizados a partir de datos propios.
+
+### Content Safety
+Servicio de Azure AI que detecta y filtra contenido potencialmente dañino en texto e imágenes.
 
 ### CLI (Interfaz de Línea de Comandos)
 Interfaz de usuario basada en texto que permite interactuar con programas escribiendo comandos. Por ejemplo, Azure CLI permite gestionar recursos de Azure desde la terminal sin usar el portal gráfico.
@@ -83,6 +113,9 @@ Repositorio central para almacenar, gestionar y distribuir imágenes de contened
 ---
 
 ## D
+
+### Dapr
+Runtime portátil que proporciona bloques reutilizables para aplicaciones distribuidas, como publicación y suscripción, administración de estado, secretos e invocación de servicios.
 
 ### Database (Base de Datos)
 Sistema organizado para almacenar, recuperar y gestionar datos. Puede ser relacional (SQL Server, PostgreSQL) o no relacional (MongoDB, Cosmos DB). Las bases de datos permiten aplicaciones acceder y modificar datos eficientemente.
@@ -146,6 +179,12 @@ Protocolo de aplicación usado para transferir datos en la web. Basado en client
 
 ## I
 
+### IA Generativa
+Tipo de inteligencia artificial que crea contenido nuevo, como texto, imágenes, audio, vídeo o código, mediante modelos de lenguaje grandes.
+
+### Inferencia
+Proceso de utilizar un modelo de Machine Learning ya entrenado para realizar una predicción o generar una salida a partir de datos nuevos.
+
 ### Infraestructura como Código (IaC)
 Práctica de describir y gestionar infraestructura (servidores, redes, almacenamiento) usando código. Permite versionar, automatizar y reproducir entornos. Herramientas: Terraform, ARM Templates, Pulumi.
 
@@ -179,6 +218,12 @@ Lenguaje de consulta usado en Azure Data Explorer y Azure Monitor. Permite anali
 
 ## L
 
+### llama.cpp
+Implementación eficiente escrita en C/C++ para ejecutar modelos de lenguaje grandes localmente en CPU o aceleradores.
+
+### LLM (Large Language Model)
+Modelo de lenguaje entrenado con grandes volúmenes de texto que puede comprender instrucciones y generar contenido.
+
 ### Linting
 Análisis automático de código para detectar errores, violaciones de estilo y problemas potenciales. Herramientas como ESLint (JavaScript) o Pylint (Python) ayudan a mantener código limpio y consistente.
 
@@ -188,6 +233,9 @@ Característica de .NET que permite realizar consultas sobre colecciones de dato
 ---
 
 ## M
+
+### Machine Learning
+Disciplina de la inteligencia artificial que permite a un sistema aprender patrones a partir de datos para clasificar, predecir, agrupar o generar resultados.
 
 ### Middleware
 Software que actúa como intermediario entre diferentes componentes de una aplicación o entre aplicaciones. En APIs, procesa solicitudes antes de llegar al controlador. Puede autenticar, validar, registrar o transformar datos.
@@ -212,8 +260,14 @@ Máquina virtual que actúa como dispositivo de red (firewall, proxy, router). P
 
 ## O
 
+### ODD (Organic-Driven Development)
+Enfoque de desarrollo incremental guiado por feedback real, métricas de producción y aprendizaje continuo.
+
 ### Objeto en Programación
 Instancia de una clase que contiene datos (propiedades) y comportamiento (métodos). Fundamental en programación orientada a objetos. Ejemplo: un objeto Usuario con propiedades como nombre y edad.
+
+### Ollama
+Herramienta para ejecutar modelos de lenguaje grandes de forma local, crear variantes personalizadas y consumirlos mediante una API.
 
 ### OpenID Connect
 Protocolo de autenticación construido sobre OAuth 2.0. Permite que aplicaciones verifiquen la identidad de usuarios y obtengan información básica de perfil.
@@ -244,12 +298,18 @@ Lenguaje de programación interpretado, de alto nivel y versátil. Enfatiza legi
 
 ## Q
 
+### QuickGrid
+Componente de Blazor para crear tablas interactivas con poco código, incluyendo ordenación, títulos y plantillas de columnas.
+
 ### Query (Consulta)
 Solicitud de datos a una base de datos o servicio. En SQL, un query puede buscar, filtrar, agrupar y transformar datos. En APIs REST, corresponde a parámetros URL que especifican qué datos se desean.
 
 ---
 
 ## R
+
+### RAG (Retrieval-Augmented Generation)
+Patrón que combina la recuperación de información propia con la generación de un modelo de lenguaje para producir respuestas basadas en contexto relevante.
 
 ### React
 Librería JavaScript para construir interfaces de usuario con componentes reutilizables. Utiliza Virtual DOM para optimizar actualizaciones. Desarrollado por Facebook, ahora mantenido por Meta.
@@ -266,6 +326,9 @@ En contexto de seguridad, define qué permisos tiene un usuario o aplicación. E
 ---
 
 ## S
+
+### SDD (Spec-Driven Development)
+Enfoque de desarrollo en el que la especificación, los contratos y los criterios de aceptación son el artefacto principal antes de implementar el código.
 
 ### Service Endpoint
 Punto de acceso de red de un servicio Azure. Permite conectarse a servicios como Storage o SQL Database directamente desde una VNet sin pasar por internet público.
@@ -369,5 +432,5 @@ Modelo de seguridad que asume que ningún usuario o dispositivo es confiable de 
 
 ---
 
-**Última actualización**: 2024
+**Última actualización**: 2026
 **Autor**: Cousi - CousiBlog

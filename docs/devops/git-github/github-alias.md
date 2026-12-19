@@ -38,7 +38,7 @@ Elimina el alias.
 
 #### Definición
 
-Importa alias desde un fichero YAML. Los alias deben ser definidos como un mapa en el YAML, donde las claves representan los alias y los valores representan las expansiones.
+Importa alias desde un fichero [YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language). Los alias deben ser definidos como un mapa en el [YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language), donde las claves representan los alias y los valores representan las expansiones.
 
 ```
     bugs: issue list --label=bug
@@ -48,9 +48,9 @@ Importa alias desde un fichero YAML. Los alias deben ser definidos como un mapa 
         --label=enhancement
 ```
 
-Utilice “-” para leer alias (en formato YAML) desde la entrada estándar.
+Utilice “-” para leer alias (en formato [YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language)) desde la entrada estándar.
 
-> ***NOTA***: El resultado del comando gh “alias list” se puede utilizar para generar un archivo YAML que contenga sus alias, que puede utilizar para importarlos de una máquina a otra. Ejecute “gh help alias list” para obtener más información.
+> ***NOTA***: El resultado del comando gh “alias list” se puede utilizar para generar un archivo [YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language) que contenga sus alias, que puede utilizar para importarlos de una máquina a otra. Ejecute “gh help alias list” para obtener más información.
 
 #### Sintaxis
 

@@ -21,13 +21,13 @@ description: "Qué es Ollama, qué puede hacer, cómo usar su CLI y API, qué mo
 - **Tiempo de lectura**: 18 minutos
 - **Última actualización**: 2026
 
-**Ollama** es una plataforma para descargar, ejecutar y gestionar modelos de lenguaje abiertos en un equipo local o en un servidor propio. Facilita tareas que con otras soluciones pueden requerir instalaciones complejas: gestionar el modelo, cargarlo en memoria, exponer una API y enviarlo mediante una interfaz de chat.
+**[Ollama](../otro/conceptos-tecnicos.md#ollama)** es una plataforma para descargar, ejecutar y gestionar modelos de lenguaje abiertos en un equipo local o en un servidor propio. Facilita tareas que con otras soluciones pueden requerir instalaciones complejas: gestionar el modelo, cargarlo en memoria, exponer una [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) y enviarlo mediante una interfaz de chat.
 
-No necesitas mantener el código de inferencia ni configurar manualmente formatos de modelo para empezar. Ollama administra la instalación del modelo y ofrece una CLI, una aplicación de escritorio y una API HTTP local en el puerto `11434`.
+No necesitas mantener el código de [inferencia](../otro/conceptos-tecnicos.md#inferencia) ni configurar manualmente formatos de modelo para empezar. [Ollama](../otro/conceptos-tecnicos.md#ollama) administra la instalación del modelo y ofrece una [CLI](../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos), una aplicación de escritorio y una [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) [HTTP](../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto) local en el puerto `11434`.
 
 ## Qué puede hacer Ollama
 
-Ollama permite ejecutar modelos para resolver distintas tareas:
+[Ollama](../otro/conceptos-tecnicos.md#ollama) permite ejecutar modelos para resolver distintas tareas:
 
 - **Generar texto**: redactar, resumir, traducir y reformular.
 - **Responder preguntas**: conversar con contexto o basarse en información proporcionada.
@@ -35,21 +35,21 @@ Ollama permite ejecutar modelos para resolver distintas tareas:
 - **Usar herramientas**: permitir que un modelo produzca llamadas que una aplicación pueda ejecutar.
 - **Analizar imágenes**: trabajar con modelos multimodales cuando admiten visión.
 - **Crear embeddings**: convertir texto en vectores para búsqueda semántica y recuperación.
-- **Generar salida estructurada**: pedir respuestas compatibles con JSON o con esquemas definidos.
+- **Generar salida estructurada**: pedir respuestas compatibles con [JSON](../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) o con esquemas definidos.
 - **Aplicar un comportamiento personalizado**: crear variantes de un modelo con una plantilla, un mensaje de sistema y parámetros específicos.
-- **Servir aplicaciones locales**: exponer el motor mediante una API compatible con aplicaciones existentes.
+- **Servir aplicaciones locales**: exponer el motor mediante una [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) compatible con aplicaciones existentes.
 
-Es importante distinguir la generación del modelo de la ejecución del programa. Ollama puede ejecutar el modelo, gestionar memoria y ofrecer endpoints HTTP, pero no añade por sí solo acceso a archivos, bases de datos o herramientas externas. La aplicación cliente debe decidir qué acciones autoriza.
+Es importante distinguir la generación del modelo de la ejecución del programa. [Ollama](../otro/conceptos-tecnicos.md#ollama) puede ejecutar el modelo, gestionar memoria y ofrecer endpoints [HTTP](../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto), pero no añade por sí solo acceso a archivos, bases de datos o herramientas externas. La aplicación cliente debe decidir qué acciones autoriza.
 
 ## Instalación y primer uso
 
-En Windows, macOS y Linux puedes descargar Ollama desde su sitio oficial. Después, abre una terminal y descarga y ejecuta un modelo:
+En Windows, macOS y Linux puedes descargar [Ollama](../otro/conceptos-tecnicos.md#ollama) desde su sitio oficial. Después, abre una terminal y descarga y ejecuta un modelo:
 
 ```bash
 ollama run llama3.2
 ```
 
-Si el modelo no está descargado, Ollama lo obtiene automáticamente. La primera conversación se inicia con `>>>`; escribe `/exit` para salir.
+Si el modelo no está descargado, [Ollama](../otro/conceptos-tecnicos.md#ollama) lo obtiene automáticamente. La primera conversación se inicia con `>>>`; escribe `/exit` para salir.
 
 También puedes descargar el modelo sin iniciar el chat:
 
@@ -65,7 +65,7 @@ Al elegir un modelo hay que tener en cuenta el tamaño de descarga, la RAM o VRA
 
 ## Ollama CLI
 
-La interfaz de línea de comandos permite administrar todo el ciclo de vida local del modelo.
+La [interfaz de línea de comandos](../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) permite administrar todo el ciclo de vida local del modelo.
 
 | Comando | Función |
 |---|---|
@@ -78,7 +78,7 @@ La interfaz de línea de comandos permite administrar todo el ciclo de vida loca
 | `ollama stop <modelo>` | Descarga un modelo de memoria |
 | `ollama rm <modelo>` | Elimina un modelo local |
 | `ollama cp <origen> <destino>` | Copia un modelo |
-| `ollama serve` | Inicia el servidor Ollama |
+| `ollama serve` | Inicia el servidor [Ollama](../otro/conceptos-tecnicos.md#ollama) |
 
 Ejemplo para listar los modelos instalados:
 
@@ -119,7 +119,7 @@ El `Modelfile` no reentrena el modelo; prepara una configuración reutilizable s
 
 ## API local
 
-El servidor Ollama expone una API HTTP en `http://localhost:11434`. Una conversación puede enviarse con `curl`:
+El servidor [Ollama](../otro/conceptos-tecnicos.md#ollama) expone una [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) [HTTP](../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto) en `http://localhost:11434`. Una conversación puede enviarse con `curl`:
 
 ```bash
 curl http://localhost:11434/api/chat \
@@ -133,7 +133,7 @@ curl http://localhost:11434/api/chat \
   }'
 ```
 
-Ollama también ofrece compatibilidad parcial con la API de OpenAI. Esto permite reutilizar clientes existentes mediante una URL similar a `http://localhost:11434/v1/`, cambiando la clave por un valor que el SDK espere y manteniendo el modelo local.
+[Ollama](../otro/conceptos-tecnicos.md#ollama) también ofrece compatibilidad parcial con la [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) de OpenAI. Esto permite reutilizar clientes existentes mediante una [URL](../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) similar a `http://localhost:11434/v1/`, cambiando la clave por un valor que el SDK espere y manteniendo el modelo local.
 
 ```python
 from openai import OpenAI
@@ -154,11 +154,11 @@ response = client.chat.completions.create(
 print(response.choices[0].message.content)
 ```
 
-La API local es útil para integrar Ollama con aplicaciones web, agentes, scripts y servicios internos. Si se publica fuera del equipo, conviene protegerla mediante autenticación, red privada y cifrado.
+La [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) local es útil para integrar [Ollama](../otro/conceptos-tecnicos.md#ollama) con aplicaciones web, agentes, scripts y servicios internos. Si se publica fuera del equipo, conviene protegerla mediante [autenticación](../otro/conceptos-tecnicos.md#autenticacion), red privada y cifrado.
 
 ## Principales modelos disponibles
 
-El catálogo de Ollama cambia con frecuencia y cada familia incluye varias variantes y cuantizaciones. Entre las familias que suelen aparecer en su biblioteca destacan:
+El catálogo de [Ollama](../otro/conceptos-tecnicos.md#ollama) cambia con frecuencia y cada familia incluye varias variantes y cuantizaciones. Entre las familias que suelen aparecer en su biblioteca destacan:
 
 | Familia | Uso habitual | Consideración |
 |---|---|---|
@@ -182,7 +182,7 @@ ollama pull mistral
 ollama pull phi4
 ```
 
-La disponibilidad exacta, el nombre de las etiquetas y los tamaños pueden variar. Consulta el catálogo oficial con `ollama list` para ver lo instalado y la biblioteca de Ollama para conocer el modelo más adecuado.
+La disponibilidad exacta, el nombre de las etiquetas y los tamaños pueden variar. [Consulta](../otro/conceptos-tecnicos.md#query-consulta) el catálogo oficial con `ollama list` para ver lo instalado y la biblioteca de [Ollama](../otro/conceptos-tecnicos.md#ollama) para conocer el modelo más adecuado.
 
 !!! tip "Cómo elegir"
     Empieza con un modelo pequeño y un contexto limitado. Mide calidad, latencia y consumo, y solo cambia a un modelo mayor si la mejora justifica el coste.
@@ -191,11 +191,11 @@ La disponibilidad exacta, el nombre de las etiquetas y los tamaños pueden varia
 
 ### Ejecución local
 
-En una ejecución completamente local, los prompts y respuestas permanecen en el equipo. Ollama descarga los pesos del modelo desde su registro, pero la inferencia puede realizarse sin enviar el contenido de cada conversación a un servicio externo.
+En una ejecución completamente local, los prompts y respuestas permanecen en el equipo. [Ollama](../otro/conceptos-tecnicos.md#ollama) descarga los pesos del modelo desde su registro, pero la [inferencia](../otro/conceptos-tecnicos.md#inferencia) puede realizarse sin enviar el contenido de cada conversación a un servicio externo.
 
 Esto reduce el riesgo de exposición a proveedores remotos, aunque no elimina todos los riesgos. Los documentos introducidos en prompts, los archivos incluidos por una aplicación y los resultados generados siguen siendo datos sensibles dentro del equipo. Debes controlar:
 
-- los permisos de las aplicaciones que usan Ollama,
+- los permisos de las aplicaciones que usan [Ollama](../otro/conceptos-tecnicos.md#ollama),
 - los ficheros disponibles para el contexto o los agentes,
 - los logs locales y la persistencia de conversaciones,
 - las copias de seguridad,
@@ -204,70 +204,70 @@ Esto reduce el riesgo de exposición a proveedores remotos, aunque no elimina to
 
 ### Modo local y nube
 
-Ollama puede ofrecer funciones de nube, como modelos alojados y búsqueda web. En ese caso el contenido necesario se procesa en el proveedor correspondiente. Usa únicamente la versión local si quieres garantizar que no abandona el equipo.
+[Ollama](../otro/conceptos-tecnicos.md#ollama) puede ofrecer funciones de nube, como modelos alojados y búsqueda web. En ese caso el contenido necesario se procesa en el proveedor correspondiente. Usa únicamente la versión local si quieres garantizar que no abandona el equipo.
 
-La política y configuración vigentes deben revisarse antes de habilitar funciones de nube en entornos empresariales. El hecho de que la inferencia habitual sea local no convierte automáticamente todo el uso de Ollama en local.
+La política y configuración vigentes deben revisarse antes de habilitar funciones de nube en entornos empresariales. El hecho de que la [inferencia](../otro/conceptos-tecnicos.md#inferencia) habitual sea local no convierte automáticamente todo el uso de [Ollama](../otro/conceptos-tecnicos.md#ollama) en local.
 
 ### Seguridad del servidor
 
-Por defecto, Ollama enlaza con `127.0.0.1:11434`, por lo que no debería ser accesible desde otros equipos. Cambiar `OLLAMA_HOST` para enlazar con una interfaz de red expone el puerto.
+Por defecto, [Ollama](../otro/conceptos-tecnicos.md#ollama) enlaza con `127.0.0.1:11434`, por lo que no debería ser accesible desde otros equipos. Cambiar `OLLAMA_HOST` para enlazar con una interfaz de red expone el puerto.
 
 Antes de habilitar acceso remoto:
 
 1. Usa una red privada o un túnel protegido.
-2. Añade autenticación y cifrado en el punto de entrada.
-3. Limita la exposición mediante firewall.
+2. Añade [autenticación](../otro/conceptos-tecnicos.md#autenticacion) y cifrado en el punto de entrada.
+3. Limita la exposición mediante [firewall](../otro/conceptos-tecnicos.md#firewall).
 4. Configura `OLLAMA_ORIGINS` solo para los orígenes necesarios.
 5. Protege los logs, las conversaciones y las herramientas conectadas.
-6. Ejecuta Ollama con privilegios mínimos.
+6. Ejecuta [Ollama](../otro/conceptos-tecnicos.md#ollama) con privilegios mínimos.
 7. Vigila el consumo de memoria y los procesos cargados.
 
-Ollama no debería quedar publicado directamente en Internet sin controles adicionales. El servidor puede consumir muchos recursos y permitir acciones costosas si otras aplicaciones pueden llamarlo libremente.
+[Ollama](../otro/conceptos-tecnicos.md#ollama) no debería quedar publicado directamente en Internet sin controles adicionales. El servidor puede consumir muchos recursos y permitir acciones costosas si otras aplicaciones pueden llamarlo libremente.
 
 ## Ollama y llama.cpp
 
-Cuando se habla de **“Ollama C++”**, normalmente se hace referencia a **llama.cpp**, el motor de inferencia escrito en C/C++ que permite ejecutar modelos mediante formatos GGUF y optimizaciones para CPU y GPU.
+Cuando se habla de **“[Ollama](../otro/conceptos-tecnicos.md#ollama) C++”**, normalmente se hace referencia a **[llama.cpp](../otro/conceptos-tecnicos.md#llamacpp)**, el motor de [inferencia](../otro/conceptos-tecnicos.md#inferencia) escrito en C/C++ que permite ejecutar modelos mediante formatos GGUF y optimizaciones para CPU y GPU.
 
-No existe una aplicación independiente llamada “Ollama C++” que sea el equivalente oficial a Ollama. La relación es la siguiente:
+No existe una aplicación independiente llamada “[Ollama](../otro/conceptos-tecnicos.md#ollama) C++” que sea el equivalente oficial a [Ollama](../otro/conceptos-tecnicos.md#ollama). La relación es la siguiente:
 
-- **llama.cpp** proporciona inferencia eficiente, herramientas de bajo nivel y formatos como GGUF.
-- **Ollama** añade una experiencia de gestión de modelos, CLI, servidor HTTP, Modelfiles y API.
-- Ollama puede empaquetar o integrar componentes compatibles con el ecosistema C/C++/ggml.
+- **[llama.cpp](../otro/conceptos-tecnicos.md#llamacpp)** proporciona [inferencia](../otro/conceptos-tecnicos.md#inferencia) eficiente, herramientas de bajo nivel y formatos como GGUF.
+- **[Ollama](../otro/conceptos-tecnicos.md#ollama)** añade una experiencia de gestión de modelos, [CLI](../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos), servidor [HTTP](../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto), Modelfiles y [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones).
+- [Ollama](../otro/conceptos-tecnicos.md#ollama) puede empaquetar o integrar componentes compatibles con el ecosistema C/C++/ggml.
 
-Con llama.cpp puedes descargar un GGUF y lanzar directamente herramientas como `llama-cli` o `llama-server`; con Ollama puedes instalar y administrar modelos mediante nombres y etiquetas. Ollama está optimizado para una experiencia sencilla; llama.cpp ofrece mayor control sobre archivos, cuantizaciones, parámetros, backends y compilación.
+Con [llama.cpp](../otro/conceptos-tecnicos.md#llamacpp) puedes descargar un GGUF y lanzar directamente herramientas como `llama-cli` o `llama-server`; con [Ollama](../otro/conceptos-tecnicos.md#ollama) puedes instalar y administrar modelos mediante nombres y etiquetas. [Ollama](../otro/conceptos-tecnicos.md#ollama) está optimizado para una experiencia sencilla; [llama.cpp](../otro/conceptos-tecnicos.md#llamacpp) ofrece mayor control sobre archivos, cuantizaciones, parámetros, backends y compilación.
 
-Ejemplo conceptual con llama.cpp:
+Ejemplo conceptual con [llama.cpp](../otro/conceptos-tecnicos.md#llamacpp):
 
 ```bash
 llama-cli -hf ggml-org/Qwen3.5-0.8B-GGUF
 ```
 
-Ejemplo equivalente para la experiencia Ollama:
+Ejemplo equivalente para la experiencia [Ollama](../otro/conceptos-tecnicos.md#ollama):
 
 ```bash
 ollama run qwen3
 ```
 
-Los comandos exactos de llama.cpp pueden variar entre versiones. Consulta siempre la documentación incluida en la versión que tengas instalada.
+Los comandos exactos de [llama.cpp](../otro/conceptos-tecnicos.md#llamacpp) pueden variar entre versiones. [Consulta](../otro/conceptos-tecnicos.md#query-consulta) siempre la documentación incluida en la versión que tengas instalada.
 
 ## Ollama frente a llama.cpp
 
-| Característica | Ollama | llama.cpp |
+| Característica | [Ollama](../otro/conceptos-tecnicos.md#ollama) | [llama.cpp](../otro/conceptos-tecnicos.md#llamacpp) |
 |---|---|---|
 | Gestión de modelos por nombre | Sí | Depende de cómo descargues y organices GGUF |
-| API local | Sí | Sí, mediante el servidor |
-| CLI sencilla | Sí | Completa, con muchas opciones |
+| [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) local | Sí | Sí, mediante el servidor |
+| [CLI](../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) sencilla | Sí | Completa, con muchas opciones |
 | Modelfiles y variantes | Sí | Principalmente mediante parámetros y plantillas |
 | Compatibilidad con OpenAI | Parcial/implementada por endpoints | Disponible según las herramientas y versión |
 | Control técnico | Medio | Alto |
 | Configuración inicial | Baja | Media o alta |
 | Ideal para | Aplicaciones locales rápidas y prototipos | Investigación, integración embebida y control fino |
 
-En muchos equipos conviene empezar con Ollama para validar una aplicación y pasar a llama.cpp si después se necesitan optimizaciones específicas o compilaciones personalizadas.
+En muchos equipos conviene empezar con [Ollama](../otro/conceptos-tecnicos.md#ollama) para validar una aplicación y pasar a [llama.cpp](../otro/conceptos-tecnicos.md#llamacpp) si después se necesitan optimizaciones específicas o compilaciones personalizadas.
 
 ## Ejemplo práctico: API con FastAPI
 
-Ollama puede actuar como motor local de una API propia:
+[Ollama](../otro/conceptos-tecnicos.md#ollama) puede actuar como motor local de una [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) propia:
 
 ```python
 from fastapi import FastAPI
@@ -303,7 +303,7 @@ pip install fastapi uvicorn openai
 uvicorn app:app --reload
 ```
 
-La aplicación seguirá teniendo Ollama como dependencia local y no enviará los prompts a un proveedor remoto mientras no se active un modelo o función de nube.
+La aplicación seguirá teniendo [Ollama](../otro/conceptos-tecnicos.md#ollama) como dependencia local y no enviará los prompts a un proveedor remoto mientras no se active un modelo o función de nube.
 
 ## Buenas prácticas
 
@@ -314,18 +314,18 @@ La aplicación seguirá teniendo Ollama como dependencia local y no enviará los
     Limita el tamaño de los contextos y valida entradas antes de enviarlas al modelo.
 
 !!! warning "Advertencia"
-    Las respuestas locales pueden ser incorrectas o inventadas. Ollama no garantiza exactitud; las tareas críticas necesitan validación y revisión humana.
+    Las respuestas locales pueden ser incorrectas o inventadas. [Ollama](../otro/conceptos-tecnicos.md#ollama) no garantiza exactitud; las tareas críticas necesitan validación y revisión humana.
 
 !!! warning "Advertencia"
     Si conectas el modelo a herramientas o bases de datos, aplica permisos mínimos, confirmaciones humanas y registros de auditoría.
 
 ## Conclusión
 
-Ollama es una forma práctica de descargar, ejecutar y administrar modelos de IA en local. Su mayor ventaja es reunir la gestión de modelos, la CLI y una API HTTP en una experiencia sencilla. También puede integrarse con aplicaciones mediante compatibilidad OpenAI, herramientas y salida estructurada.
+[Ollama](../otro/conceptos-tecnicos.md#ollama) es una forma práctica de descargar, ejecutar y administrar modelos de IA en local. Su mayor ventaja es reunir la gestión de modelos, la [CLI](../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) y una [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) [HTTP](../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto) en una experiencia sencilla. También puede integrarse con aplicaciones mediante compatibilidad OpenAI, herramientas y salida estructurada.
 
 Su privacidad depende del modo de uso: la ejecución local mantiene los datos en el equipo, mientras que las funciones de nube procesan contenido fuera de él. Para entornos profesionales conviene fijar la configuración de red, aplicar controles de acceso y proteger las herramientas disponibles para el modelo.
 
-Si necesitas rapidez y facilidad, Ollama suele ser el punto de entrada adecuado. Si necesitas control avanzado sobre GGUF, cuantización, compilación o backends, llama.cpp ofrece un nivel de configuración más profundo.
+Si necesitas rapidez y facilidad, [Ollama](../otro/conceptos-tecnicos.md#ollama) suele ser el punto de entrada adecuado. Si necesitas control avanzado sobre GGUF, cuantización, compilación o backends, [llama.cpp](../otro/conceptos-tecnicos.md#llamacpp) ofrece un nivel de configuración más profundo.
 
 ---
 

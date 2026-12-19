@@ -40,15 +40,15 @@ description: "Contenido ¿Qué es? Planes Carácteristicas Funiones de GitHub Co
 
 ## ¿Qué es?
 
-GitHub Copilot es un asistente de codificación de IA que te ayuda a escribir código más rápido y con menos esfuerzo.
+[GitHub](../../otro/conceptos-tecnicos.md#github) Copilot es un asistente de codificación de IA que te ayuda a escribir código más rápido y con menos esfuerzo.
 
 ## Planes
 
-- **GitHub Copilot Free** está disponible para desarrolladores individuales que no tienen acceso a Copilot desde una organización o empresa.
-- **GitHub Copilot Pro** incluye finalizaciones ilimitadas, acceso a modelos Premium en Copilot Chat, y una asignación mensual de solicitudes Premium.
-- **GitHub Copilot Pro+** incluye una mayor asignación de solicitudes Premium y acceso total a todos los modelos disponibles en Copilot Chat.
-- **GitHub Copilot Business** es para organizaciones con un plan GitHub Free o GitHub Team, o empresas en GitHub Enterprise Cloud. Este plan permite la administración centralizada y el control de directivas de Copilot para los miembros de la organización.
-- **GitHub Copilot Enterprise** está para empresas que usan GitHub Enterprise Cloud. Incluye todas las características de Copilot Business, además de funcionalidades adicionales de nivel empresarial. Los propietarios de empresa pueden asignar Copilot Enterprise o Copilot Business a organizaciones individuales.
+- **[GitHub](../../otro/conceptos-tecnicos.md#github) Copilot Free** está disponible para desarrolladores individuales que no tienen acceso a Copilot desde una organización o empresa.
+- **[GitHub](../../otro/conceptos-tecnicos.md#github) Copilot Pro** incluye finalizaciones ilimitadas, acceso a modelos Premium en Copilot Chat, y una asignación mensual de solicitudes Premium.
+- **[GitHub](../../otro/conceptos-tecnicos.md#github) Copilot Pro+** incluye una mayor asignación de solicitudes Premium y acceso total a todos los modelos disponibles en Copilot Chat.
+- **[GitHub](../../otro/conceptos-tecnicos.md#github) Copilot Business** es para organizaciones con un plan [GitHub](../../otro/conceptos-tecnicos.md#github) Free o [GitHub](../../otro/conceptos-tecnicos.md#github) Team, o empresas en [GitHub](../../otro/conceptos-tecnicos.md#github) Enterprise [Cloud](../../otro/conceptos-tecnicos.md#cloud-computacion-en-la-nube). Este plan permite la administración centralizada y el control de directivas de Copilot para los miembros de la organización.
+- **[GitHub](../../otro/conceptos-tecnicos.md#github) Copilot Enterprise** está para empresas que usan [GitHub](../../otro/conceptos-tecnicos.md#github) Enterprise [Cloud](../../otro/conceptos-tecnicos.md#cloud-computacion-en-la-nube). Incluye todas las características de Copilot Business, además de funcionalidades adicionales de nivel empresarial. Los propietarios de empresa pueden asignar Copilot Enterprise o Copilot Business a organizaciones individuales.
 
 ## Carácteristicas
 
@@ -62,7 +62,7 @@ Si usas VS Code, también puedes usar sugerencias de edición siguientes, lo que
 
 #### Copilot Chat
 
-Una interfaz de chat que le permite formular preguntas relacionadas con la codificación. GitHub Copilot Chat está disponible en el sitio web de GitHub, en GitHub Mobile, en IDE compatibles (Visual Studio Code, Visual Studio, en IDE de JetBrains, el IDE de Eclipse y Xcode), y en Windows Terminal. Los usuarios también pueden usar capacidades con Copilot Chat.
+Una interfaz de chat que le permite formular preguntas relacionadas con la codificación. [GitHub](../../otro/conceptos-tecnicos.md#github) Copilot Chat está disponible en el sitio web de [GitHub](../../otro/conceptos-tecnicos.md#github), en [GitHub](../../otro/conceptos-tecnicos.md#github) Mobile, en IDE compatibles (Visual Studio Code, Visual Studio, en IDE de JetBrains, el IDE de Eclipse y Xcode), y en Windows Terminal. Los usuarios también pueden usar capacidades con Copilot Chat.
 
 #### Copilot en el CLI
 
@@ -70,10 +70,10 @@ Una interfaz tipo chat en el terminal, donde puede realizar preguntas sobre la l
 
 #### Revisión de código de GitHub Copilot
 
-Sugerencias de revisión de código generadas por IA para ayudarte a escribir mejor código. Revisión del código de Copilot en el sitio web GitHub es una característica premium, disponible con los planes Copilot Pro, Copilot Pro+, Copilot Business y Copilot Enterprise. Hay dos tipos de revisión del código de Copilot:
+Sugerencias de revisión de código generadas por IA para ayudarte a escribir mejor código. Revisión del código de Copilot en el sitio web [GitHub](../../otro/conceptos-tecnicos.md#github) es una característica premium, disponible con los planes Copilot Pro, Copilot Pro+, Copilot Business y Copilot Enterprise. Hay dos tipos de revisión del código de Copilot:
 
 - **Revisión de la selección**: resalta la parte del código que quieras y pide una revisión inicial (solo disponible en VS Code)
-- **Revisión de los cambios**: solicita una revisión más minuciosa de todos los cambios ( disponible en VS Code y el sitio web de GitHub)
+- **Revisión de los cambios**: solicita una revisión más minuciosa de todos los cambios ( disponible en VS Code y el sitio web de [GitHub](../../otro/conceptos-tecnicos.md#github))
 
 > Warning
 >
@@ -82,17 +82,17 @@ Sugerencias de revisión de código generadas por IA para ayudarte a escribir me
 ##### Compatbilidad con lenguajes
 
 - C
-- C#
+- [C#](../../otro/conceptos-tecnicos.md#c)
 - C++
 - Go
 - Java
-- JavaScript
+- [JavaScript](../../otro/conceptos-tecnicos.md#javascript)
 - Kotlin
 - Markdown.
-- Python
+- [Python](../../otro/conceptos-tecnicos.md#python)
 - Ruby
 - Swift
-- TypeScript
+- [TypeScript](../../otro/conceptos-tecnicos.md#typescript)
 
 #### Copilot en pull requests
 
@@ -108,11 +108,11 @@ Finalización de texto generado por IA para ayudarle a escribir descripciones de
 
 #### GitHub Copilot Extensions (versión preliminar)
 
-GitHub Copilot Extensions son un tipo de GitHub App que integra la eficacia de las herramientas externas en GitHub Copilot Chat. Cualquier usuario puede desarrollar Copilot Extensions, para uso privado o público, y se puede compartir con otros usuarios a través de GitHub Marketplace.
+[GitHub](../../otro/conceptos-tecnicos.md#github) Copilot Extensions son un tipo de [GitHub](../../otro/conceptos-tecnicos.md#github) App que integra la eficacia de las herramientas externas en [GitHub](../../otro/conceptos-tecnicos.md#github) Copilot Chat. Cualquier usuario puede desarrollar Copilot Extensions, para uso privado o público, y se puede compartir con otros usuarios a través de [GitHub](../../otro/conceptos-tecnicos.md#github) Marketplace.
 
 #### Modelos de GitHub (versión preliminar)
 
-Llevar el poder de los modelos de lenguaje grandes y pequeños líderes del sector a los usuarios directamente en GitHub.
+Llevar el poder de los modelos de lenguaje grandes y pequeños líderes del sector a los usuarios directamente en [GitHub](../../otro/conceptos-tecnicos.md#github).
 
 #### Copilot Edits
 
@@ -127,17 +127,17 @@ Mejora las respuestas de Copilot Chat proporcionando detalles contextuales sobre
 
 #### Copilot in GitHub Desktop (versión preliminar)
 
-Genera automáticamente mensajes de confirmación y descripciones con Copilot in GitHub Desktop en función de los cambios que realices en el proyecto.
+Genera automáticamente mensajes de confirmación y descripciones con Copilot in [GitHub](../../otro/conceptos-tecnicos.md#github) Desktop en función de los cambios que realices en el proyecto.
 
 #### Bases de conocimiento Copilot (solo Copilot Enterprise)
 
-Cree y administre colecciones de documentación que se usarán como contexto para conversar con Copilot. Al formular una pregunta en Copilot Chat in GitHub o en VS Code, puedes especificar una base de conocimiento como contexto para la pregunta.
+Cree y administre colecciones de documentación que se usarán como contexto para conversar con Copilot. Al formular una pregunta en Copilot Chat in [GitHub](../../otro/conceptos-tecnicos.md#github) o en VS Code, puedes especificar una base de conocimiento como contexto para la pregunta.
 
 ### Características de GitHub Copilot para administradores
 
 #### Administración de directivas
 
-Administre las directivas de GitHub Copilot en su organización o empresa.
+Administre las directivas de [GitHub](../../otro/conceptos-tecnicos.md#github) Copilot en su organización o empresa.
 
 #### Administración de acceso
 

@@ -11,7 +11,7 @@ tags:
 description: "Los secretos pueden estar establecidos a nivel de repositorio u organización para posteriormente usarlos en GitHub Actions. Los secretos de usuario, organización y repositorios pueden ser establecidos para usarlos en Codespaces. Los secretos de entorno pueden ser usados también en GitHub actions. gh secret delete Definición Elimina un secreto en uno de los siguientes niveles: repositorio (por defecto): disponible para Actions o Dependabot en un repositorio. entorno: disponible para Actions en un entorno de despliegue en un repositorio."
 ---
 
-Los secretos pueden estar establecidos a nivel de repositorio u organización para posteriormente usarlos en GitHub Actions. Los secretos de usuario, organización y repositorios pueden ser establecidos para usarlos en Codespaces. Los secretos de entorno pueden ser usados también en GitHub actions.
+Los secretos pueden estar establecidos a nivel de repositorio u organización para posteriormente usarlos en [GitHub](../../otro/conceptos-tecnicos.md#github) Actions. Los secretos de usuario, organización y repositorios pueden ser establecidos para usarlos en Codespaces. Los secretos de entorno pueden ser usados también en [GitHub](../../otro/conceptos-tecnicos.md#github) actions.
 
 ## gh secret delete
 
@@ -84,7 +84,7 @@ Establece un valor para un secreto en uno de los siguientes niveles:
 
 > ***NOTE:*** Los secretos de organziación y usuario pueden ser opcionalmente restrictivos a un único repositorio.
 
-> ***NOTE:*** Los valores secretos locales son encriptados antes de ser enviados a GitHub.
+> ***NOTE:*** Los valores secretos locales son encriptados antes de ser enviados a [GitHub](../../otro/conceptos-tecnicos.md#github).
 
 #### Argumentos
 
@@ -96,7 +96,7 @@ Establece un valor para un secreto en uno de los siguientes niveles:
 
 -f, –env-file : carga nombres y valores secretos desde un fichero dotenv-formatted.
 
-–no-store: impirme la enciprtación (base64) almacenada en GitHub.
+–no-store: impirme la enciprtación (base64) almacenada en [GitHub](../../otro/conceptos-tecnicos.md#github).
 
 -o, –org : establece el secreto de una organización.
 

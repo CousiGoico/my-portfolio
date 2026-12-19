@@ -2,20 +2,20 @@
 
 **Author:** admin  
 **Date:** 01/03/2024  
-**Category:** JavaScript
+**Category:** [JavaScript](../../otro/conceptos-tecnicos.md#javascript)
 
 ## Introducción
 
-[jQuery](https://blog.jquery.com/) es una librería de JavaScript, desarrollada en 2006 por _John Resig_, que permite realizar consultas de los elementos del DOM de una página web de manera más rápida y eficiente, permite realizar cambios en los atributos y estilos de varios elementos del DOM de una sola vez, tiene una capa de interacción AJAX que permite realizar llamadas a servidor, entre otras características.
+[jQuery](https://blog.jquery.com/) es una librería de [JavaScript](../../otro/conceptos-tecnicos.md#javascript), desarrollada en 2006 por _John Resig_, que permite realizar consultas de los elementos del DOM de una página web de manera más rápida y eficiente, permite realizar cambios en los atributos y estilos de varios elementos del DOM de una sola vez, tiene una capa de interacción AJAX que permite realizar llamadas a servidor, entre otras características.
 
 ## Librerías
 
 La marca **jQuery** nos da acceso a otras librerías que nos permiten trabajar de una manera más sencilla y cómoda:
 
-- **jQuery (v.3.7.1)**: librería base de JavaScript
+- **jQuery (v.3.7.1)**: librería base de [JavaScript](../../otro/conceptos-tecnicos.md#javascript)
 - **jQuery UI (v.1.13.2)**: librería de controles, interacciones, efectos, widgets y temas.
 - **jQuery Mobile (v.1.4.5)**: sistema basado en HTML para crear aplicaciones responsivas en todos los dispositivos.
-- **QUnit (v.2.20.1)**: framework para testar el código.
+- **QUnit (v.2.20.1)**: [framework](../../otro/conceptos-tecnicos.md#framework) para testar el código.
 
 ## Versión 4.0
 
@@ -107,4 +107,4 @@ require-trusted-types-for
 - [GitHub](https://github.com/)
 - [Rollup](https://rollupjs.org/)
 
-**Tags:** JavaScript, jQuery, Frontend, Web
+**Tags:** [JavaScript](../../otro/conceptos-tecnicos.md#javascript), jQuery, Frontend, Web

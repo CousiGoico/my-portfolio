@@ -47,31 +47,31 @@ description: "Contenido Introducción Creación un proyecto Crear un proyecto or
 
 ## Introducción
 
-Un proyecto es una hoja de cálculo adaptable, panel de tareas y hoja de ruta que se integra con las incidencias y PR en GitHub para ayudarte a planear y realizar el seguimiento del trabajo de forma eficaz. Puedes crear y personalizar varias vistas mediante el filtrado, la ordenación y la agrupación de tus incidencias y solicitudes de incorporación de cambios, visualizar el trabajo con gráficos configurables y la adición de campos personalizados para realizar el seguimiento de metadatos específicos del equipo.
+Un proyecto es una hoja de cálculo adaptable, panel de tareas y hoja de ruta que se integra con las incidencias y PR en [GitHub](../../otro/conceptos-tecnicos.md#github) para ayudarte a planear y realizar el seguimiento del trabajo de forma eficaz. Puedes crear y personalizar varias vistas mediante el filtrado, la ordenación y la agrupación de tus incidencias y solicitudes de incorporación de cambios, visualizar el trabajo con gráficos configurables y la adición de campos personalizados para realizar el seguimiento de metadatos específicos del equipo.
 
 ### Creación un proyecto
 
-Projects son una colección adaptable de elementos que permanecen actualizados con los datos de GitHub. Tus proyectos pueden realizar el seguimiento de incidencias, solicitudes de incorporación de cambios e ideas que anotes. Puedes agregar campos personalizados y vistas creativas para propósitos específicos.
+Projects son una colección adaptable de elementos que permanecen actualizados con los datos de [GitHub](../../otro/conceptos-tecnicos.md#github). Tus proyectos pueden realizar el seguimiento de incidencias, solicitudes de incorporación de cambios e ideas que anotes. Puedes agregar campos personalizados y vistas creativas para propósitos específicos.
 
 También puedes optar por usar un proyecto existente como plantilla y copiar las vistas y los campos personalizados en un nuevo proyecto.
 
 #### Crear un proyecto organizacional
 
-1. En la esquina superior derecha de GitHub, selecciona la foto del perfil y haz clic en `Tus organizaciones`.
+1. En la esquina superior derecha de [GitHub](../../otro/conceptos-tecnicos.md#github), selecciona la foto del perfil y haz clic en `Tus organizaciones`.
 2. Haz clic en el nombre de tu organización.
 3. En el nombre de la organización, haz clic en `Proyectos`.
 4. Haz clic en `Nuevo proyecto`.
 5. Selecciona el tipo de proyecto o plantilla que quieras usar.
 
    - Para crear un proyecto en blanco, en “Comienzo desde cero”, haz clic en `Tabla`, `Plan de desarrollo` o `Panel`.
-   - Para crear un proyecto a partir de una plantilla, haz clic en la plantilla que quieras usar. Puedes seleccionar entre las plantillas integradas mantenidas por GitHub, las plantillas creadas por la organización y las plantillas recomendadas elegidas por la organización.
+   - Para crear un proyecto a partir de una plantilla, haz clic en la plantilla que quieras usar. Puedes seleccionar entre las plantillas integradas mantenidas por [GitHub](../../otro/conceptos-tecnicos.md#github), las plantillas creadas por la organización y las plantillas recomendadas elegidas por la organización.
 6. Opcionalmente, si seleccionaste una plantilla, revisa los campos, las vistas, los flujos de trabajo y la información que se creará.
 7. En el cuadro de texto de “Nombre del proyecto”, escribe un nombre para el nuevo proyecto.
 8. Haga clic en `Crear proyecto`.
 
 #### Crear un proyecto usuario
 
-1. En la esquina superior derecha de GitHub, haga clic en su foto de perfil y luego en `Your profile` (Su perfil).
+1. En la esquina superior derecha de [GitHub](../../otro/conceptos-tecnicos.md#github), haga clic en su foto de perfil y luego en `Your profile` (Su perfil).
 2. En el perfil, haga clic en `Proyectos`.
 3. Haz clic en `Nuevo proyecto`.
 4. Selecciona el tipo de proyecto o plantilla que quieras usar.
@@ -90,7 +90,7 @@ También puedes optar por usar un proyecto existente como plantilla y copiar las
 4. Para agregar una descripción breve al proyecto, en “Add a description”, escriba la descripción en el cuadro de texto y haga clic en `Save`.
 5. Para actualizar el archivo Léame del proyecto, en “README”, escriba el contenido en el cuadro de texto.
 
-   - Puede dar formato al archivo Léame mediante Markdown. Para más información, consulta Sintaxis de escritura y formato básicos.
+   - Puede dar formato al archivo Léame mediante Markdown. Para más información, [consulta](../../otro/conceptos-tecnicos.md#query-consulta) Sintaxis de escritura y formato básicos.
    - Para alternar entre el cuadro de texto y una vista previa de los cambios, haga clic en el icono de visualizar o editar.
 6. Para guardar los cambios en el archivo Léame, haga clic en `Save`.
 
@@ -120,7 +120,7 @@ Cuando se inicializa el proyecto, se habilitan dos flujos de trabajo de forma pr
 
 También puede configurar flujos de trabajo para archivar automáticamente los elementos cuando cumplen los criterios establecidos y para agregar automáticamente elementos de un repositorio cuando coinciden con un filtro.
 
-Hay varias maneras de agregar automatización al proyecto. Los flujos de trabajo integrados permiten establecer automáticamente campos cuando se agregan o cambian elementos, y también se puede configurar el proyecto para archivar automáticamente los elementos cuando cumplan ciertos criterios y agregar automáticamente elementos de un repositorio cuando cumplan criterios establecidos. También puedes usar GraphQL API y GitHub Actions para tomar un mayor control del proyecto.
+Hay varias maneras de agregar automatización al proyecto. Los flujos de trabajo integrados permiten establecer automáticamente campos cuando se agregan o cambian elementos, y también se puede configurar el proyecto para archivar automáticamente los elementos cuando cumplan ciertos criterios y agregar automáticamente elementos de un repositorio cuando cumplan criterios establecidos. También puedes usar GraphQL [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) y [GitHub](../../otro/conceptos-tecnicos.md#github) Actions para tomar un mayor control del proyecto.
 
 #### Habilitación de un flujo de trabajo integrado
 
@@ -144,7 +144,7 @@ El flujo de trabajo de archivado automático admite un subconjunto de filtros. P
 | `reason` | `completed`, `reopened`, `"not planned"` |
 | `updated` | `<@today-14d` (los últimos 14 días), `<@today-3w` (las últimas tres semanas), `<@today-1m` (el último mes) |
 
-GitHub marca un problema o una solicitud de incorporación de cambios al actualizarse cuando es:
+[GitHub](../../otro/conceptos-tecnicos.md#github) marca un problema o una solicitud de incorporación de cambios al actualizarse cuando es:
 
 - Creado
 - Reabierto
@@ -251,7 +251,7 @@ Los mismos filtros están disponibles para los gráficos que se crean mediante c
 | --- | --- |
 | `updated:NUMBERdays` | updated:@today mostrará los elementos actualizados hoy. - updated:@today-1d mostrará los elementos actualizados hace un día. - updated:>@today-1w mostrará los elementos que se actualizaron por última vez hace siete días o más. - updated:>@today-30d mostrará los elementos que se actualizaron por última vez hace treinta días o más. - -updated:@today mostrará los elementos actualizados otro día diferente a hoy. |
 
-GitHub marca un problema o una solicitud de incorporación de cambios al actualizarse cuando es:
+[GitHub](../../otro/conceptos-tecnicos.md#github) marca un problema o una solicitud de incorporación de cambios al actualizarse cuando es:
 
 - Creado
 - Reabierto
@@ -312,7 +312,7 @@ Puedes filtrar por campos de texto específicos o usar un filtro de texto genera
 | --- | --- |
 | `field:"TEXT"` | title:“Corrección de errores” mostrará elementos con títulos que coincidan exactamente con “Corrección de errores”. |
 | `field:TEXT` | note:complete mostrará elementos con un campo de texto de nota que coincida exactamente con “complete”. |
-| `TEXT` | API mostrará elementos con “API” en el título o en cualquier otro campo de texto. |
+| `TEXT` | [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) mostrará elementos con “[API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones)” en el título o en cualquier otro campo de texto. |
 | `field:TEXT TEXT` | label:bug rendering mostrará elementos con la etiqueta “bug” y con “rendering” en el título o en cualquier otro campo de texto. |
 
 También puedes usar \* como carácter comodín.
@@ -320,7 +320,7 @@ También puedes usar \* como carácter comodín.
 | Calificador | Ejemplo |
 | --- | --- |
 | `field:*TEXT*` | label:*bug* mostrará elementos con una etiqueta que contenga la palabra “bug”. |
-| `field:TEXT*` | title:API\* mostrará elementos con un título que comience por “API”. |
+| `field:TEXT*` | title:[API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones)\* mostrará elementos con un título que comience por “[API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones)”. |
 | `TEXT` | label:\*support mostrará elementos con una etiqueta que termina con “support”. |
 
 ### Filtrado por tipo de incidencia
@@ -353,7 +353,7 @@ Puedes crear gráficos actuales para visualizar los elementos del proyecto. Pued
 2. En la parte superior derecha, para acceder a la información, haz click en el icono situado arriba a la derecha.
 3. En el menú de la izquierda, haz clic en Nuevo gráfico.
 4. Opcionalmente, para cambiar el nombre del gráfico nuevo, haz clic en el icono flecha abajo, escribe un nombre nuevo y presiona Enter.
-5. Encima del gráfico, escribe filtros para cambiar los datos usados para crear el gráfico. Para más información, consulta Filtrado de projects.
+5. Encima del gráfico, escribe filtros para cambiar los datos usados para crear el gráfico. Para más información, [consulta](../../otro/conceptos-tecnicos.md#query-consulta) Filtrado de projects.
 6. A la derecha del cuadro de texto de filtro, haz clic en Guardar cambios.
 
 ### Gráficos históricos

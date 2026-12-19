@@ -43,11 +43,11 @@ Los ingenieros de software pueden aplicar sus conocimientos sobre programación,
 
 Muchos sistemas de inteligencia artificial se basan en modelos predictivos que deben entrenarse con datos de ejemplo. El proceso de entrenamiento analiza los datos y determina las relaciones entre las características de los datos (los valores de datos que generalmente estarán presentes en las nuevas observaciones) y la etiqueta (el valor para cuya predicción se entrena el modelo).
 
-Una vez entrenado el modelo, puede enviar nuevos datos que incluyan valores de características conocidos y hacer que el modelo prediga la etiqueta más probable. El uso del modelo para realizar predicciones se conoce como inferencia.
+Una vez entrenado el modelo, puede enviar nuevos datos que incluyan valores de características conocidos y hacer que el modelo prediga la etiqueta más probable. El uso del modelo para realizar predicciones se conoce como [inferencia](../otro/conceptos-tecnicos.md#inferencia).
 
 ### Puntuaciones de probabilidad y confianza
 
-Un modelo de Machine Learning bien entrenado puede ser preciso, pero ningún modelo predictivo es infalible. Las predicciones realizadas por los modelos de Machine Learning se basan en la probabilidad y, aunque los ingenieros de software no requieren una comprensión matemática profunda de la teoría de la probabilidad, es importante comprender que las predicciones reflejan una probabilidad estadística, no una verdad absoluta. En la mayoría de los casos, las predicciones tienen una puntuación de confianza asociada que refleja la probabilidad de realización de la predicción. Los desarrolladores de software deben usar los valores de puntuación de confianza para evaluar las predicciones y aplicar los umbrales adecuados para optimizar la confiabilidad de las aplicaciones y mitigar el riesgo de predicciones que se pueden realizar en función de las probabilidades marginales.
+Un modelo de [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) bien entrenado puede ser preciso, pero ningún modelo predictivo es infalible. Las predicciones realizadas por los modelos de [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) se basan en la probabilidad y, aunque los ingenieros de software no requieren una comprensión matemática profunda de la teoría de la probabilidad, es importante comprender que las predicciones reflejan una probabilidad estadística, no una verdad absoluta. En la mayoría de los casos, las predicciones tienen una puntuación de confianza asociada que refleja la probabilidad de realización de la predicción. Los desarrolladores de software deben usar los valores de puntuación de confianza para evaluar las predicciones y aplicar los umbrales adecuados para optimizar la confiabilidad de las aplicaciones y mitigar el riesgo de predicciones que se pueden realizar en función de las probabilidades marginales.
 
 ### Ética e inteligencia artificial responsables
 
@@ -59,15 +59,15 @@ La posibilidad de daños a individuos o grupos a través de predicciones incorre
 
 ### Imparcialidad
 
-Los sistemas de IA deberían tratar a todas las personas de manera equitativa. La equidad de los sistemas de aprendizaje automático es un área muy activa de investigación en curso y existen algunas soluciones de software para evaluar, cuantificar y mitigar la parcialidad en los modelos de Machine Learning. Tenga en cuenta la equidad desde el principio del proceso de desarrollo de aplicaciones, revisando cuidadosamente los datos de entrenamiento para asegurarse de que sean representativos de todas las personas a las que afecten potencialmente y evaluando el rendimiento predictivo de las subsecciones de la población de usuarios a lo largo del ciclo de vida de desarrollo.
+Los sistemas de IA deberían tratar a todas las personas de manera equitativa. La equidad de los sistemas de aprendizaje automático es un área muy activa de investigación en curso y existen algunas soluciones de software para evaluar, cuantificar y mitigar la parcialidad en los modelos de [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning). Tenga en cuenta la equidad desde el principio del proceso de desarrollo de aplicaciones, revisando cuidadosamente los datos de entrenamiento para asegurarse de que sean representativos de todas las personas a las que afecten potencialmente y evaluando el rendimiento predictivo de las subsecciones de la población de usuarios a lo largo del ciclo de vida de desarrollo.
 
 ### Confiabilidad y seguridad
 
-Los sistemas de inteligencia artificial deben funcionar de manera confiable y segura. El desarrollo de aplicaciones de software basadas en inteligencia artificial debe someterse a rigurosos procesos de prueba y administración de implementaciones para garantizar que funcionen de la forma esperada antes de su lanzamiento. Los ingenieros de software deben tener en cuenta la naturaleza probabilística de los modelos de Machine Learning y aplicar los umbrales adecuados al evaluar las puntuaciones de confianza de las predicciones.
+Los sistemas de inteligencia artificial deben funcionar de manera confiable y segura. El desarrollo de aplicaciones de software basadas en inteligencia artificial debe someterse a rigurosos procesos de prueba y administración de implementaciones para garantizar que funcionen de la forma esperada antes de su lanzamiento. Los ingenieros de software deben tener en cuenta la naturaleza probabilística de los modelos de [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) y aplicar los umbrales adecuados al evaluar las puntuaciones de confianza de las predicciones.
 
 ### Privacidad y seguridad
 
-Los sistemas de inteligencia artificial deben ser seguros y respetar la privacidad. Los modelos de Machine Learning en los que se basan los sistemas de inteligencia artificial dependen de grandes volúmenes de datos, que pueden contener datos personales que deben mantenerse privados. Incluso después de entrenar los modelos y de que el sistema pase a producción, usan nuevos datos para hacer predicciones o tomar medidas relacionadas con preocupaciones relativas a la privacidad o la seguridad, por lo que se deberán aplicar las salvaguardias necesarias para proteger los datos y el contenido de los clientes.
+Los sistemas de inteligencia artificial deben ser seguros y respetar la privacidad. Los modelos de [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) en los que se basan los sistemas de inteligencia artificial dependen de grandes volúmenes de datos, que pueden contener datos personales que deben mantenerse privados. Incluso después de entrenar los modelos y de que el sistema pase a producción, usan nuevos datos para hacer predicciones o tomar medidas relacionadas con preocupaciones relativas a la privacidad o la seguridad, por lo que se deberán aplicar las salvaguardias necesarias para proteger los datos y el contenido de los clientes.
 
 ### Inclusión
 
@@ -85,28 +85,28 @@ Las personas deberían ser responsables de los sistemas de inteligencia artifici
 
 ## Comprender las funcionalidades de Azure Machine Learning
 
-Microsoft Azure proporciona el servicio Azure Machine Learning: una plataforma basada en la nube para ejecutar experimentos a gran escala para entrenar modelos predictivos a partir de datos y publicar los modelos entrenados como servicios.
+Microsoft Azure proporciona el servicio Azure [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning): una plataforma basada en la nube para ejecutar experimentos a gran escala para entrenar modelos predictivos a partir de datos y publicar los modelos entrenados como servicios.
 
-Azure Machine Learning proporciona las siguientes características y funcionalidades:
+Azure [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) proporciona las siguientes características y funcionalidades:
 
 | Característica | Funcionalidad |
 | --- | --- |
-| ML automatizado | Esta característica permite a los no expertos crear con rapidez un modelo de Machine Learning efectivo a partir de datos. |
-| Diseñador de Azure Machine Learning | Una interfaz gráfica que permite el desarrollo sin código de soluciones de aprendizaje automático. |
+| ML automatizado | Esta característica permite a los no expertos crear con rapidez un modelo de [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) efectivo a partir de datos. |
+| Diseñador de Azure [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) | Una interfaz gráfica que permite el desarrollo sin código de soluciones de aprendizaje automático. |
 | Administración de datos y procesos | Almacenamiento de datos basado en la nube y recursos de procesos que los científicos de datos profesionales pueden usar para ejecutar código de experimentos de datos a escala. |
 | Canalizaciones | Los científicos de datos, ingenieros de software y profesionales de operaciones de TI pueden definir canalizaciones para organizar las tareas de entrenamiento, implementación y administración de modelos. |
 
-Los científicos de datos pueden usar Azure Machine Learning a lo largo de todo el ciclo de vida de aprendizaje automático para:
+Los científicos de datos pueden usar Azure [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) a lo largo de todo el ciclo de vida de aprendizaje automático para:
 
 - Ingerir y preparar los datos.
 - Ejecutar experimentos para explorar datos y entrenar modelos predictivos.
 - Implementar y administrar modelos entrenados como servicios web.
 
-Los ingenieros de software pueden interactuar con Azure Machine Learning de las siguientes maneras:
+Los ingenieros de software pueden interactuar con Azure [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) de las siguientes maneras:
 
-- Usando el diseñador de Azure Machine Learning o ML automatizado para entrenar modelos de Machine Learning e implementarlos como servicios que se pueden integrar en aplicaciones habilitadas para inteligencia artificial.
+- Usando el diseñador de Azure [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) o ML automatizado para entrenar modelos de [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) e implementarlos como servicios que se pueden integrar en aplicaciones habilitadas para inteligencia artificial.
 - Colaboración con científicos de datos para implementar modelos basados en marcos comunes como Scikit-Learn, PyTorch y TensorFlow como servicios web y consumirlos en aplicaciones.
-- Usando SDK de Azure Machine Learning o scripts de interfaz de la línea de comandos (CLI) para orquestar procesos DevOps que administran el control de versiones, la implementación y pruebas de modelos de Machine Learning como parte de una solución de entrega de aplicaciones general.
+- Usando SDK de Azure [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) o scripts de interfaz de la línea de comandos ([CLI](../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos)) para orquestar procesos [DevOps](../otro/conceptos-tecnicos.md#devops) que administran el control de versiones, la implementación y pruebas de modelos de [Machine Learning](../otro/conceptos-tecnicos.md#machine-learning) como parte de una solución de entrega de aplicaciones general.
 
 ## Descripción de las funcionalidades de Servicios de Azure AI
 
@@ -114,7 +114,7 @@ Servicios de Azure AI son servicios basados en la nube que encapsulan funcionali
 
 | Procesamiento de lenguaje natural | Mineria de conocimiento e inteligencia de documentos | Visión informática | Ayuda a la decisión | Inteligencia artificial generativa |
 | --- | --- | --- | --- | --- |
-| Análisis de texto | AI Search | Análisis de imágenes | Seguridad del contenido | Azure OpenAI Service |
+| Análisis de texto | AI Search | Análisis de imágenes | Seguridad del contenido | [Azure OpenAI](../otro/conceptos-tecnicos.md#azure-openai) Service |
 | Respuesta a preguntas | Inteligencia de documentos | Análisis de vídeo | Moderación de contenido | Generación de imágenes DALL-E |
 | Compresión del lenguaje | Inteligencia de documentos personalizada | Clasificación de imágenes |  |  |
 | Traducción | Aptitudes personalizadas | Detección de objetos |  |  |
@@ -125,11 +125,11 @@ Servicios de Azure AI son servicios basados en la nube que encapsulan funcionali
 
 ## Descripción de las funcionalidades de Azure OpenAI Service
 
-La IA generativa es un campo de la IA relativamente nuevo y en rápido progreso que se centra en modelos de IA que generan contenidos. El contenido que generan estos modelos puede ser en forma de texto, imágenes, código o más, y de una manera que casi parece interactuar con una persona real en una conversación real. Los modelos de IA generativa dependen de modelos de lenguaje grandes (LLM) basados en la arquitectura de transformadores que evolucionaron a partir de años de progreso del aprendizaje automático. Los modelos de IA generativa a menudo se consultan con indicaciones en lenguaje natural y devuelven una respuesta impresionantemente precisa cuando se les solicita correctamente.
+La [IA generativa](../otro/conceptos-tecnicos.md#ia-generativa) es un campo de la IA relativamente nuevo y en rápido progreso que se centra en modelos de IA que generan contenidos. El contenido que generan estos modelos puede ser en forma de texto, imágenes, código o más, y de una manera que casi parece interactuar con una persona real en una conversación real. Los modelos de [IA generativa](../otro/conceptos-tecnicos.md#ia-generativa) dependen de modelos de lenguaje grandes ([LLM](../otro/conceptos-tecnicos.md#llm-large-language-model)) basados en la arquitectura de transformadores que evolucionaron a partir de años de progreso del aprendizaje automático. Los modelos de [IA generativa](../otro/conceptos-tecnicos.md#ia-generativa) a menudo se consultan con indicaciones en lenguaje natural y devuelven una respuesta impresionantemente precisa cuando se les solicita correctamente.
 
-Azure OpenAI Service es un servicio de Azure AI para implementar, usar y ajustar modelos desarrollado por OpenAI. OpenAI, la empresa que creó ChatGPT, es una de las aplicaciones más populares que la mayoría de la gente ha visto, y los modelos detrás de ChatGPT están disponibles a través del servicio Azure OpenAI. Puede desarrollar aplicaciones que usen los potentes modelos de inteligencia artificial generativa en Azure OpenAI para usar aún más esta tecnología.
+[Azure OpenAI](../otro/conceptos-tecnicos.md#azure-openai) Service es un servicio de Azure AI para implementar, usar y ajustar modelos desarrollado por OpenAI. OpenAI, la empresa que creó ChatGPT, es una de las aplicaciones más populares que la mayoría de la gente ha visto, y los modelos detrás de ChatGPT están disponibles a través del servicio [Azure OpenAI](../otro/conceptos-tecnicos.md#azure-openai). Puede desarrollar aplicaciones que usen los potentes modelos de inteligencia artificial generativa en [Azure OpenAI](../otro/conceptos-tecnicos.md#azure-openai) para usar aún más esta tecnología.
 
-Los ingenieros de IA pueden desarrollar aplicaciones que usen los potentes modelos de inteligencia artificial generativa en Azure OpenAI para usar aún más esta tecnología. Los SDK de REST y como los específicos del lenguaje están disponibles al desarrollar aplicaciones.
+Los ingenieros de IA pueden desarrollar aplicaciones que usen los potentes modelos de inteligencia artificial generativa en [Azure OpenAI](../otro/conceptos-tecnicos.md#azure-openai) para usar aún más esta tecnología. Los SDK de REST y como los específicos del lenguaje están disponibles al desarrollar aplicaciones.
 
 ## Descripción de las funcionalidades de Búsqueda de Azure AI
 

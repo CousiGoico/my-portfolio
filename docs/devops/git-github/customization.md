@@ -41,7 +41,7 @@ Cualquiera que cree una propuesta o solicitud de cambios en un repositorio que n
 
 > Note
 >
-> Almacenar los archivos en el repositorio `.github` permite realizar cambios en los valores predeterminados en un solo lugar. Además, no aparecerán en el explorador de archivos ni en el historial de Git de los repositorios individuales, y no están incluidos en sus clones, paquetes ni descargas.
+> Almacenar los archivos en el repositorio `.github` permite realizar cambios en los valores predeterminados en un solo lugar. Además, no aparecerán en el explorador de archivos ni en el historial de [Git](../../otro/conceptos-tecnicos.md#git) de los repositorios individuales, y no están incluidos en sus clones, paquetes ni descargas.
 
 ### Tipos de archivo admitidos
 
@@ -91,7 +91,7 @@ Un archivo README suele ser el primer elemento que verá un visitante cuando ent
 - Dónde pueden recibir ayuda los usuarios con tu proyecto
 - Quién mantiene y contribuye con el proyecto.
 
-Si creas un fichero README en el directorio `.github`, en la raíz o en el directorio `docs`, GitHub lo expondrá a los visitantes de tu repositorio. Si tienes más de un fichero readme se mostrarán en el siguiente orden:
+Si creas un fichero README en el directorio `.github`, en la raíz o en el directorio `docs`, [GitHub](../../otro/conceptos-tecnicos.md#github) lo expondrá a los visitantes de tu repositorio. Si tienes más de un fichero readme se mostrarán en el siguiente orden:
 
 1. directorio `.github`
 2. directorio raíz del proyecto
@@ -112,9 +112,9 @@ Tu código de conducta estará disponible de cualquier forma, pero el “Código
 
 ### Agregar un código de conducta mediante una plantilla
 
-GitHub ofrece plantillas para códigos de conducta comunes a fin de ayudarte a agregar rápidamente un código de conducta para tu proyecto.
+[GitHub](../../otro/conceptos-tecnicos.md#github) ofrece plantillas para códigos de conducta comunes a fin de ayudarte a agregar rápidamente un código de conducta para tu proyecto.
 
-1. En GitHub, navegue hasta la página principal del repositorio.
+1. En [GitHub](../../otro/conceptos-tecnicos.md#github), navegue hasta la página principal del repositorio.
 2. Encima de la lista de archivos, selecciona el menú desplegable Add file y, a continuación, haz clic en `Create new file`.
 3. En el campo de nombre del archivo, escriba CODE\_OF\_CONDUCT.md.
 4. Selecciona Elegir una plantilla de código de conducta.
@@ -129,13 +129,13 @@ GitHub ofrece plantillas para códigos de conducta comunes a fin de ayudarte a a
 
 ### Agregar un código de conducta manualmente
 
-1. En GitHub, navegue hasta la página principal del repositorio.
+1. En [GitHub](../../otro/conceptos-tecnicos.md#github), navegue hasta la página principal del repositorio.
 2. Encima de la lista de archivos, selecciona el menú desplegable Add file y, a continuación, haz clic en `Create new file`.
 3. En el campo de nombre, teclea el nombre y la extensión del archivo.
 
    - Para que el código de conducta se muestre como visible en el directorio raíz del repositorio, escriba CODE\_OF\_CONDUCT en el campo de nombre de archivo.
    - Para que el código de conducta sea visible en el directorio docs del repositorio, escriba docs/CODE\_OF\_CONDUCT.
-   - Para que el código de conducta sea visible en el directorio .github del repositorio, escriba .github/CODE\_OF\_CONDUCT.
+   - Para que el código de conducta sea visible en el directorio .[github](../../otro/conceptos-tecnicos.md#github) del repositorio, escriba .[github](../../otro/conceptos-tecnicos.md#github)/CODE\_OF\_CONDUCT.
 4. En el archivo nuevo, agrega tu código de conducta personalizado.
 5. Haz clic en Confirmar cambios…
 6. En el campo de “Mensaje de confirmación”, escriba un mensaje de confirmación corto y significativo que describa la modificación que hizo en el archivo.
@@ -152,7 +152,7 @@ Si incluyes una licencia detectable en tu repositorio, las personas que visiten 
 
 ### Incluir una licencia
 
-1. En GitHub, navegue hasta la página principal del repositorio.
+1. En [GitHub](../../otro/conceptos-tecnicos.md#github), navegue hasta la página principal del repositorio.
 2. Encima de la lista de archivos, selecciona el menú desplegable `Add file` y, a continuación, haz clic en + `Create new file`.
 3. En el campo de nombre de archivo, escribe `LICENSE` o `LICENSE.md` (todo en mayúsculas).
 4. En el nombre de archivo, haz clic en `Elegir una plantilla de licencia`.
@@ -161,25 +161,25 @@ Si incluyes una licencia detectable en tu repositorio, las personas que visiten 
 7. Haz clic en `Confirmar cambios...` .
 8. En el campo de `Mensaje de confirmación`, escriba un mensaje de confirmación corto y significativo que describa la modificación que hizo en el archivo.
 9. Debajo de los campos para el mensaje de confirmación, decide si deseas agregar tu confirmación a la rama actual o a una rama nueva.
-10. Si tiene más de una dirección de correo electrónico asociada a la cuenta en , haga clic en el menú desplegable de la dirección de correo electrónico y seleccione la que se usará como dirección de correo electrónico del creador de Git.
+10. Si tiene más de una dirección de correo electrónico asociada a la cuenta en , haga clic en el menú desplegable de la dirección de correo electrónico y seleccione la que se usará como dirección de correo electrónico del creador de [Git](../../otro/conceptos-tecnicos.md#git).
 11. Haz clic en `Confirmar cambios` o `Proponer cambios`.
 
 ## Política de seguridad
 
 Si quieres proporcionar a otras personas instrucciones para notificar vulnerabilidades de seguridad en el proyecto, puedes agregar un archivo `SECURITY.md` a la raíz, a los documentos `docs` o la carpeta `.github` del repositorio.
 
-Cuando alguien informa de una vulnerabilidad de seguridad en el proyecto, puede usar GitHub Security Advisories para divulgar, corregir y publicar información sobre esta.
+Cuando alguien informa de una vulnerabilidad de seguridad en el proyecto, puede usar [GitHub](../../otro/conceptos-tecnicos.md#github) Security Advisories para divulgar, corregir y publicar información sobre esta.
 
 ### Agregar una política de seguridad
 
-1. En GitHub, navegue hasta la página principal del repositorio.
+1. En [GitHub](../../otro/conceptos-tecnicos.md#github), navegue hasta la página principal del repositorio.
 2. En el nombre del repositorio, haz clic en `Seguridad`. Si no puedes ver la pestaña `Seguridad`, selecciona el menú desplegable y, a continuación, haz clic en `Seguridad`.
 3. En la barra lateral izquierda, en `Informes`, haz clic en `Política`.
 4. Haga clic en `Iniciar configuración`.
 5. En el nuevo archivo `SECURITY.md`, agregue información sobre las versiones admitidas del proyecto y cómo notificar una vulnerabilidad.
 6. Haz clic en Confirmar cambios… .
 7. En el campo de “Mensaje de confirmación”, escriba un mensaje de confirmación corto y significativo que describa la modificación que hizo en el archivo.
-8. Si tiene más de una dirección de correo electrónico asociada a la cuenta en , haga clic en el menú desplegable de la dirección de correo electrónico y seleccione la que se usará como dirección de correo electrónico del creador de Git.
+8. Si tiene más de una dirección de correo electrónico asociada a la cuenta en , haga clic en el menú desplegable de la dirección de correo electrónico y seleccione la que se usará como dirección de correo electrónico del creador de [Git](../../otro/conceptos-tecnicos.md#git).
 9. Debajo de los campos para el mensaje de confirmación, decide si deseas agregar tu confirmación a la rama actual o a una rama nueva.
 10. Haz clic en Confirmar cambios o Proponer cambios.
 
@@ -212,35 +212,35 @@ Los mantenedores deben revelar vulnerabilidades de manera oportuna. Si hay una v
 
 ### Configurar tu dirección de correo electrónico de confirmación
 
-GitHub utiliza su dirección de correo electrónico de confirmaciones para asociar dichas confirmaciones con su cuenta de GitHub. Puedes elegir la dirección de correo electrónico que se asociará con las confirmaciones que subes desde la línea de comando y las operaciones de Git con base en la web que realizas.
+[GitHub](../../otro/conceptos-tecnicos.md#github) utiliza su dirección de correo electrónico de confirmaciones para asociar dichas confirmaciones con su cuenta de [GitHub](../../otro/conceptos-tecnicos.md#github). Puedes elegir la dirección de correo electrónico que se asociará con las confirmaciones que subes desde la línea de comando y las operaciones de [Git](../../otro/conceptos-tecnicos.md#git) con base en la web que realizas.
 
 > Note
 >
-> Si quiere mantener la dirección de correo electrónico como privada, puede utilizar la dirección de correo electrónico noreply proporcionada por GitHub.
+> Si quiere mantener la dirección de correo electrónico como privada, puede utilizar la dirección de correo electrónico noreply proporcionada por [GitHub](../../otro/conceptos-tecnicos.md#github).
 
 #### Configuración del e-mail de confirmación
 
-1. En la esquina superior derecha de cualquier página en GitHub, haga clic en la fotografía de perfil y luego en `Configuración`.
+1. En la esquina superior derecha de cualquier página en [GitHub](../../otro/conceptos-tecnicos.md#github), haga clic en la fotografía de perfil y luego en `Configuración`.
 2. En la sección `Acceso` de la barra lateral, haz clic en `Correos electrónicos`.
 3. En `Agregar dirección de correo electrónico`, escribe tu dirección de correo electrónico y haz clic en `Agregar`.
 4. Comprueba la dirección de correo electrónico.
-5. En el menú desplegable `Dirección de correo electrónico principal`, selecciona la dirección que quieres asociar con tus operaciones de Git basadas en web.
+5. En el menú desplegable `Dirección de correo electrónico principal`, selecciona la dirección que quieres asociar con tus operaciones de [Git](../../otro/conceptos-tecnicos.md#git) basadas en web.
 
 #### Configuración del e-mail de Git
 
-1. Abra Git Bash.
-2. Configurar una dirección de correo electrónico en Git.
+1. Abra [Git](../../otro/conceptos-tecnicos.md#git) Bash.
+2. Configurar una dirección de correo electrónico en [Git](../../otro/conceptos-tecnicos.md#git).
 
    ```
     git config --global user.email "YOUR_EMAIL"
    ```
-3. Confirma que has establecido correctamente la dirección de correo electrónico en Git:
+3. Confirma que has establecido correctamente la dirección de correo electrónico en [Git](../../otro/conceptos-tecnicos.md#git):
 
    ```
     $ git config --global user.email
     email@example.com
    ```
-4. Agrega la dirección de correo electrónico a tu cuenta en GitHub, de modo que las confirmaciones se te atribuyan y aparezcan en el gráfico de contribuciones.
+4. Agrega la dirección de correo electrónico a tu cuenta en [GitHub](../../otro/conceptos-tecnicos.md#github), de modo que las confirmaciones se te atribuyan y aparezcan en el gráfico de contribuciones.
 
 ## Maneras de hacer tu perfil más accesible
 

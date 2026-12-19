@@ -25,9 +25,9 @@ description: "Indice Introducción Prerequisitos Instalación en Windows Instala
 
 ### Introducción
 
-La **CLI de Azure DevOps** es una extensión de la CLI de Azure que permite interactuar con Azure DevOps directamente desde la línea de comandos. Con ella puedes gestionar proyectos, repositorios, pipelines, work items y mucho más sin necesidad de acceder a la interfaz web.
+La **[CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) de Azure [DevOps](../../otro/conceptos-tecnicos.md#devops)** es una extensión de la [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) de Azure que permite interactuar con Azure [DevOps](../../otro/conceptos-tecnicos.md#devops) directamente desde la línea de comandos. Con ella puedes gestionar proyectos, repositorios, pipelines, work items y mucho más sin necesidad de acceder a la interfaz web.
 
-La extensión `azure-devops` se integra completamente con la CLI de Azure (`az`), por lo que una vez instalada puedes usar comandos del tipo:
+La extensión `azure-devops` se integra completamente con la [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) de Azure (`az`), por lo que una vez instalada puedes usar comandos del tipo:
 
 ```
     az devops project list
@@ -37,7 +37,7 @@ La extensión `azure-devops` se integra completamente con la CLI de Azure (`az`)
 
 ### Prerequisitos
 
-Antes de instalar la CLI de Azure DevOps debes tener instalada la **CLI de Azure** (versión 2.0.69 o superior).
+Antes de instalar la [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) de Azure [DevOps](../../otro/conceptos-tecnicos.md#devops) debes tener instalada la **[CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) de Azure** (versión 2.0.69 o superior).
 
 Puedes comprobar la versión instalada ejecutando:
 
@@ -63,7 +63,7 @@ Descarga el instalador MSI desde la [página oficial de la CLI de Azure](https:/
 
 #### Instalación de la extensión azure-devops
 
-Una vez instalada la CLI de Azure, añade la extensión de Azure DevOps:
+Una vez instalada la [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) de Azure, añade la extensión de Azure [DevOps](../../otro/conceptos-tecnicos.md#devops):
 
 ```
     az extension add --name azure-devops
@@ -114,7 +114,7 @@ Para actualizar la extensión a la última versión:
 
 #### Iniciar sesión
 
-Una vez instalada la CLI, inicia sesión en tu cuenta de Azure:
+Una vez instalada la [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos), inicia sesión en tu cuenta de Azure:
 
 ```
     az login

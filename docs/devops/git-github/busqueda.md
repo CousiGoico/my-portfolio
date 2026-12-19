@@ -25,7 +25,7 @@ description: "Contenido Introducción Calificadores Is Búsquedas Búsquedas bá
 
 ## Introducción
 
-Dentro de la plataforma de GitHub existe un buscador. Existen algunos trucos para encontrar de manera mas sencilla lo que buscamos dentro de GitHub.
+Dentro de la plataforma de [GitHub](../../otro/conceptos-tecnicos.md#github) existe un buscador. Existen algunos trucos para encontrar de manera mas sencilla lo que buscamos dentro de [GitHub](../../otro/conceptos-tecnicos.md#github).
 
 ## Calificadores
 

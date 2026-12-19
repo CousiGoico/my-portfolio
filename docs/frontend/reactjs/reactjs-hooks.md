@@ -14,7 +14,7 @@ description: "HOOKS Los hooks son funcionalidades integradas en REACT JS que te 
 ## HOOKS
 
 Los [hooks](https://es.react.dev/reference/react)
-son funcionalidades integradas en **REACT JS** que te ayudan y te facilitan el desarrollo de la aplicación.
+son funcionalidades integradas en **[REACT](../../otro/conceptos-tecnicos.md#react) JS** que te ayudan y te facilitan el desarrollo de la aplicación.
 
 #### **HOOK DE ESTADO**
 
@@ -43,7 +43,7 @@ Permite compartir información a los componentes hijos sin la necesidad de pasar
 
 #### **HOOK DE REFS**
 
-Mantiene informacion que no es usada para renderizar. Son útiles cuando necesitas trabajar con sistemas distintos de React, como las APIs integradas del navegador. El id de un timeout sería un ejemplo de dato para almacenar en este tipo de hook.
+Mantiene informacion que no es usada para renderizar. Son útiles cuando necesitas trabajar con sistemas distintos de [React](../../otro/conceptos-tecnicos.md#react), como las APIs integradas del navegador. El id de un timeout sería un ejemplo de dato para almacenar en este tipo de hook.
 
 `Este tipo de hook no vuelve a renderizar tu componente. En el caso del uso del hook de estado si se renderiza el componente.`
 
@@ -64,7 +64,7 @@ Se usa para conectarse y sincronizarse con sistemas externos (red, DOM del naveg
 
 - **useEffect**: permite a un componente conectarse con un sistema externo.
 - **useLayoutEffect**: (variación poco usado de useEffect) se activa antes de que el navegador vuelva a pintar la pantalla. Se suelen hacer cálculos de maquetación (layout).
-- **useInsertionEffect**: (variación poco usado de useEffect) se activa antes de que React haga cambios en el DOM. Aquí las bibliotecas pueden insertar CSS dinámico.
+- **useInsertionEffect**: (variación poco usado de useEffect) se activa antes de que [React](../../otro/conceptos-tecnicos.md#react) haga cambios en el DOM. Aquí las bibliotecas pueden insertar CSS dinámico.
 
   ```
     function ChatRoom({ roomId }) {
@@ -96,6 +96,6 @@ Permite realizar un renderizado cacheado si los datos no han sido cambiado desde
 
 Otros hooks interesantes de conocer.
 
-- **useDebugValue**: personaliza la etiqueta en las Herramientas de Desarrollo de React muestra para el Hook personalizado.
+- **useDebugValue**: personaliza la etiqueta en las Herramientas de Desarrollo de [React](../../otro/conceptos-tecnicos.md#react) muestra para el Hook personalizado.
 - **useId**: permite que un componente se asocie a un ID único. Normalmente se asocia a las APIs de accesibilidad.
 - **useSyncExternalStore**: suscribe un componente a un almacenamiento externo.

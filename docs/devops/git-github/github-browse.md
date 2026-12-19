@@ -22,7 +22,7 @@ Abre el repositorio indicado en el navegador.
 
 -c, –commit : selecciona otro commit pasando el SHA.
 
--n, –no-browser: imprime la URL destino.
+-n, –no-browser: imprime la [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) destino.
 
 -p, –projects: proyectos a abrir.
 

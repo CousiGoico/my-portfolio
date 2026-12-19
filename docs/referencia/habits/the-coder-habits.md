@@ -65,17 +65,17 @@ Si tú no progresas, es por que estás yendo hacía atras.
 
 Debes sentirte cómodo haciendo las mismas cosas año tras año: trabajando en los mismos tipos de proyectos, siempre usando los mismos tipos de solución, en el mismo entorno y usando el mismo lenguaje.
 
-Nuestra profesión nos exige, más aún que otros, aprender y dejar atrás constantemente conocimientos que ya no sirven, y no sólo en cuestiones técnicas, según su rol, todavía tenemos que mejorar algunas habilidades personales, manejo de equipos y liderazgo, mejorar nuestras habilidades de comunicación, aprender sobre marketing y quién sabe qué más podamos necesitar.
+Nuestra profesión nos exige, más aún que otros, aprender y dejar atrás constantemente conocimientos que ya no sirven, y no sólo en cuestiones técnicas, según su [rol](../../otro/conceptos-tecnicos.md#rol), todavía tenemos que mejorar algunas habilidades personales, manejo de equipos y liderazgo, mejorar nuestras habilidades de comunicación, aprender sobre marketing y quién sabe qué más podamos necesitar.
 
 Puede parecer agotador, pero en realidad consiste en un trabajo continuo y mantener una actitud eterna de principiante, con ganas de aprender. También debes tener la costumbre de leer algún artículo aquí y allá, leer las newsletters que recibes de tus suscripciones para estar al día de los temas que te interesan, leer un buen libro de vez en cuando, etc.
 
 ### Conoce y usa la estructura de datos y algoritmos correctamente
 
-La programación, en esencia, consiste en manipular datos de una forma u otra: datos que se almacenan en una base de datos o cualquier otro tipo de repositorio, que se analizan y manipulan para obtener un resultado (lógica de negocios), que se estructuran de manera que agreguen algún valor determinado, etc.
+La programación, en esencia, consiste en manipular datos de una forma u otra: datos que se almacenan en una [base de datos](../../otro/conceptos-tecnicos.md#database-base-de-datos) o cualquier otro tipo de repositorio, que se analizan y manipulan para obtener un resultado (lógica de negocios), que se estructuran de manera que agreguen algún valor determinado, etc.
 
 Asimismo, los algoritmos de búsqueda lineal o binaria, ordenación como (mergesort, quicksort, etc) búsqueda en profundidad (o DFS), coincidencia de patrones de cadenas, map/reduce y muchos otros, son algoritmos que no existen como un simple capricho académico, sino que más bien ayuda a resolver algunos problemas informáticos típicos, puedes estar desarrollando un ERP, un sitio web, un juego o cualquier otra cosa que puedas imaginar.
 
-Es cierto que muchas aplicaciones consisten en un simple CRUD (creación, lectura, actualización y eliminación de datos): interfaz de usuario, algo de lógica empresarial y una base de datos para insertar, eliminar o extraer información; pero en muchos otros puedes resolver mejor las cosas aplicando las estructuras de datos y algoritmos correctos. Pero, por favor, no invente sus propias ordenaciones, búsquedas, validaciones de cadenas, métodos de cifrado. Conozca las bases de esta industria y simplemente proponga algo nuevo cuando tenga algo en sus manos que sea realmente particular.
+Es cierto que muchas aplicaciones consisten en un simple CRUD (creación, lectura, actualización y eliminación de datos): interfaz de usuario, algo de lógica empresarial y una [base de datos](../../otro/conceptos-tecnicos.md#database-base-de-datos) para insertar, eliminar o extraer información; pero en muchos otros puedes resolver mejor las cosas aplicando las estructuras de datos y algoritmos correctos. Pero, por favor, no invente sus propias ordenaciones, búsquedas, validaciones de cadenas, métodos de cifrado. Conozca las bases de esta industria y simplemente proponga algo nuevo cuando tenga algo en sus manos que sea realmente particular.
 
 ### No cometas el mismo error dos veces
 
@@ -111,7 +111,7 @@ Tomar requerimientos es una tarea complicada que consiste en entender las necesi
 
 ### Desarrolla código modular y flexible
 
-Una aplicación se puede reducir a un conjunto de partes (módulos, librerías, componentes, etc.) que relaciona uno con otro para ofrecer alguna funcionalidad. Lo deseable es que esas partes sean lo más pequeñas y aisladas posibles. Tu aplicación es muy acoplada cuando realizas algún cambio y automáticamente aparecen errores inesperadamente. Una aplicación con un alto nivel de desacoplamiento permite trabajar en un módulo sin afectar al resto, facilitando las pruebas y pudiendo ser sustituido por una versión diferente. Un ejemplo típico es cuando usamos una base de datos y es imposible cambiarlo por otra.
+Una aplicación se puede reducir a un conjunto de partes (módulos, librerías, componentes, etc.) que relaciona uno con otro para ofrecer alguna funcionalidad. Lo deseable es que esas partes sean lo más pequeñas y aisladas posibles. Tu aplicación es muy acoplada cuando realizas algún cambio y automáticamente aparecen errores inesperadamente. Una aplicación con un alto nivel de desacoplamiento permite trabajar en un módulo sin afectar al resto, facilitando las pruebas y pudiendo ser sustituido por una versión diferente. Un ejemplo típico es cuando usamos una [base de datos](../../otro/conceptos-tecnicos.md#database-base-de-datos) y es imposible cambiarlo por otra.
 
 ### Habilidades blandas del desarrollador
 
@@ -165,7 +165,7 @@ Utilizar el mismo tipo de nombres de variables, el uso de una normativa, que las
 
 ### Reusa parte de tus propios proyectos
 
-Seguramente hayas realizado alguna implementación igual o similar a algo que has tenido que realizar en otro proyecto anteriormente. La implementación de un algoritmo, el tipo de validación, clases para usar el contexto de una base de datos, etc. son algunos de los ejemplos que más repetimos. Debes ser inteligente y no repetir el trabajo. Prefiero pensar que no nos pagan para repetir trabajo sino para ser más productivos.
+Seguramente hayas realizado alguna implementación igual o similar a algo que has tenido que realizar en otro proyecto anteriormente. La implementación de un algoritmo, el tipo de validación, clases para usar el contexto de una [base de datos](../../otro/conceptos-tecnicos.md#database-base-de-datos), etc. son algunos de los ejemplos que más repetimos. Debes ser inteligente y no repetir el trabajo. Prefiero pensar que no nos pagan para repetir trabajo sino para ser más productivos.
 
 Trata de aislar la funcionalidad (librerías, módulos, frameworks, …) para poderlo trabajar en otros proyectos. **Reusar es la clave**.
 
@@ -207,7 +207,7 @@ Las islas de conocimiento se conoce a aquellas personas que dentro de un proyect
 
 ### Lee proyectos hechos por otros
 
-Leer articulos sobre un tema que te interesa, comprando un libro y leyendolo, viendo vídeos explicativos, … es muy bueno para aprender y es necesario. Pero es mejor ver como otros han implementado sus proyectos mediante repositorios públicos como GitHub. Cuando ves los proyectos de los demás, verás como aplican las buenas prácticas, como han solucionado problemas que a tí también te sucedieron, … y de ahí se aprende viendo como lo hacen los demás. También puedes hacerlo a la inversa, es decir, creas un proyecto público y recibirás cambios de otras personas o incidencias que te pedirán que corrijas ya que estarán usando tu proyecto, y aprenderás de ello.
+Leer articulos sobre un tema que te interesa, comprando un libro y leyendolo, viendo vídeos explicativos, … es muy bueno para aprender y es necesario. Pero es mejor ver como otros han implementado sus proyectos mediante repositorios públicos como [GitHub](../../otro/conceptos-tecnicos.md#github). Cuando ves los proyectos de los demás, verás como aplican las buenas prácticas, como han solucionado problemas que a tí también te sucedieron, … y de ahí se aprende viendo como lo hacen los demás. También puedes hacerlo a la inversa, es decir, creas un proyecto público y recibirás cambios de otras personas o incidencias que te pedirán que corrijas ya que estarán usando tu proyecto, y aprenderás de ello.
 
 ### Siempre trabaja con tareas planeadas
 

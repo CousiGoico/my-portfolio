@@ -15,14 +15,14 @@ description: "🤖 Guía Completa: Crear un Bot de Telegram con C# (.NET) 📌 I
 
 ## 📌 Introducción
 
-Telegram ofrece una API muy potente para crear bots que pueden automatizar tareas, responder usuarios, integrarse con servicios externos y mucho más. En esta guía aprenderás paso a paso cómo crear un bot usando C# con .NET, desde cero hasta un nivel práctico.
+Telegram ofrece una [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) muy potente para crear bots que pueden automatizar tareas, responder usuarios, integrarse con servicios externos y mucho más. En esta guía aprenderás paso a paso cómo crear un bot usando [C#](../../otro/conceptos-tecnicos.md#c) con .NET, desde cero hasta un nivel práctico.
 
 ---
 
 ## 🧰 Requisitos
 
 - .NET SDK instalado (recomendado .NET 6 o superior)
-- Conocimientos básicos de C#
+- Conocimientos básicos de [C#](../../otro/conceptos-tecnicos.md#c)
 - Cuenta de Telegram
 
 ---
@@ -55,7 +55,7 @@ Recibirás algo como:
     123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ
 ```
 
-⚠️ **IMPORTANTE:** Este token es privado. No lo compartas.
+⚠️ **IMPORTANTE:** Este [token](../../otro/conceptos-tecnicos.md#token) es privado. No lo compartas.
 
 ---
 
@@ -74,7 +74,7 @@ Ejemplo:
 
 <https://api.telegram.org/bot123456:ABC/getUpdates>
 
-3. Verás un JSON como este:
+3. Verás un [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) como este:
 
 ```
 {
@@ -164,7 +164,7 @@ Si todo está correcto, deberías recibir el mensaje “¡Hola, mundo!” en tu 
 
 ✔ Long Polling (recomendado para empezar)
 
-- El bot consulta constantemente a Telegram
+- El bot [consulta](../../otro/conceptos-tecnicos.md#query-consulta) constantemente a Telegram
 - Fácil de implementar
 - No requiere servidor público
 
@@ -206,7 +206,7 @@ Para producción, puedes desplegar tu bot en servicios como:
 - AWS
 - Heroku
 - VPS propio
-- Docker
+- [Docker](../../otro/conceptos-tecnicos.md#docker)
 - etc.
 
 ---

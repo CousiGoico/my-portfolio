@@ -22,8 +22,8 @@ description: "HTML Auto Close Tag: close tags of HTML automatically. Auto Rename
 
 ## JavaScript
 
-- JavaScript (ES6) code snippets: code snippets for JavaScript in ES6.
-- ESLint: check your JavaScript for common problems, such as syntax errors, formatting, …
+- [JavaScript](../../otro/conceptos-tecnicos.md#javascript) (ES6) code snippets: code snippets for [JavaScript](../../otro/conceptos-tecnicos.md#javascript) in ES6.
+- ESLint: check your [JavaScript](../../otro/conceptos-tecnicos.md#javascript) for common problems, such as syntax errors, formatting, …
 
 ## Styles
 
@@ -33,33 +33,33 @@ description: "HTML Auto Close Tag: close tags of HTML automatically. Auto Rename
 
 - Angular Language Service: editor services for angular templates.
 - Angular Snippets (Version 16): angular snippets.
-- Angular2+Switcher: easily navigate to typescript (.ts), style (.sccss/.sass/.less/.css)
-- JavaScript and TypeScript Nighly: support of typescript.
+- Angular2+Switcher: easily navigate to [typescript](../../otro/conceptos-tecnicos.md#typescript) (.ts), style (.sccss/.sass/.less/.css)
+- [JavaScript](../../otro/conceptos-tecnicos.md#javascript) and [TypeScript](../../otro/conceptos-tecnicos.md#typescript) Nighly: support of [typescript](../../otro/conceptos-tecnicos.md#typescript).
 
 ## C#
 
-- C#: base language support.
-- C# Dev Kit: helps managed your code and tests.
+- [C#](../../otro/conceptos-tecnicos.md#c): base language support.
+- [C#](../../otro/conceptos-tecnicos.md#c) Dev Kit: helps managed your code and tests.
 
 ## Yaml (.yml)
 
-- YAML: suppor by red hat to yaml language.
+- [YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language): suppor by red hat to [yaml](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language) language.
 
 ## GIT
 
-- GitHub Pull request and Issues: allowss to review and manage the pull requests for GitHub.
-- GitLens: tool of making GIT in the project.
-- Git History: tool to see the history of Git repository.
+- [GitHub](../../otro/conceptos-tecnicos.md#github) Pull request and Issues: allowss to review and manage the pull requests for [GitHub](../../otro/conceptos-tecnicos.md#github).
+- GitLens: tool of making [GIT](../../otro/conceptos-tecnicos.md#git) in the project.
+- [Git](../../otro/conceptos-tecnicos.md#git) History: tool to see the history of [Git](../../otro/conceptos-tecnicos.md#git) repository.
 
 ## Others
 
-- Postman: to create calls to api.
-- RapidAPI Client: to create calls to api.
-- Thunder Client: to create calls to api.
+- [Postman](../../otro/conceptos-tecnicos.md#postman): to create calls to [api](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones).
+- RapidAPI Client: to create calls to [api](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones).
+- Thunder Client: to create calls to [api](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones).
 - Live Server: launches a local server with the page selected.
 - Microsoft Edge Tools for VS Code: live analysis, console and application tool, breakpoint support, …
-- JSON to TS: extension to convert JSON object to typescript interface.
-- Image preview: preview of image by url.
+- [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) to TS: extension to convert [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) object to [typescript](../../otro/conceptos-tecnicos.md#typescript) interface.
+- Image preview: preview of image by [url](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme).
 - Todo Tree: to search \ TODO.
 - Draw.io integration: to create diagrams.
 - Mintlify document: generate document of code.

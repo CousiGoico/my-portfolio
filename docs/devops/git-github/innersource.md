@@ -28,7 +28,7 @@ Etandariza procedimientos. La compilación de un programa de InnerSource es una 
 
 #### Configuración de los permisos y la visibilidad del repositorio
 
-Puede configurar repositorios de GitHub con tres niveles de visibilidad.
+Puede configurar repositorios de [GitHub](../../otro/conceptos-tecnicos.md#github) con tres niveles de visibilidad.
 
 - Repositorios públicos, visibles para cualquiera. Use esta visibilidad para los proyectos que son verdaderamente de código abierto y que ofrecen acceso a usuarios de dentro y fuera de la organización.
 - Repositorios internos, solo visibles para los miembros de la organización que los posee. Use esta visibilidad para proyectos de InnerSource.
@@ -50,7 +50,7 @@ A medida que un programa de InnerSource crece, es plausible que el número de re
 - Incluir una descripción concisa. Una frase o dos deben bastar para que los usuarios potenciales sepan si el proyecto puede ajustarse a sus necesidades.
 - [Conceda una licencia al repositorio](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
   para que los clientes sepan cómo pueden usar, cambiar y distribuir el software.
-- Incluir un archivo `README.md` en el repositorio. GitHub usa este archivo como página de aterrizaje cuando los usuarios visitan el repositorio.
+- Incluir un archivo `README.md` en el repositorio. [GitHub](../../otro/conceptos-tecnicos.md#github) usa este archivo como página de aterrizaje cuando los usuarios visitan el repositorio.
 
 #### Incorporación de un archivo LÉAME
 
@@ -63,7 +63,7 @@ Un archivo LÉAME comunica las expectativas del proyecto y le ayuda a administra
 - Incluir referencias a los proyectos de los que usted dependa. Estas referencias son una buena manera de promover el trabajo de los demás;
 - Utilizar Markdown para guiar a los lectores por un contenido con el formato correcto.
 
-Si coloca el archivo Léame en el directorio raíz del repositorio o en el directorio `.github` o `docs` oculto, GitHub reconoce y expone automáticamente el archivo Léame a los visitantes del repositorio. Si un repositorio contiene más de un archivo README, el archivo que se muestra se elige de las ubicaciones en el siguiente orden: el directorio `.github`, luego el directorio raíz del repositorio y finalmente el directorio `docs`.
+Si coloca el archivo Léame en el directorio raíz del repositorio o en el directorio `.github` o `docs` oculto, [GitHub](../../otro/conceptos-tecnicos.md#github) reconoce y expone automáticamente el archivo Léame a los visitantes del repositorio. Si un repositorio contiene más de un archivo README, el archivo que se muestra se elige de las ubicaciones en el siguiente orden: el directorio `.github`, luego el directorio raíz del repositorio y finalmente el directorio `docs`.
 
 [Ejemplos de archivos LEAME](https://github.com/matiassingers/awesome-readme)
 
@@ -71,9 +71,9 @@ Si coloca el archivo Léame en el directorio raíz del repositorio o en el direc
 
 La afluencia de usuarios y contribuciones puede requerir mucho trabajo de administración. En función del proyecto, es posible que se necesite una cantidad considerable de trabajo solo para administrar las expectativas de los participantes en el mismo.
 
-Para abordar este problema de forma proactiva, GitHub busca un archivo `CONTRIBUTING.md` en la raíz (`/docs` o `/.github`) de un repositorio. Use este archivo para explicar la directiva de contribución del proyecto. Los detalles exactos pueden variar, pero es una buena idea permitir que los posibles colaboradores sepan qué convenciones sigue el proyecto.
+Para abordar este problema de forma proactiva, [GitHub](../../otro/conceptos-tecnicos.md#github) busca un archivo `CONTRIBUTING.md` en la raíz (`/docs` o `/.github`) de un repositorio. Use este archivo para explicar la directiva de contribución del proyecto. Los detalles exactos pueden variar, pero es una buena idea permitir que los posibles colaboradores sepan qué convenciones sigue el proyecto.
 
-Si existe un archivo CONTRIBUTING.md, GitHub presenta un vínculo a él cuando los usuarios crean incidencias o solicitudes de incorporación de cambios para animarles a seguirlo.
+Si existe un archivo CONTRIBUTING.md, [GitHub](../../otro/conceptos-tecnicos.md#github) presenta un vínculo a él cuando los usuarios crean incidencias o solicitudes de incorporación de cambios para animarles a seguirlo.
 
 [Ejemplos de archivo CONTRIBUTING.md](https://github.com/mntnr/awesome-contributing)
 
@@ -84,9 +84,9 @@ Si existe un archivo CONTRIBUTING.md, GitHub presenta un vínculo a él cuando l
 
 #### Creación de plantillas de incidencias y de solicitud de incorporación de cambios
 
-GitHub admite plantillas de inicio para nuevos problemas y solicitudes de incorporación de cambios. Use estas plantillas para proporcionar el texto de descripción inicial de un problema o una solicitud de incorporación de cambios recién creados.
+[GitHub](../../otro/conceptos-tecnicos.md#github) admite plantillas de inicio para nuevos problemas y solicitudes de incorporación de cambios. Use estas plantillas para proporcionar el texto de descripción inicial de un problema o una solicitud de incorporación de cambios recién creados.
 
-Si el proyecto tiene .github/ISSUE\_TEMPLATE.md, cada vez que un usuario inicia el proceso de creación de una incidencia, ve este contenido. En vez de tener que hacer referencia constantemente a los detalles obligatorios de un archivo CONTRIBUTING.md, puede rellenar la incidencia como formulario mediante el texto de la plantilla.
+Si el proyecto tiene .[github](../../otro/conceptos-tecnicos.md#github)/ISSUE\_TEMPLATE.md, cada vez que un usuario inicia el proceso de creación de una incidencia, ve este contenido. En vez de tener que hacer referencia constantemente a los detalles obligatorios de un archivo CONTRIBUTING.md, puede rellenar la incidencia como formulario mediante el texto de la plantilla.
 
 [Plantillas fantásticas de problemas y de solicitudes de incorporación de cambios de GitHub](https://github.com/devspace/awesome-github-templates)
 

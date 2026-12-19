@@ -2,12 +2,12 @@
 
 **Author:** Javier Cousiño  
 **Date:** 2025  
-**Category:** C#  
+**Category:** [C#](../../otro/conceptos-tecnicos.md#c)  
 **Version:** .NET 10
 
 ## Introducción
 
-C# 14 se enfoca en reducir la fricción sintáctica para tareas cotidianas, permitiendo que te concentres en la lógica de dominio en lugar de ceremonia. Las características buscan eliminar boilerplate, simplificar declaraciones lambda, mejorar tipos parciales y hacer más expresiva la función `nameof`.
+[C# 14](../../otro/conceptos-tecnicos.md#c-14) se enfoca en reducir la fricción sintáctica para tareas cotidianas, permitiendo que te concentres en la lógica de dominio en lugar de ceremonia. Las características buscan eliminar boilerplate, simplificar declaraciones lambda, mejorar tipos parciales y hacer más expresiva la función `nameof`.
 
 ## Índice
 
@@ -22,7 +22,7 @@ C# 14 se enfoca en reducir la fricción sintáctica para tareas cotidianas, perm
 
 ## Miembros de Extensión
 
-La característica más importante de C# 14: ahora puedes declarar propiedades de extensión, operadores de extensión y miembros estáticos de extensión.
+La característica más importante de [C# 14](../../otro/conceptos-tecnicos.md#c-14): ahora puedes declarar propiedades de extensión, operadores de extensión y miembros estáticos de extensión.
 
 ### Propiedades de extensión
 
@@ -95,7 +95,7 @@ var now = DateTime.Now;
 
 ## Keyword field
 
-El token `field` te permite escribir un cuerpo de propiedad sin declarar un campo de respaldo explícito. El compilador sintetiza automáticamente el campo.
+El [token](../../otro/conceptos-tecnicos.md#token) `field` te permite escribir un cuerpo de propiedad sin declarar un campo de respaldo explícito. El compilador sintetiza automáticamente el campo.
 
 ### Propiedades simples
 
@@ -243,7 +243,7 @@ public class GenericHelper
 
 ## Span y ReadOnlySpan Mejorados
 
-C# 14 introduce soporte de primera clase para `Span<T>` y `ReadOnlySpan<T>` con nuevas conversiones implícitas.
+[C# 14](../../otro/conceptos-tecnicos.md#c-14) introduce soporte de primera clase para `Span<T>` y `ReadOnlySpan<T>` con nuevas conversiones implícitas.
 
 ```csharp
 // Conversiones implícitas mejoradas
@@ -268,7 +268,7 @@ ProcessData(buffer);                 // Mejor inferencia
 ### Ventajas
 
 - Código más natural con tipos Span
-- Mejor inferencia de tipos genéricos
+- Mejor [inferencia](../../otro/conceptos-tecnicos.md#inferencia) de tipos genéricos
 - Menos temporales, menos comprobaciones de límites
 - Mejor rendimiento en operaciones críticas
 
@@ -345,7 +345,7 @@ v1 *= 2;               // Llama a operator *=
 
 - Despacho directo al operador
 - Evita temporales innecesarios
-- Mejor inlining en el framework
+- Mejor inlining en el [framework](../../otro/conceptos-tecnicos.md#framework)
 - APIs más idiomáticas para bibliotecas numéricas
 
 ## Referencias
@@ -354,4 +354,4 @@ v1 *= 2;               // Llama a operator *=
 - [Introducing C# 14 - .NET Blog](https://devblogs.microsoft.com/dotnet/introducing-csharp-14/)
 - [Extension Members Specification](https://github.com/dotnet/csharplang/blob/main/proposals/csharp-14.0/extension-members.md)
 
-**Tags:** C#, .NET 10, Extensiones, Lambda, Span, Partial Types
+**Tags:** [C#](../../otro/conceptos-tecnicos.md#c), .NET 10, Extensiones, Lambda, Span, Partial Types

@@ -16,7 +16,7 @@ description: "Sintaxis Azure DevOps Los diagramas en Azure DevOps se inicializan
 
 ### Azure DevOps
 
-Los diagramas en Azure DevOps se inicializan con tres simbolos de dos puntos (:) seguidos de la palabra **mermaid**, y termina con tres simbolos de dos puntos.
+Los diagramas en Azure [DevOps](../../otro/conceptos-tecnicos.md#devops) se inicializan con tres simbolos de dos puntos (:) seguidos de la palabra **mermaid**, y termina con tres simbolos de dos puntos.
 
 ```
     :::mermaid
@@ -26,7 +26,7 @@ Los diagramas en Azure DevOps se inicializan con tres simbolos de dos puntos (:)
 
 ### GitHub
 
-En GitHub los mismos diagramas empiezan por tres simbolos de tilde invertida (`).
+En [GitHub](../../otro/conceptos-tecnicos.md#github) los mismos diagramas empiezan por tres simbolos de tilde invertida (`).
 
 ```
     ```mermaid

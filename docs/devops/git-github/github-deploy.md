@@ -26,15 +26,15 @@ description: "Indice Introducción Estructura de un workflow Eventos de disparo 
 
 ### Introducción
 
-**GitHub Actions** es una plataforma de integración y entrega continua (CI/CD) integrada directamente en GitHub. Permite automatizar el ciclo de vida del software: compilar, probar y desplegar aplicaciones directamente desde el repositorio.
+**[GitHub](../../otro/conceptos-tecnicos.md#github) Actions** es una plataforma de integración y entrega continua (CI/CD) integrada directamente en [GitHub](../../otro/conceptos-tecnicos.md#github). Permite automatizar el ciclo de vida del software: compilar, probar y desplegar aplicaciones directamente desde el repositorio.
 
-Los flujos de trabajo (*workflows*) se definen mediante archivos YAML ubicados en el directorio `.github/workflows/` del repositorio. Estos archivos se activan ante determinados eventos del repositorio como un `push`, la apertura de un *pull request*, una publicación, o mediante un disparador manual.
+Los flujos de trabajo (*workflows*) se definen mediante archivos [YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language) ubicados en el directorio `.github/workflows/` del repositorio. Estos archivos se activan ante determinados eventos del repositorio como un `push`, la apertura de un *pull request*, una publicación, o mediante un disparador manual.
 
-> GitHub Actions está completamente integrado en VS Code a través de la extensión oficial de GitHub Actions.
+> [GitHub](../../otro/conceptos-tecnicos.md#github) Actions está completamente integrado en VS Code a través de la extensión oficial de [GitHub](../../otro/conceptos-tecnicos.md#github) Actions.
 
 #### Ventajas
 
-- Integración nativa con GitHub.
+- Integración nativa con [GitHub](../../otro/conceptos-tecnicos.md#github).
 - Soporte para múltiples sistemas operativos (Linux, Windows, macOS).
 - Gran ecosistema de *actions* reutilizables en el Marketplace.
 - Gratuito para repositorios públicos y con minutos gratuitos para los privados.

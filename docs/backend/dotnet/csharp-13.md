@@ -2,12 +2,12 @@
 
 **Author:** Javier Cousiño  
 **Date:** 2024  
-**Category:** C#  
+**Category:** [C#](../../otro/conceptos-tecnicos.md#c)  
 **Version:** .NET 9
 
 ## Introducción
 
-C# 13 se enfoca en flexibilidad y rendimiento, introduciendo mejoras significativas en parámetros genéricos, sincronización de threads y colecciones. Esta versión continúa la evolución del lenguaje hacia una mayor seguridad de tipos y mejor rendimiento.
+[C# 13](../../otro/conceptos-tecnicos.md#c-13) se enfoca en flexibilidad y rendimiento, introduciendo mejoras significativas en parámetros genéricos, sincronización de threads y colecciones. Esta versión continúa la evolución del lenguaje hacia una mayor seguridad de tipos y mejor rendimiento.
 
 ## Índice
 
@@ -23,7 +23,7 @@ C# 13 se enfoca en flexibilidad y rendimiento, introduciendo mejoras significati
 
 ## Params con Colecciones
 
-Una de las mejoras más significativas en C# 13 es la flexibilidad mejorada de los parámetros `params`. Ahora puedes usar `params` con cualquier tipo de colección reconocido.
+Una de las mejoras más significativas en [C# 13](../../otro/conceptos-tecnicos.md#c-13) es la flexibilidad mejorada de los parámetros `params`. Ahora puedes usar `params` con cualquier tipo de colección reconocido.
 
 ### Tipos soportados
 
@@ -71,11 +71,11 @@ AddToList("a", "b", "c");
 - Mayor flexibilidad en la definición de métodos
 - Mejor rendimiento evitando copias innecesarias
 - Menos asignaciones de memoria
-- API más naturales para bibliotecas
+- [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) más naturales para bibliotecas
 
 ## Lock Type Mejorado
 
-C# 13 introduce un nuevo tipo `System.Threading.Lock` que proporciona mejor sincronización de threads que usar un objeto `object` arbitrario.
+[C# 13](../../otro/conceptos-tecnicos.md#c-13) introduce un nuevo tipo `System.Threading.Lock` que proporciona mejor sincronización de threads que usar un objeto `object` arbitrario.
 
 ### El tipo Lock en .NET 9
 
@@ -115,14 +115,14 @@ public void CriticalSection()
 
 ### Ventajas
 
-- API más eficiente que `Monitor.Enter/Exit`
+- [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) más eficiente que `Monitor.Enter/Exit`
 - Mejor rendimiento en situaciones de contención
 - Generará warnings si se trata un `Lock` como objeto normal
-- Espera convertirse en el mecanismo principal de bloqueo en C#
+- Espera convertirse en el mecanismo principal de bloqueo en [C#](../../otro/conceptos-tecnicos.md#c)
 
 ## Ref Structs en Genéricos
 
-C# 13 permite que tipos `ref struct` se usen como argumentos de tipo en genéricos mediante una anti-restricción.
+[C# 13](../../otro/conceptos-tecnicos.md#c-13) permite que tipos `ref struct` se usen como argumentos de tipo en genéricos mediante una anti-restricción.
 
 ### Anti-restricción
 
@@ -203,7 +203,7 @@ public partial class Person
 
 ## Ref y Unsafe en Iteradores y Async
 
-C# 13 permite declarar variables locales `ref` en métodos `async` e iteradores.
+[C# 13](../../otro/conceptos-tecnicos.md#c-13) permite declarar variables locales `ref` en métodos `async` e iteradores.
 
 ```csharp
 // En métodos async
@@ -364,4 +364,4 @@ Console.WriteLine("\e[H");   // Ir a la posición inicial
 - [C# 13 Explore the latest preview features - .NET Blog](https://devblogs.microsoft.com/dotnet/csharp-13-explore-preview-features/)
 - [System.Threading.Lock Documentation](https://learn.microsoft.com/en-us/dotnet/api/system.threading.lock)
 
-**Tags:** C#, .NET 9, Genéricos, Threading, Collections, Ref Structs
+**Tags:** [C#](../../otro/conceptos-tecnicos.md#c), .NET 9, Genéricos, Threading, Collections, Ref Structs

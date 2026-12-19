@@ -19,7 +19,7 @@ description: "Projects en comparación con Projects (clásico) Projects en compa
 | Tablas y paneles | Paneles, listas, diseño de escala de tiempo | Boards |
 | Data | Ordena, clasifica y agrupa elementos por campos personalizados, como texto, número, fecha, iteración y selección única | Columnas y tarjetas |
 | Información detallada | Crea objetos visuales para ayudar a comprender el trabajo mediante gráficos históricos y actuales con proyectos | Barra de progreso |
-| Automatización | Usa los valores preestablecidos de GraphQL API, Acciones y Columna para administrar el proyecto | Configura los valores preestablecidos de columna para cuando se agregan, editan o cierran problemas y solicitudes de incorporación de cambios (PR) |
+| Automatización | Usa los valores preestablecidos de GraphQL [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones), Acciones y Columna para administrar el proyecto | Configura los valores preestablecidos de columna para cuando se agregan, editan o cierran problemas y solicitudes de incorporación de cambios (PR) |
 
 ### Listas completas de mejoras de Projects
 
@@ -42,20 +42,20 @@ description: "Projects en comparación con Projects (clásico) Projects en compa
 
 - Creación y configuración de gráficos de barras, columnas, líneas y áreas apiladas personalizados
 - Uso de funciones de agregación como sum, count, average, min y max para obtener la información adecuada
-- Conservación de gráficos y uso compartido de estos con una dirección URL para que todos los usuarios estén al tanto
+- Conservación de gráficos y uso compartido de estos con una dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) para que todos los usuarios estén al tanto
 
 #### Automatización
 
-- GraphQL ProjectsV2 API
-- Ámbitos del proyecto de aplicación de GitHub
+- GraphQL ProjectsV2 [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones)
+- Ámbitos del proyecto de aplicación de [GitHub](../../otro/conceptos-tecnicos.md#github)
 - Eventos de webhooks para actualizaciones de metadatos de elementos de proyectos
-- Acción de GitHub para automatizar la adición de problemas a Projects
+- Acción de [GitHub](../../otro/conceptos-tecnicos.md#github) para automatizar la adición de problemas a Projects
 
 ## Creación de un proyecto
 
 ### Creación de un proyecto de nivel de organización
 
-1. En la esquina superior derecha de GitHub.com, seleccione la foto del perfil y después, seleccione Sus organizaciones.
+1. En la esquina superior derecha de [GitHub](../../otro/conceptos-tecnicos.md#github).com, seleccione la foto del perfil y después, seleccione Sus organizaciones.
 2. Desplácese hacia abajo para seleccionar la organización del nuevo Proyecto.
 3. Vaya desde la pestañaInformación general a la pestaña Proyectos.
 4. Seleccione el botón verde etiquetado Nuevo proyecto.
@@ -74,8 +74,8 @@ description: "Projects en comparación con Projects (clásico) Projects en compa
 
 #### Adición de un problema existente y una solicitud de incorporación de cambios
 
-1. Copie la dirección URL de un problema o una solicitud de incorporación de cambios existentes.
-2. Coloque el cursor en la fila inferior del proyecto junto al + y pegue la dirección URL del problema o la solicitud de incorporación de cambios.
+1. Copie la dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) de un problema o una solicitud de incorporación de cambios existentes.
+2. Coloque el cursor en la fila inferior del proyecto junto al + y pegue la dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) del problema o la solicitud de incorporación de cambios.
 3. Presione Entrar y el problema o la solicitud de incorporación de cambios aparece como una tarea en el proyecto.
 
 #### Buscar un problema existente y una solicitud de incorporación de cambios
@@ -168,11 +168,11 @@ Los administradores de proyectos a nivel de organización pueden administrar el 
 3. En la barra de navegación izquierda, seleccione Administrar acceso.
 4. Una vez en la página, puede:
    - Invitar a usuarios y equipos mediante la búsqueda en la barra de búsqueda Invitar colaboradores.
-   - Cambie su rol o quítelos en Administrar el acceso.
+   - Cambie su [rol](../../otro/conceptos-tecnicos.md#rol) o quítelos en Administrar el acceso.
 
 ### Agregar un proyecto a un equipo
 
-1. En la esquina superior derecha de GitHub.com, seleccione su foto de perfil y elija Sus organizaciones.
+1. En la esquina superior derecha de [GitHub](../../otro/conceptos-tecnicos.md#github).com, seleccione su foto de perfil y elija Sus organizaciones.
 2. Seleccione el nombre de la organización.
 3. Vaya a la pestaña Equipos y seleccione el nombre del equipo al que desea conceder acceso.
 4. Seleccione Proyectos y elija Vincular un proyecto.
@@ -212,7 +212,7 @@ Puede utilizar filtros para manipular los datos utilizados para crear el gráfic
 
 #### Gráficos históricos
 
-Los gráficos históricos están disponibles con GitHub Team y GitHub Enterprise Cloud para organizaciones. Los gráficos históricos son gráficos basados en el tiempo que permiten ver las tendencias y el progreso del proyecto. Puede ver el número de artículos a lo largo del tiempo agrupados por estado y otros campos. El gráfico Burn up por defecto muestra el estado de los artículos a lo largo del tiempo, lo que le permite visualizar el progreso y detectar patrones.
+Los gráficos históricos están disponibles con [GitHub](../../otro/conceptos-tecnicos.md#github) Team y [GitHub](../../otro/conceptos-tecnicos.md#github) Enterprise [Cloud](../../otro/conceptos-tecnicos.md#cloud-computacion-en-la-nube) para organizaciones. Los gráficos históricos son gráficos basados en el tiempo que permiten ver las tendencias y el progreso del proyecto. Puede ver el número de artículos a lo largo del tiempo agrupados por estado y otros campos. El gráfico Burn up por defecto muestra el estado de los artículos a lo largo del tiempo, lo que le permite visualizar el progreso y detectar patrones.
 
 ### Crear y personalizar gráficos
 
@@ -235,8 +235,8 @@ Personalizar el gráfico:
 ### Automatización con Projects
 
 - Flujos de trabajo automatizados integrados
-- GraphQL API
-- Acciones de GitHub con flujos de trabajo
+- GraphQL [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones)
+- Acciones de [GitHub](../../otro/conceptos-tecnicos.md#github) con flujos de trabajo
 
 La forma más sencilla de automatizar su proyecto son los flujos de trabajo integrados. GraphQL y Acciones dan más control sobre la personalización de la automatización.
 
@@ -253,10 +253,10 @@ Su proyecto toma las incidencias o solicitudes de incorporación de cambios reci
 
 #### Acciones de GitHub con flujos de trabajo
 
-Acciones de GitHub permite la mayor personalización para la automatización de sus proyectos. Puede usar Acciones de GitHub para automatizar las tareas de administración de proyectos mediante la creación de flujos de trabajo. Cada flujo de trabajo contiene una serie de tareas que se llevan a cabo automáticamente cada que se ejecuta el flujo de trabajo. Un flujo de trabajo de ejemplo se activa al crear una incidencia, añade una etiqueta, deja un comentario y mueve la incidencia a un panel de proyecto.
+Acciones de [GitHub](../../otro/conceptos-tecnicos.md#github) permite la mayor personalización para la automatización de sus proyectos. Puede usar Acciones de [GitHub](../../otro/conceptos-tecnicos.md#github) para automatizar las tareas de administración de proyectos mediante la creación de flujos de trabajo. Cada flujo de trabajo contiene una serie de tareas que se llevan a cabo automáticamente cada que se ejecuta el flujo de trabajo. Un flujo de trabajo de ejemplo se activa al crear una incidencia, añade una etiqueta, deja un comentario y mueve la incidencia a un panel de proyecto.
 
 La creación de una incidencia desencadena un flujo de trabajo que agrega una etiqueta, deja un comentario y mueve la incidencia a un tablero de proyecto.
 
 #### GraphQL API
 
-Si utiliza GraphQL en GitHub, puede utilizar una API para automatizar su proyecto.
+Si utiliza GraphQL en [GitHub](../../otro/conceptos-tecnicos.md#github), puede utilizar una [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) para automatizar su proyecto.

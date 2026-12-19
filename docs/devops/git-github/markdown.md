@@ -124,11 +124,11 @@ Si tiene un segmento de código que ocupa varias líneas, se pueden usar tres ti
 
 ### Problemas de vínculos cruzados y solicitudes de extracción
 
-GFM admite varios formatos de códigos cortos para facilitar la vinculación a problemas y solicitudes de extracción. La forma más fácil de hacerlo es usar el formato #ID, como #3602. GitHub ajusta automáticamente los vínculos más largos a este formato si lo pega.
+GFM admite varios formatos de códigos cortos para facilitar la vinculación a problemas y solicitudes de extracción. La forma más fácil de hacerlo es usar el formato #ID, como #3602. [GitHub](../../otro/conceptos-tecnicos.md#github) ajusta automáticamente los vínculos más largos a este formato si lo pega.
 
 | Tipo de referencia | Referencia sin formato | Vínculo corto |
 | --- | --- | --- |
-| Dirección URL de la solicitud de incorporación de cambios o el problema | <https://github.com/desktop/desktop/pull/3602> | [#3602](https://github.com/desktop/desktop/pull/3602) |
+| Dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) de la solicitud de incorporación de cambios o el problema | <https://github.com/desktop/desktop/pull/3602> | [#3602](https://github.com/desktop/desktop/pull/3602) |
 | `#` y número de la solicitud de incorporación de cambios o el problema | #3602 | [#3602](https://github.com/desktop/desktop/pull/3602) |
 | `GH-` y número de la solicitud de incorporación de cambios o el problema | GH-3602 | [GH-3602](https://github.com/desktop/desktop/pull/3602) |
 | `Username/Repository#` y número de la solicitud de incorporación de cambios o el problema | desktop/desktop#3602 | [desktop/desktop#3602](https://github.com/desktop/desktop/pull/3602) |
@@ -139,7 +139,7 @@ Puede vincular a una confirmación pegando su id. o simplemente usando su algori
 
 | Tipo de referencia | Referencia sin formato | Vínculo corto |
 | --- | --- | --- |
-| Dirección URL de confirmación | <https://github.com/desktop/desktop/commit/> |  |
+| Dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) de confirmación | <https://github.com/desktop/desktop/commit/> |  |
 | 8304e9c271a5e5ab4fda797304cd7bcca7158c87 | [8304e9c](https://github.com/desktop/desktop/commit/8304e9c271a5e5ab4fda797304cd7bcca7158c87) |  |
 | SHA | 8304e9c271a5e5ab4fda797304cd7bcca7158c87 | [8304e9c](https://github.com/desktop/desktop/commit/8304e9c271a5e5ab4fda797304cd7bcca7158c87) |
 | User@SHA | desktop@8304e9c271a5e5ab4fda797304cd7bcca7158c87 | [desktop@8304e9c](https://github.com/desktop/desktop/commit/8304e9c271a5e5ab4fda797304cd7bcca7158c87) |
@@ -147,7 +147,7 @@ Puede vincular a una confirmación pegando su id. o simplemente usando su algori
 
 ### Mencionar usuarios y equipos
 
-Al escribir un símbolo `@` seguido de un nombre de usuario de GitHub, se envía una notificación a esa persona sobre el comentario. Esto se denomina “@mention”, ya que se está mencionando al individuo. `@mention` también se puede usar para mencionar a los equipos de una organización.
+Al escribir un símbolo `@` seguido de un nombre de usuario de [GitHub](../../otro/conceptos-tecnicos.md#github), se envía una notificación a esa persona sobre el comentario. Esto se denomina “@mention”, ya que se está mencionando al individuo. `@mention` también se puede usar para mencionar a los equipos de una organización.
 
 ```
     @githubteacher

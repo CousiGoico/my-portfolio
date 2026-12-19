@@ -22,7 +22,7 @@ Los conjuntos de reglas de repositorio son una forma de definir un conjunto de r
 
 #### Definición
 
-Ver información sobre las reglas de GitHub que se aplican a una rama determinada.
+Ver información sobre las reglas de [GitHub](../../otro/conceptos-tecnicos.md#github) que se aplican a una rama determinada.
 
 Se mostrarán las reglas que se aplicarían a una sucursal con ese nombre.
 
@@ -54,9 +54,9 @@ El indicador –default se puede utilizar para ver las reglas que se aplican a l
 
 #### Definición
 
-Enumera los conjuntos de reglas de GitHub para un repositorio u organización.
+Enumera los conjuntos de reglas de [GitHub](../../otro/conceptos-tecnicos.md#github) para un repositorio u organización.
 
-Su token de acceso debe tener el alcance admin:org para usar el indicador –org, que se puede otorgar ejecutando “gh auth refresco -s admin:org”.
+Su [token](../../otro/conceptos-tecnicos.md#token) de acceso debe tener el alcance admin:org para usar el indicador –org, que se puede otorgar ejecutando “gh auth refresco -s admin:org”.
 
 #### Sintaxis
 
@@ -88,7 +88,7 @@ Su token de acceso debe tener el alcance admin:org para usar el indicador –org
 
 #### Definición
 
-Ver información sobre un conjunto de reglas de GitHub.
+Ver información sobre un conjunto de reglas de [GitHub](../../otro/conceptos-tecnicos.md#github).
 
 Si no se proporciona ninguna identificación, se utilizará un mensaje interactivo para elegir el conjunto de reglas que desea ver.
 

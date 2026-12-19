@@ -11,22 +11,22 @@ tags:
 description: "Azure Container Registry (ACR) es un servicio de registro de Docker administrado y privado que se basa en Dcoker Registry 2.0 de código abierto. Cree y mantenga los registros de Azure Container para almacenar y adminsitrar las imágenes privad del contenedor Docker. Información sobre Azure Container Registry El servicio Azure Contianer Registry (ACR) dispone de canalizaciones de implementación y desarrollo de contenedores, y Auzre Container Reigstry Task para compilar imágenes de contenedor en Azure. Puedes compilar a petición o automatizar las compilaciones con desencadenadores como las ocnfirmaciones del código funete y las actualizaciones del a imagen de base."
 ---
 
-Azure Container Registry (ACR) es un servicio de registro de Docker administrado y privado que se basa en Dcoker Registry 2.0 de código abierto. Cree y mantenga los registros de Azure Container para almacenar y adminsitrar las imágenes privad del contenedor Docker.
+Azure [Container Registry](../../otro/conceptos-tecnicos.md#container-registry) (ACR) es un servicio de registro de [Docker](../../otro/conceptos-tecnicos.md#docker) administrado y privado que se basa en Dcoker Registry 2.0 de código abierto. Cree y mantenga los registros de Azure [Container](../../otro/conceptos-tecnicos.md#container-contenedor) para almacenar y adminsitrar las imágenes privad del [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) [Docker](../../otro/conceptos-tecnicos.md#docker).
 
 ## Información sobre Azure Container Registry
 
-El servicio Azure Contianer Registry (ACR) dispone de canalizaciones de implementación y desarrollo de contenedores, y Auzre Container Reigstry Task para compilar imágenes de contenedor en Azure. Puedes compilar a petición o automatizar las compilaciones con desencadenadores como las ocnfirmaciones del código funete y las actualizaciones del a imagen de base.
+El servicio Azure Contianer Registry (ACR) dispone de canalizaciones de implementación y desarrollo de contenedores, y Auzre [Container](../../otro/conceptos-tecnicos.md#container-contenedor) Reigstry Task para compilar imágenes de [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) en Azure. Puedes compilar a petición o automatizar las compilaciones con desencadenadores como las ocnfirmaciones del código funete y las actualizaciones del a imagen de base.
 
 ### Caso de uso
 
 Extraiga imágenes desde un registro de coenedores a varios destinos de implementación:
 
-- **Sistemas de orquestación esclables** que administran aplicaciones en contenedores en clústeres de hosts, incluidos Kubernetes, DC/OS y Docker Swarm.
-- **servicios de Azure** que admiten la creación y eejcucción de aplicaciones a escala, includos Azure Kubernetes Service (AKS), App Service, Batch, Service Fabric y otros.
+- **Sistemas de orquestación esclables** que administran aplicaciones en contenedores en clústeres de hosts, incluidos [Kubernetes](../../otro/conceptos-tecnicos.md#kubernetes), DC/OS y [Docker](../../otro/conceptos-tecnicos.md#docker) Swarm.
+- **servicios de Azure** que admiten la creación y eejcucción de aplicaciones a escala, includos Azure [Kubernetes](../../otro/conceptos-tecnicos.md#kubernetes) Service (AKS), [App Service](../../otro/conceptos-tecnicos.md#app-service), Batch, Service Fabric y otros.
 
-Los desarrolladores también pueden insertar en un registro de conteedores como parte de un flujo de trabajo de desarrollo de contenedor.
+Los desarrolladores también pueden insertar en un registro de conteedores como parte de un flujo de trabajo de desarrollo de [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor).
 
-Configure ACR Tasks para que recompile utomáticamente imágenes de aplicaciones cuando se actualicen sus imágenes base o automatice las compilaciones de imágenes cuando el equipo guarde el código en un repositorio de GIT. Cree tareas de vario pasos para automatizar la compilación, pureba y aplicación de revisiones de varias imágenes de contenedor en paralelo en la nube.
+Configure ACR Tasks para que recompile utomáticamente imágenes de aplicaciones cuando se actualicen sus imágenes base o automatice las compilaciones de imágenes cuando el equipo guarde el código en un repositorio de [GIT](../../otro/conceptos-tecnicos.md#git). Cree tareas de vario pasos para automatizar la compilación, pureba y aplicación de revisiones de varias imágenes de [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) en paralelo en la nube.
 
 ### Niveles del servicio Azure Container Reigstry
 
@@ -40,16 +40,16 @@ Está disponbile en varios niveles:
 
 ### Imágenes y artefactos admitidos
 
-Las imágenes se agrupan en un repositorio y cada una es una instantánea de solo elctura de un contenedor compatible con Docker. Los reigstros de contenedor de Azure pueden incluir imágenes de Windows y de Linux. Las imágenes también almacenan los formatos de contenido relacionados, como los *gráficos de Helm* y las imágenes creadas para la *especificación de formato de imagen de Open Container Initiative (OCI)*.
+Las imágenes se agrupan en un repositorio y cada una es una instantánea de solo elctura de un [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) compatible con [Docker](../../otro/conceptos-tecnicos.md#docker). Los reigstros de [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) de Azure pueden incluir imágenes de Windows y de Linux. Las imágenes también almacenan los formatos de contenido relacionados, como los *gráficos de Helm* y las imágenes creadas para la *especificación de formato de imagen de Open [Container](../../otro/conceptos-tecnicos.md#container-contenedor) Initiative (OCI)*.
 
 ### Compilaciones de imágenes automatizadas
 
 Use [Azure Container Registry Tasks (ACR Tasks)](https://learn.microsoft.com/es-es/azure/container-registry/container-registry-tasks-overview)
-para simplificar la creación, la pureba, el envío de cambios y la implentación de imágenes en Azure. Configure las tareas de compilación para automatizar el sistema operativo del contenedor y la canalización de aplicaciones de revsión de marcos, y compile imágenes de forma automática cuando el equipo guarde el código en el contrl de origen.
+para simplificar la creación, la pureba, el envío de cambios y la implentación de imágenes en Azure. Configure las tareas de compilación para automatizar el sistema operativo del [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) y la canalización de aplicaciones de revsión de marcos, y compile imágenes de forma automática cuando el equipo guarde el código en el contrl de origen.
 
 ## Exploración de las funcionaliddaes de almacenamiento
 
-Características avanzadas de Azure Container Registry:
+Características avanzadas de Azure [Container Registry](../../otro/conceptos-tecnicos.md#container-registry):
 
 - **Cifrado en reposo**: azure cifra automáticamente una imagen antes de almacenarla y la descifra sobre la marcha cuando se extrae la imagen.
 - **Almacenamiento regional**: se almacena datos en al región donde se crea el registro. En casi todas las regiones también se puede almacenar en una region emparejada de la misma geografía.
@@ -60,11 +60,11 @@ Características avanzadas de Azure Container Registry:
 
 ## Compilacon y administración de contenedores con tareas
 
-ACR Tasks es un conjunto de características, proporciona la creación de imágenes de contenedor para Linux, Windows y ARM, y puede automatizar la aplicación de revisiones de sistema operativo y marco para los contenedores de Docker. También permite compilaciones automatizadas activadas por actualizaciociones de código funte, atualizaciones de la imagne base de contenedor o temporaizadores.
+ACR Tasks es un conjunto de características, proporciona la creación de imágenes de [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) para Linux, Windows y ARM, y puede automatizar la aplicación de revisiones de sistema operativo y marco para los contenedores de [Docker](../../otro/conceptos-tecnicos.md#docker). También permite compilaciones automatizadas activadas por actualizaciociones de código funte, atualizaciones de la imagne base de [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) o temporaizadores.
 
 ### Escenarios de tareas
 
-- Tarea rápida: compile e inserte una sola imagen de contenedor en un registro de contenedor a petición, sin teenre que realizar una instalación local de Docker. Considere que `docker build`, es `docker push` en la nube.
+- Tarea rápida: compile e inserte una sola imagen de [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) en un registro de [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) a petición, sin teenre que realizar una instalación local de [Docker](../../otro/conceptos-tecnicos.md#docker). Considere que `docker build`, es `docker push` en la nube.
 - Tareas desencadenadas automáticamente: habilite uno o varios desencadenadores para compilar una imagen
 
   - Desencadenar al ctualizar el código fuente.
@@ -72,11 +72,11 @@ ACR Tasks es un conjunto de características, proporciona la creación de imáge
   - Desencadenar de acuerdo con una programación.
 - Tarea de varios pasos: amplíe la funcionalidad de inserción y compilación de una única imagn con flujos de trabajo basados en varios contenedores y varios pasos.
 
-> **INFO** Cada tarea de ACR tiene un contexto de código fuenteasociado (la ubicacion de un conjunto de archivos de código fuente que se usa para compilar una imagen de conteendor u otro artefacto). Los ejemplos de contexto incluyen un repositorio GIT o un sistema de archivos local.
+> **INFO** Cada tarea de ACR tiene un contexto de código fuenteasociado (la ubicacion de un conjunto de archivos de código fuente que se usa para compilar una imagen de conteendor u otro artefacto). Los ejemplos de contexto incluyen un repositorio [GIT](../../otro/conceptos-tecnicos.md#git) o un sistema de archivos local.
 
 ### Tarea rápida
 
-Antes de confirmar la primera línea de código, la característica de tareas rápidas puede proporcionar una expericnecia de desarrollo integrado mediante la descarga de compilacionse de imágenes de contenedor. Pede comprobar sus definiciones de compilación automatizadas y detecta posibles problemas antes de confirmar el código.
+Antes de confirmar la primera línea de código, la característica de tareas rápidas puede proporcionar una expericnecia de desarrollo integrado mediante la descarga de compilacionse de imágenes de [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor). Pede comprobar sus definiciones de compilación automatizadas y detecta posibles problemas antes de confirmar el código.
 
 Usando el formato conocido `docker build`, el comando `az acr build` toma un contexto, lo envía a ACR Tasts, e inserta la imagen compilada en su registro tras completarse.
 
@@ -91,12 +91,12 @@ Puede programar una tarea mediante la configuración de uno o más desencadenado
 ### Tareas de varios pasos
 
 Las tareas de varios pasos, definidas en un [archivo YAML](https://learn.microsoft.com/es-es/azure/container-registry/container-registry-tasks-reference-yaml)
-especifican operaciones de compilación e inserción individiduales para imágenes de contenedor u otros artefactos. También pueden definir la ejecución de uno o más contenedores, dónde cada paso utiliza el contenedor como su entorno de ejecución. Ejemplo:
+especifican operaciones de compilación e inserción individiduales para imágenes de [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) u otros artefactos. También pueden definir la ejecución de uno o más contenedores, dónde cada paso utiliza el [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) como su entorno de ejecución. Ejemplo:
 
 1. Crear una image de aplicación.
 2. Ejecutar el conteedor de aplicaciones web.
 3. Crear una imagen de prueba de aplicación web.
-4. Ejecutar el contenedor de prueba de aplicaciones web, que realizar pruebas en el contenedor de aplicaciones en ejecución.
+4. Ejecutar el [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) de prueba de aplicaciones web, que realizar pruebas en el [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) de aplicaciones en ejecución.
 5. Si se superan las pruebas, compilar un paquete de archivo de gráfico de Helm.
 6. Realizar una acción `helm upgrade` con el nuevo paquete de archivo de gráfico de Helm.
 
@@ -111,13 +111,13 @@ Especifique la etiqueta `--platform` para compilar imágenes para otras arquitec
 
 ## Exploración de los elementos de un Dockerfile
 
-Un Dockerfile es un script que contiene una serie de instrucciones que se usan para compilar una imagen de Docker. Suelen contener la siguiente información:
+Un Dockerfile es un script que contiene una serie de instrucciones que se usan para compilar una imagen de [Docker](../../otro/conceptos-tecnicos.md#docker). Suelen contener la siguiente información:
 
 - La imagen base o primaria que usamos para crear la nueva imagen.
 - Los comandos para actualizar el sistema operativo base e instalar otro software.
 - Los artefactos de compilación que se incluirán, como una aplicación desarrollada.
 - Los servicios que se expondrán, como la configuración de red y del almacenamiento.
-- Ele ocmando que se ejecutará cuando se inicie el contenedor.
+- Ele ocmando que se ejecutará cuando se inicie el [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor).
 
 ### Creacion de un archivo Dockerfile
 
@@ -142,9 +142,9 @@ El primer paso para cre un Dockerfile es elegir una imagen base que sirva como b
 
 - `FROM mcr.microsoft.com/dotnet/runtime:6.0`: este comando establece la imagen base en el entorno de ejecucicón de .NET 6, que es necesario para ejecutar aplciaciones de .NET 6.
 - `WORKIR /app`: establece el directorio de trabajo en `/app`, que es donde se copian los archivos de la aplicación.
-- `COPY bin/Release/net6.0/publish/ .`: copia el contenido de la aplicación publicada en el directorio `/app` del contenedor. Se supone que la aplicación de .NET 6 ya se ha compilado y publicado en el directorio `bin/Release/net6.0/publish`.
-- `EXPOSE 80`: expone el puerto 80, que es el puerto HTTP, al mundo exterior. Cambie esta línea en consecuencia si la aplicación escucha un puerto diferente.
-- `CMD ["dotnet", "MyApp.dll]`: el comando que se va a ejecutar cuando se inicie el contenedor. En este caso, estamos ejecutando el comando dotent con el nombre del archivo DLL de nuestra aplciación (`MyApp.ddll`). Camibe esta línea para que coincida con el nombre de las aplicaciones y el punto de entrada.
+- `COPY bin/Release/net6.0/publish/ .`: copia el contenido de la aplicación publicada en el directorio `/app` del [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor). Se supone que la aplicación de .NET 6 ya se ha compilado y publicado en el directorio `bin/Release/net6.0/publish`.
+- `EXPOSE 80`: expone el puerto 80, que es el puerto [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto), al mundo exterior. Cambie esta línea en consecuencia si la aplicación escucha un puerto diferente.
+- `CMD ["dotnet", "MyApp.dll]`: el comando que se va a ejecutar cuando se inicie el [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor). En este caso, estamos ejecutando el comando dotent con el nombre del archivo DLL de nuestra aplciación (`MyApp.ddll`). Camibe esta línea para que coincida con el nombre de las aplicaciones y el punto de entrada.
 
 ### Recursos
 

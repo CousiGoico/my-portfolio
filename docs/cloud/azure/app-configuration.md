@@ -41,10 +41,10 @@ Implementaciones:
 | Lenguaje y plataforma de programación | Conexión |
 | --- | --- |
 | .NET Core y ASP.NET Core | [Proveedor](https://learn.microsoft.com/es-es/dotnet/api/Microsoft.Extensions.Configuration.AzureAppConfiguration) de AppConfiguration para .NET Core |
-| .NET Framework y ASP.NET | [Generador](https://github.com/aspnet/MicrosoftConfigurationBuilders/blob/main/README.md#azureappconfigurationbuilder) de AppConfiguration para .NET Core |
-| Java Spring | [Cliente](https://microsoft.github.io/spring-cloud-azure/docs/azure-app-configuration/2.9.0/reference/html/index.html) de App Configuration para Spring Cloud |
-| JavaScript/Node.js | [Cliente](https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/appconfiguration/app-configuration) de App Configuration para JavaScript |
-| Python | [Cliente](https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/appconfiguration/azure-appconfiguration) de App Configuration para Python |
+| .NET [Framework](../../otro/conceptos-tecnicos.md#framework) y ASP.NET | [Generador](https://github.com/aspnet/MicrosoftConfigurationBuilders/blob/main/README.md#azureappconfigurationbuilder) de AppConfiguration para .NET Core |
+| Java Spring | [Cliente](https://microsoft.github.io/spring-cloud-azure/docs/azure-app-configuration/2.9.0/reference/html/index.html) de App Configuration para Spring [Cloud](../../otro/conceptos-tecnicos.md#cloud-computacion-en-la-nube) |
+| [JavaScript](../../otro/conceptos-tecnicos.md#javascript)/Node.js | [Cliente](https://github.com/Azure/azure-sdk-for-js/tree/main/sdk/appconfiguration/app-configuration) de App Configuration para [JavaScript](../../otro/conceptos-tecnicos.md#javascript) |
+| [Python](../../otro/conceptos-tecnicos.md#python) | [Cliente](https://github.com/Azure/azure-sdk-for-python/tree/main/sdk/appconfiguration/azure-appconfiguration) de App Configuration para [Python](../../otro/conceptos-tecnicos.md#python) |
 | Otros | [API REST](https://learn.microsoft.com/es-es/rest/api/appconfiguration/) de App Configuration |
 
 ## Creación de claves y valores emparejados
@@ -65,7 +65,7 @@ Hay dos enfoques generales en relación con la nomenclatura de las claves que se
 
 - Es más fácil de leer. En lugar de una secuencia larga de caracteres, los delimitadores de una función de nombre de clave jerárquico funciona como los espacios de una frase.
 - Es más fácil de administrar. Un nombre de clave jerárquico representa grupos lógicos de datos de configuración.
-- Es más fácil de usar. Resulta más fácil escribir una consulta cuyos patrones coinciden con las claves de una estructura jerárquica y que recupera solo una porción de los datos de configuración.
+- Es más fácil de usar. Resulta más fácil escribir una [consulta](../../otro/conceptos-tecnicos.md#query-consulta) cuyos patrones coinciden con las claves de una estructura jerárquica y que recupera solo una porción de los datos de configuración.
 
 En los ejemplos siguientes se muestra cómo puede estructurar los nombres de clave en una jerarquía:
 
@@ -96,7 +96,7 @@ Las etiquetas proporcionan una manera cómoda de crear variantes de una clave. U
 
 ### Valores de clave de versión
 
-App Configuration no crea valores de clave de versión automáticamente a medida que se modifican. Use etiquetas como una manera de crear varias versiones de un valor de clave. Por ejemplo, puede escribir un número de versión de la aplicación o un identificador de confirmación de Git en las etiquetas para identificar los valores de clave asociados con una compilación de software en particular.
+App Configuration no crea valores de clave de versión automáticamente a medida que se modifican. Use etiquetas como una manera de crear varias versiones de un valor de clave. Por ejemplo, puede escribir un número de versión de la aplicación o un identificador de confirmación de [Git](../../otro/conceptos-tecnicos.md#git) en las etiquetas para identificar los valores de clave asociados con una compilación de software en particular.
 
 ### Valores de clave de consulta
 
@@ -161,7 +161,7 @@ Cada marca de características tiene dos partes: un nombre y una lista de uno o 
 
 Cuando una marca de características tiene varios filtros, la lista de filtros se recorre en orden hasta que uno de los filtros determina que se debe habilitar la característica. En ese momento, la marca de característica está activa y se omiten los resultados del filtro restantes. Si ningún filtro indica que se debe habilitar la característica, la marca de características está desactivada.
 
-El administrador de la característica admite appsettings.json como origen de configuración para las marcas de características. El ejemplo siguiente muestra cómo establecer las marcas de características en un archivo JSON:
+El administrador de la característica admite appsettings.[json](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) como origen de configuración para las marcas de características. El ejemplo siguiente muestra cómo establecer las marcas de características en un archivo [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript):
 
 ```
     "FeatureManagement": {
@@ -190,7 +190,7 @@ Azure App Configuration está diseñado para ser un repositorio centralizado par
 
 ### Cifrado de datos de configuración mediante claves administradas por el cliente
 
-Azure App Configuration cifra la información confidencial en reposo mediante una clave de cifrado AES de 256 bits proporcionada por Microsoft. Cada instancia de App Configuration tiene su propia clave de cifrado que administra el servicio y que se usa para cifrar la información confidencial. La información confidencial incluye los valores que se encuentran en los pares clave-valor. Cuando está habilitada la funcionalidad de claves administradas por el cliente, App Configuration usa una identidad administrada asignada a la instancia de App Configuration para autenticarse con Microsoft Entra ID. Luego, la identidad administrada llama a Azure Key Vault y encapsula la clave de cifrado de la instancia de App Configuration. La clave de cifrado encapsulada se almacena y la clave de cifrado desencapsulada se almacena en caché en App Configuration durante una hora. App Configuration actualiza la versión desencapsulada de la clave de cifrado de la instancia de App Configuration cada hora. De esta forma, se garantiza la disponibilidad en condiciones de funcionamiento normales.
+Azure App Configuration cifra la información confidencial en reposo mediante una clave de cifrado AES de 256 bits proporcionada por Microsoft. Cada instancia de App Configuration tiene su propia clave de cifrado que administra el servicio y que se usa para cifrar la información confidencial. La información confidencial incluye los valores que se encuentran en los pares clave-valor. Cuando está habilitada la funcionalidad de claves administradas por el cliente, App Configuration usa una identidad administrada asignada a la instancia de App Configuration para autenticarse con [Microsoft Entra](../../otro/conceptos-tecnicos.md#microsoft-entra) ID. Luego, la identidad administrada llama a Azure Key Vault y encapsula la clave de cifrado de la instancia de App Configuration. La clave de cifrado encapsulada se almacena y la clave de cifrado desencapsulada se almacena en caché en App Configuration durante una hora. App Configuration actualiza la versión desencapsulada de la clave de cifrado de la instancia de App Configuration cada hora. De esta forma, se garantiza la disponibilidad en condiciones de funcionamiento normales.
 
 #### Habilitación de la funcionalidad de clave administrada por el cliente
 
@@ -209,13 +209,13 @@ Una vez configurados estos recursos, quedan dos pasos para permitir que Azure Ap
 
 El punto de conexión privado usa una dirección IP del espacio de direcciones de la red virtual para el almacén de App Configuration. El tráfico de red entre los clientes de la red virtual y la cuenta de App Configuration atraviesa la red virtual usando un vínculo privado en la red troncal de Microsoft, lo que elimina la exposición a la red pública de Internet.
 
-- Proteger los detalles de configuración de la aplicación mediante la configuración del firewall para bloquear todas las conexiones a App Configuration en el punto de conexión público.
+- Proteger los detalles de configuración de la aplicación mediante la configuración del [firewall](../../otro/conceptos-tecnicos.md#firewall) para bloquear todas las conexiones a App Configuration en el punto de conexión público.
 - Aumentar la seguridad de la red virtual, lo que garantiza que los datos no escapen de ella.
-- Conectarse de forma segura al almacén de App Configuration desde las redes locales que se conectan a la red virtual mediante VPN o ExpressRoute con emparejamiento privado.
+- Conectarse de forma segura al almacén de App Configuration desde las redes locales que se conectan a la red virtual mediante [VPN](../../otro/conceptos-tecnicos.md#vpn-red-privada-virtual) o [ExpressRoute](../../otro/conceptos-tecnicos.md#expressroute) con emparejamiento privado.
 
 #### Identidades administradas
 
-Una identidad administrada de Microsoft Entra ID permite a Azure App Configuration acceder fácilmente a otros recursos protegidos por Microsoft Entra ID, como Azure Key Vault. La plataforma de Azure administra la identidad. No es necesario que aprovisione ni rote ningún secreto.
+Una identidad administrada de [Microsoft Entra](../../otro/conceptos-tecnicos.md#microsoft-entra) ID permite a Azure App Configuration acceder fácilmente a otros recursos protegidos por [Microsoft Entra](../../otro/conceptos-tecnicos.md#microsoft-entra) ID, como Azure Key Vault. La plataforma de Azure administra la identidad. No es necesario que aprovisione ni rote ningún secreto.
 
 La aplicación puede tener dos tipos de identidades:
 
@@ -224,7 +224,7 @@ La aplicación puede tener dos tipos de identidades:
 
 #### Adiciónde una identidad asignada por el sistema
 
-Para configurar una identidad administrada mediante la CLI de Azure, use el comando `az appconfig identity assign` en un almacén de configuración existente.
+Para configurar una identidad administrada mediante la [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) de Azure, use el comando `az appconfig identity assign` en un almacén de configuración existente.
 
 ```
     az appconfig identity assign \ 

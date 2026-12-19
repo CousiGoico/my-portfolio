@@ -24,10 +24,10 @@ git push --set-upstream {ProjectName}Remote main;
 
 # Create a new branch
 
-git branch $newBranchName;
-git checkout $newBranchName;
+[git](../../otro/conceptos-tecnicos.md#git) branch $newBranchName;
+[git](../../otro/conceptos-tecnicos.md#git) checkout $newBranchName;
 
-git checkout -b $newBranchName;
+[git](../../otro/conceptos-tecnicos.md#git) checkout -b $newBranchName;
 
 ```
 git push --set-upstream origin $newBranchName;
@@ -90,7 +90,7 @@ git stash pop [--index]
 
 ## Push
 
-Añade los ficheros modificados a un stash. Equivalente a git stash sin aargumentos.
+Añade los ficheros modificados a un stash. Equivalente a [git](../../otro/conceptos-tecnicos.md#git) stash sin aargumentos.
 
 ```
 git stash

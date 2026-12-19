@@ -26,9 +26,9 @@ Instala la herramienta especificada. Tiene el alias **add**.
 
 ## Argumentos u opciones
 
--q, –query: consulta para buscar aplicaciones.
+-q, –[query](../../otro/conceptos-tecnicos.md#query-consulta): [consulta](../../otro/conceptos-tecnicos.md#query-consulta) para buscar aplicaciones.
 
--m, –manifest: se puede usar un fichero manifiesto (YAML) para ejecutar la instalación.
+-m, –manifest: se puede usar un fichero manifiesto ([YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language)) para ejecutar la instalación.
 
 –id: filtra por el id de la aplicación.
 
@@ -44,7 +44,7 @@ Instala la herramienta especificada. Tiene el alias **add**.
 
 -a, –architecture: arquitectura a instalar.
 
--e, –exact: indica que el filtro de la consulta debe ser exacto, incluyendo case-sensitive.
+-e, –exact: indica que el filtro de la [consulta](../../otro/conceptos-tecnicos.md#query-consulta) debe ser exacto, incluyendo case-sensitive.
 
 -i, –interactive: la instalación se realizará en modo interactivo, por lo que el usuario visualizará el progreso de la instalación.
 
@@ -72,7 +72,7 @@ Instala la herramienta especificada. Tiene el alias **add**.
 
 –no-upgrade: omite la actualización si ya existe una versión instalada.
 
-–header: encabezado HTTP de origen REST de Windows-Package-Manager (opcional)
+–header: encabezado [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto) de origen REST de Windows-Package-Manager (opcional)
 
 -r, –rename: renombra el fichero ejecutable.
 

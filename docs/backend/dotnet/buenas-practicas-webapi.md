@@ -33,7 +33,7 @@ public void ConfigureServices(IServiceCollection services)
 
 ## Principios RESTFul
 
-Usa los códigos de estado HTTP y los verbos de manera correcta.
+Usa los códigos de estado [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto) y los verbos de manera correcta.
 
 ```csharp
 [HttpGet("{id}")]
@@ -46,7 +46,7 @@ public async Task<IActionResult> GetUser(int id)
 
 ## Seguridad, Autenticación y Autorización
 
-Usa siempre el protocolo seguro HTTPS para encriptar las comunicaciones. Implementa JWT (JSON Web Token) para la autenticación y autorización.
+Usa siempre el [protocolo](../../otro/conceptos-tecnicos.md#protocolo) seguro HTTPS para encriptar las comunicaciones. Implementa JWT ([JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) Web [Token](../../otro/conceptos-tecnicos.md#token)) para la [autenticación](../../otro/conceptos-tecnicos.md#autenticacion) y autorización.
 
 ```csharp
 [Authorize]
@@ -59,7 +59,7 @@ public IActionResult GetSecureData()
 
 ## Errores
 
-Usa un middleware para administrar los errores no controlados.
+Usa un [middleware](../../otro/conceptos-tecnicos.md#middleware) para administrar los errores no controlados.
 
 ```csharp
 public class ErrorHandlingMiddleware
@@ -99,7 +99,7 @@ public class StudentDto
 
 ## Versionado
 
-Versiona las API para mantener retrocompatibilidad y de esta manera, asegurar que no rompas sistemas que estén usando versiones anteriores.
+Versiona las [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) para mantener retrocompatibilidad y de esta manera, asegurar que no rompas sistemas que estén usando versiones anteriores.
 
 ```csharp
 [ApiVersion("1.0")]
@@ -127,7 +127,7 @@ public IActionResult GetCachedUser(int id)
 
 ## Log
 
-Es muy importante saber que es lo que entra y lo que sale de tu API, por lo que necesitarás registrar en un log dicha información. Puedes usar librerías como **[Serilog](https://serilog.net/)** o **[NLog](https://nlog-project.org/)**.
+Es muy importante saber que es lo que entra y lo que sale de tu [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones), por lo que necesitarás registrar en un log dicha información. Puedes usar librerías como **[Serilog](https://serilog.net/)** o **[NLog](https://nlog-project.org/)**.
 
 ```csharp
 public class MyService
@@ -148,7 +148,7 @@ public class MyService
 
 ## Validación de datos
 
-Para validar la información que te llega a la API puedes usar herramientas como **Data Annotations** o **Fluent Validation**.
+Para validar la información que te llega a la [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) puedes usar herramientas como **Data Annotations** o **Fluent Validation**.
 
 ```csharp
 public class UserDto
@@ -164,7 +164,7 @@ public class UserDto
 
 ## Paginación y filtrado
 
-Si tienes que realizar una consulta muy grande, tu servidor fallará o te dará un Timeout. Para evitar esto tendrás que paginar la consulta y/o filtrarla.
+Si tienes que realizar una [consulta](../../otro/conceptos-tecnicos.md#query-consulta) muy grande, tu servidor fallará o te dará un Timeout. Para evitar esto tendrás que paginar la [consulta](../../otro/conceptos-tecnicos.md#query-consulta) y/o filtrarla.
 
 ```csharp
 [HttpGet]
@@ -177,7 +177,7 @@ public async Task<IActionResult> GetUsers([FromQuery] int pageNumber = 1, [FromQ
 
 ## Métodos asíncronos
 
-Para mejorar la escalabilidad y la respuesta usa métodos asíncronos.
+Para mejorar la [escalabilidad](../../otro/conceptos-tecnicos.md#escalabilidad) y la respuesta usa métodos asíncronos.
 
 ```csharp
 public async Task<IActionResult> GetUser(int id)
@@ -189,7 +189,7 @@ public async Task<IActionResult> GetUser(int id)
 
 ## Documentación
 
-Es muy importante documentar la API para que el usuario que vaya a usarla entienda como debe realizar las llamadas a los métodos de la misma. Para ello puedes usar herramientas como **[Swagger](https://swagger.io/)** que te proveen de una página web con los métodos, verbos, parámetros, etc.
+Es muy importante documentar la [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) para que el usuario que vaya a usarla entienda como debe realizar las llamadas a los métodos de la misma. Para ello puedes usar herramientas como **[Swagger](https://swagger.io/)** que te proveen de una página web con los métodos, verbos, parámetros, etc.
 
 ```csharp
 public void ConfigureServices(IServiceCollection services)
@@ -214,4 +214,4 @@ public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
 
 - [Dev.io](https://dev.to/luqman_bolajoko/best-practices-for-building-net-core-web-apis-5hc1)
 
-**Tags:** API, BuenasPracticas, OpenAPI, RESTFul, Swagger, WebAPI
+**Tags:** [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones), BuenasPracticas, OpenAPI, [RESTFul](../../otro/conceptos-tecnicos.md#restful), Swagger, WebAPI

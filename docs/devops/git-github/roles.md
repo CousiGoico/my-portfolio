@@ -46,11 +46,11 @@ Desde el menor hasta el mayo acceso, los roles para un repositorio de organizaci
 
 #### Propietarios de la organización
 
-Tienen acceso administrativo integral en tu organización. Este rol debe limitarse a dos personas, por lo mucho, en tu organización.
+Tienen acceso administrativo integral en tu organización. Este [rol](../../otro/conceptos-tecnicos.md#rol) debe limitarse a dos personas, por lo mucho, en tu organización.
 
 #### Miembros de la organziación
 
-El rol no administrativo predeterminado para las personas en una organización es el miembro de la misma. Predeterminadamente, los miembros de las organizaciones tienen varios permisos, incluyendo la capacidad de crear repositorios y proyectos.
+El [rol](../../otro/conceptos-tecnicos.md#rol) no administrativo predeterminado para las personas en una organización es el miembro de la misma. Predeterminadamente, los miembros de las organizaciones tienen varios permisos, incluyendo la capacidad de crear repositorios y proyectos.
 
 #### Moderadores de la organización
 
@@ -62,13 +62,13 @@ Pueden administrar los ajustes de facturación de tu organización, tales como l
 
 #### Administradores de seguridad
 
-Rol de nivel de organización que los propietarios de la organización pueden asignar a cualquier miembro o equipo de la organización. Cuando se aplica, concede permiso para ver las alertas de seguridad y administrar la configuración de las características de seguridad en toda la organización, así como permiso de lectura para todos los repositorios de la organización.
+[Rol](../../otro/conceptos-tecnicos.md#rol) de nivel de organización que los propietarios de la organización pueden asignar a cualquier miembro o equipo de la organización. Cuando se aplica, concede permiso para ver las alertas de seguridad y administrar la configuración de las características de seguridad en toda la organización, así como permiso de lectura para todos los repositorios de la organización.
 
 #### GitHub App administradores
 
-Únicamente los propietarios de la organización pueden administrar las configuraciones de los registros de GitHub App propiedad de una organización. Para permitir que más usuarios administren los registros de GitHub App propiedad de una organización, un propietario puede otorgarles permisos de administrador de GitHub App.
+Únicamente los propietarios de la organización pueden administrar las configuraciones de los registros de [GitHub](../../otro/conceptos-tecnicos.md#github) App propiedad de una organización. Para permitir que más usuarios administren los registros de [GitHub](../../otro/conceptos-tecnicos.md#github) App propiedad de una organización, un propietario puede otorgarles permisos de administrador de [GitHub](../../otro/conceptos-tecnicos.md#github) App.
 
-Cuando designas un usuario como administrador de GitHub App en la organización, puedes otorgarle acceso para administrar las configuraciones de algunos o todos los registros de GitHub App propiedad de la organización. El rol de administrador de GitHub App no concede a los usuarios acceso para instalar y desinstalar GitHub Apps en una organización.
+Cuando designas un usuario como administrador de [GitHub](../../otro/conceptos-tecnicos.md#github) App en la organización, puedes otorgarle acceso para administrar las configuraciones de algunos o todos los registros de [GitHub](../../otro/conceptos-tecnicos.md#github) App propiedad de la organización. El [rol](../../otro/conceptos-tecnicos.md#rol) de administrador de [GitHub](../../otro/conceptos-tecnicos.md#github) App no concede a los usuarios acceso para instalar y desinstalar [GitHub](../../otro/conceptos-tecnicos.md#github) Apps en una organización.
 
 #### Colaboradores externos
 
@@ -88,7 +88,7 @@ Los miembros del equipo de propietarios de la organización pueden conceder perm
 
 Los gerentes de facturación pueden:
 
-- Actualización o cambio a una versión anteror entre planes GitHub Free y GitHub Team.
+- Actualización o cambio a una versión anteror entre planes [GitHub](../../otro/conceptos-tecnicos.md#github) Free y [GitHub](../../otro/conceptos-tecnicos.md#github) Team.
 - Agregar, actualizar o eliminar métodos de pago.
 - Ver historial de pagos.
 - Descargar recibos.
@@ -98,18 +98,18 @@ Los gerentes de facturación pueden:
 
 Los administradores de facturación no pueden:
 
-- Actualización a GitHub Enterprise o cambio a una versión anterior de una cuenta de empresa.
+- Actualización a [GitHub](../../otro/conceptos-tecnicos.md#github) Enterprise o cambio a una versión anterior de una cuenta de empresa.
 - Crear o acceder a repositorios en sus organizaciones.
 - Ver miembros privados de tu organización.
 - Ser visto en la lista de los miembros de la organización.
-- Comprar, editar o cancelar suscripciones para aplicaciones de GitHub Marketplace.
-- Comprar, editar o cancelar suscripciones de GitHub Copilot Business o GitHub Copilot Enterprise.
+- Comprar, editar o cancelar suscripciones para aplicaciones de [GitHub](../../otro/conceptos-tecnicos.md#github) Marketplace.
+- Comprar, editar o cancelar suscripciones de [GitHub](../../otro/conceptos-tecnicos.md#github) Copilot Business o [GitHub](../../otro/conceptos-tecnicos.md#github) Copilot Enterprise.
 
 ### Invitar a un gerente de facturación
 
-La persona invitada recibirá una invitación por correo electrónico solicitándole que se convierta en gerente de facturación para tu organización. Una vez que la persona invitada hace clic en el enlace de aceptación en el correo electrónico de la invitación, se agregarán automáticamente a la organización como gerentes de facturación. Si aún no tienen una cuenta de GitHub, se les dirigirá para suscribirse a una y se agregarán automáticamente a la organización como administrador de facturación después de crear una cuenta.
+La persona invitada recibirá una invitación por correo electrónico solicitándole que se convierta en gerente de facturación para tu organización. Una vez que la persona invitada hace clic en el enlace de aceptación en el correo electrónico de la invitación, se agregarán automáticamente a la organización como gerentes de facturación. Si aún no tienen una cuenta de [GitHub](../../otro/conceptos-tecnicos.md#github), se les dirigirá para suscribirse a una y se agregarán automáticamente a la organización como administrador de facturación después de crear una cuenta.
 
-1. En la esquina superior derecha de cualquier página en GitHub, haga clic en la fotografía de perfil y luego en `Configuración`.
+1. En la esquina superior derecha de cualquier página en [GitHub](../../otro/conceptos-tecnicos.md#github), haga clic en la fotografía de perfil y luego en `Configuración`.
 2. En la sección `Acceso` de la barra lateral, haz clic en `Organizaciones`.
 3. Junto a la organización, haga clic en `Settings`.
 4. Si eres propietario de una organización, en la sección `Acceso` de la barra lateral, haz clic en `Facturación y planes`.
@@ -120,7 +120,7 @@ La persona invitada recibirá una invitación por correo electrónico solicitán
 
 Es una persona que no es miembro de tu organización, pero tiene acceso a uno o más repositorios de ella. Cuando agregas un colaborador externo a un repositorio, también es necesario que lo agregues en cualquier bifurcación del repositorio al que le quieras dar acceso.
 
-A menos que esté en un plan gratuito, agregar un colaborador externo a un repositorio privado usará una de sus licencias de pago. Las organizaciones que utilizan GitHub Enterprise Cloud pueden restringir la capacidad para invitar a colaboradores.
+A menos que esté en un plan gratuito, agregar un colaborador externo a un repositorio privado usará una de sus licencias de pago. Las organizaciones que utilizan [GitHub](../../otro/conceptos-tecnicos.md#github) Enterprise [Cloud](../../otro/conceptos-tecnicos.md#cloud-computacion-en-la-nube) pueden restringir la capacidad para invitar a colaboradores.
 
 Los colaboradores externos no se pueden agregar a un equipo, la pertenencia al equipo está restringida a los miembros de la organización.
 

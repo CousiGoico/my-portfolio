@@ -13,7 +13,7 @@ description: "Windows GitHub commands está disponible su instalación mediante 
 
 ## Windows
 
-GitHub commands está disponible su instalación mediante WinGet, scoop, Chocolatey, Conda y como MSI descargable.
+[GitHub](../../otro/conceptos-tecnicos.md#github) commands está disponible su instalación mediante WinGet, scoop, Chocolatey, Conda y como MSI descargable.
 
 #### WinGet
 

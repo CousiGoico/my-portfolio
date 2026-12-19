@@ -1,16 +1,16 @@
 # React: Hooks y State Management
 
-React Hooks revolucionaron la forma en que escribimos componentes. Descubre cómo usarlos en tus proyectos.
+[React](../../otro/conceptos-tecnicos.md#react) Hooks revolucionaron la forma en que escribimos componentes. Descubre cómo usarlos en tus proyectos.
 
 ## 📌 Resumen
 
 - **Dificultad**: Intermedio
 - **Tiempo de lectura**: 12 minutos
-- **Versión de React**: 16.8+
+- **Versión de [React](../../otro/conceptos-tecnicos.md#react)**: 16.8+
 
 ## ¿Qué son los Hooks?
 
-Los Hooks son funciones que te permiten "enganchar" el estado y otras características de React en componentes funcionales.
+Los Hooks son funciones que te permiten "enganchar" el estado y otras características de [React](../../otro/conceptos-tecnicos.md#react) en componentes funcionales.
 
 ### Hooks básicos
 
@@ -161,7 +161,7 @@ function Formulario() {
 
 ## Conclusión
 
-Los Hooks han hecho que React sea más poderoso y accesible. Domina estos conceptos y escribirás componentes más limpios y mantenibles.
+Los Hooks han hecho que [React](../../otro/conceptos-tecnicos.md#react) sea más poderoso y accesible. Domina estos conceptos y escribirás componentes más limpios y mantenibles.
 
 ---
 

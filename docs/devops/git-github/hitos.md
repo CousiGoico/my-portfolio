@@ -31,7 +31,7 @@ Para administrar mejor el proyecto, puede ver detalles sobre el hito. Desde la p
 
 ### Crear hitos
 
-1. En GitHub, navegue hasta la página principal del repositorio.
+1. En [GitHub](../../otro/conceptos-tecnicos.md#github), navegue hasta la página principal del repositorio.
 2. En el nombre del repositorio, haga clic en `Incidencias` o `Solicitudes de incorporación de cambios`.
 3. Junto al campo de búsqueda, haga clic en Hitos.
 4. Elija una de estas opciones:
@@ -42,7 +42,7 @@ Para administrar mejor el proyecto, puede ver detalles sobre el hito. Desde la p
 
 ### Eliminar hitos
 
-1. En GitHub, navegue hasta la página principal del repositorio.
+1. En [GitHub](../../otro/conceptos-tecnicos.md#github), navegue hasta la página principal del repositorio.
 2. En el nombre del repositorio, haga clic en `Incidencias` o `Solicitudes de incorporación de cambios`.
 3. Junto al campo de búsqueda, haga clic en `Hitos`.
 4. Junto al hito que quiera eliminar, haga clic en `Eliminar`.

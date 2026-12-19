@@ -15,7 +15,7 @@ description: "Explorar Azure Key Vault Admite dos tipo de contenedores: amacenec
 
 Admite dos tipo de contenedores: amaceneces y grupo de módules de seguridad de hardware administradores (HSM). Permiten almacenar software y claves, secretos y certificados de respaldo por HSM. Los gupos HSM adminsirados solo admiten claves respaldadas por HSM.
 
-- Administración de secretos: almacena de forma segura y controla de maera estrica el acceso a los tokens, contraseñas, certificiados, claves de API y otros secretos.
+- Administración de secretos: almacena de forma segura y controla de maera estrica el acceso a los tokens, contraseñas, certificiados, claves de [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) y otros secretos.
 - Administración de claves: facilia la creación y control de las claves de cifrado utilizadas para cifrar los datos.
 - Administración de certificados: permite aprovisionar, administrar e implementar fácilmente certificados de la Capa de sockets seguros y la Seguridad de la capa de transporte (SSL y TLS) públicos y privados para su uso con Azure y los recursos internos conectados.
 
@@ -23,8 +23,8 @@ Admite dos tipo de contenedores: amaceneces y grupo de módules de seguridad de 
 
 ### Principales ventajas
 
-- Secretos de aplicación centralizados: permite controlar su distribución. Las aplicaciones pueden acceder de forma protegida a la información a través de URI. Estás URI permiten que las aplicaciones recuperen versiones específicas de un secreto.
-- Almacenamiento seguro de secretos y claves: requier autenticación y autorización que será autenticado por Microsoft Entra. La autorización se realiza mendiante el control de acceso basado en rol de Azure (RBAC). Los almacenes de claves pueden estar protegidos por software, con el nivel Premium de zure KeyVault o por hardware (módulos de seguridad HSM).
+- Secretos de aplicación centralizados: permite controlar su distribución. Las aplicaciones pueden acceder de forma protegida a la información a través de [URI](../../otro/conceptos-tecnicos.md#uri-identificador-de-recurso-uniforme). Estás [URI](../../otro/conceptos-tecnicos.md#uri-identificador-de-recurso-uniforme) permiten que las aplicaciones recuperen versiones específicas de un secreto.
+- Almacenamiento seguro de secretos y claves: requier [autenticación](../../otro/conceptos-tecnicos.md#autenticacion) y autorización que será autenticado por [Microsoft Entra](../../otro/conceptos-tecnicos.md#microsoft-entra). La autorización se realiza mendiante el control de acceso basado en [rol](../../otro/conceptos-tecnicos.md#rol) de Azure (RBAC). Los almacenes de claves pueden estar protegidos por software, con el nivel Premium de zure KeyVault o por hardware (módulos de seguridad HSM).
 - supervisión del acceso y uso: tiene el control de los registros y puede protegerlos restringiendo el acceso y eliminando aquellos que ya no necesita. Se puede configurar para:
 
   - Archivar en una cuenta de almacenamiento.
@@ -35,12 +35,12 @@ Admite dos tipo de contenedores: amaceneces y grupo de módules de seguridad de 
   - La eliminación de la necesidad de poseer conocimientos internos sobre los módulos de seguridad de hardware (HSM).
   - El escalado vertical en un breve plazo de tiempo para adaptarse a los picos de uso de la organización.
   - La replicación del contenido de una instancia de Key Vault de una región en una región secundaria. La replicación de datos garantiza la alta disponibilidad y elimina la necesidad de intervención del administrador para desencadenar la conmutación por error.
-  - La disposición de opciones estándar de administración de Azure a través del portal, la CLI de Azure y PowerShell.
+  - La disposición de opciones estándar de administración de Azure a través del portal, la [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) de Azure y [PowerShell](../../otro/conceptos-tecnicos.md#powershell).
   - La automatización de determinadas tareas de los certificados que adquiere de entidades de certificación públicas, como la inscripción y la renovación.
 
 ## Información sobre los procedimientos recomendados de Azure Key Vault
 
-Azure Key Vault es una herramienta para almacenar y acceder a los secretos de forma segura. Un secreto es todo aquello cuyo acceso se quiere controlar de forma estrecha, como los certificados, las contraseñas o las claves de API. Un almacén es un grupo lógico de secretos.
+Azure Key Vault es una herramienta para almacenar y acceder a los secretos de forma segura. Un secreto es todo aquello cuyo acceso se quiere controlar de forma estrecha, como los certificados, las contraseñas o las claves de [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones). Un almacén es un grupo lógico de secretos.
 
 ### Authentication
 
@@ -52,7 +52,7 @@ Para realizar cualquier operación con Key Vault, primero deberá autenticarse:
 
 ### Cifrado de datos en tránsito
 
-Aplica el protocolo Seguridad de acpaa de transporte (TLS) para proteger los datos en el tránsito entre Azure Key Vault y los clientes. Los clientes negocian una conexión TLS con Azure Key Vault. TLS proporciona una autenticación sólida, privadidad de mensajes e integridad (lo que permite la detección de la manipulación, interceptación y falsificación de mensajes), interoperabilidad, flexibilidad de algoritmo, y facilidad de iplementación y uso.
+Aplica el [protocolo](../../otro/conceptos-tecnicos.md#protocolo) Seguridad de acpaa de transporte (TLS) para proteger los datos en el tránsito entre Azure Key Vault y los clientes. Los clientes negocian una conexión TLS con Azure Key Vault. TLS proporciona una [autenticación](../../otro/conceptos-tecnicos.md#autenticacion) sólida, privadidad de mensajes e integridad (lo que permite la detección de la manipulación, interceptación y falsificación de mensajes), interoperabilidad, flexibilidad de algoritmo, y facilidad de iplementación y uso.
 
 Confidencialidad directa total (PFS) protege las conexiones entre los sistemas cliente de los clientes y los servicios en la nube de Microsoft mediante claves únicas. Las conexiones también usan longitudes de clave de cifrado RSA de 2048 bits. Esta combinación hace difícil para un usuario interceptar y acceder a datos que están en tránsito.
 
@@ -66,12 +66,12 @@ Confidencialidad directa total (PFS) protege las conexiones entre los sistemas c
 
 ## Autenticación en Azure Key Vault
 
-La autenticación funciona junto con Microsoft Entra, que es responsable de autenticar la identidda de cualquier entidad de seguridad determinada.
+La [autenticación](../../otro/conceptos-tecnicos.md#autenticacion) funciona junto con [Microsoft Entra](../../otro/conceptos-tecnicos.md#microsoft-entra), que es responsable de autenticar la identidda de cualquier entidad de seguridad determinada.
 
 En el caso de las aplicaciones, hay dos maneras de obtener una entidad de servicio:
 
 - Habilite una **identidad administrada** asignada por el sistema para la aplicación. Azure Administra internamente la entidad de ervicio de la aplicación y autentica la aplicación con otros servicios de Azure.
-- Si no puede usar la identidad administrada, registra la aplicación con su inquilino en Microsoft Entra. El registro también crea un segundo objeto de aplicación que identifica la aplicación en todos los inquilinos.
+- Si no puede usar la identidad administrada, registra la aplicación con su inquilino en [Microsoft Entra](../../otro/conceptos-tecnicos.md#microsoft-entra). El registro también crea un segundo objeto de aplicación que identifica la aplicación en todos los inquilinos.
 
   ```
     Se recomienda usar una identidad administrada asignada por el sistema.
@@ -79,22 +79,22 @@ En el caso de las aplicaciones, hay dos maneras de obtener una entidad de servic
 
 ### Autenticación en Key Vault en el código de la aplicación
 
-El SDK de Key Vault usa la biblioteca cliente de identidad de Azure, que permite la autenticación sin problemas en Key Vault en entornos con el mismo código.
+El SDK de Key Vault usa la biblioteca cliente de identidad de Azure, que permite la [autenticación](../../otro/conceptos-tecnicos.md#autenticacion) sin problemas en Key Vault en entornos con el mismo código.
 
-| .NET | Python | Java | JavaScript |
+| .NET | [Python](../../otro/conceptos-tecnicos.md#python) | Java | [JavaScript](../../otro/conceptos-tecnicos.md#javascript) |
 | --- | --- | --- | --- |
 | [SDK .NET de Azure Identity](https://learn.microsoft.com/es-es/dotnet/api/overview/azure/identity-readme) | [SDK Python de Azure Identity](https://learn.microsoft.com/es-es/python/api/overview/azure/identity-readme) | [SDK Java de Azure Identity](https://learn.microsoft.com/es-es/java/api/overview/azure/identity-readme) | [SDK JavaScript de Azure Identity](https://learn.microsoft.com/es-es/javascript/api/overview/azure/identity-readme) |
 
 ### Autenticación en Key Vault con REST
 
-Los tokens de acceso deben enviarse al servicio mediante encabezado de autorización HTTP:
+Los tokens de acceso deben enviarse al servicio mediante encabezado de autorización [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto):
 
 ```
     PUT /keys/MYKEY?api-version=<api_version>  HTTP/1.1  
     Authorization: Bearer <access_token>
 ```
 
-Cuando no se proporciona un token de acceso o cuando el servicio no acepta un token, se devuelve el error HTTP 401 al cliente, que incluirá el encabezado *WWW-Authenticate*:
+Cuando no se proporciona un [token](../../otro/conceptos-tecnicos.md#token) de acceso o cuando el servicio no acepta un [token](../../otro/conceptos-tecnicos.md#token), se devuelve el error [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto) 401 al cliente, que incluirá el encabezado *WWW-Authenticate*:
 
 ```
     401 Not Authorized  
@@ -103,5 +103,5 @@ Cuando no se proporciona un token de acceso o cuando el servicio no acepta un to
 
 Los parámetros del encabezado *WWW-Autenticate* son los siguientes:
 
-- authorization: la dirección del servicio de autorización de OAuth2 que puede utilizarse para obtener un token de acceso para la solicitud.
+- authorization: la dirección del servicio de autorización de OAuth2 que puede utilizarse para obtener un [token](../../otro/conceptos-tecnicos.md#token) de acceso para la solicitud.
 - resource: Nombre del recurso (*<https://vault.azure.net>*) que se va a utilizar en la solicitud de autorización.

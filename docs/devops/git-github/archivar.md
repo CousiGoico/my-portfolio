@@ -27,7 +27,7 @@ Puedes archivar el contenido y los datos de otras personas para su visualizació
 
 ### Persistencias de repositorios públicos
 
-GitHub intenta mantener disponibles tus repositorios públicos, a menos que los elimines. En algunos casos, hacemos que el contenido público no esté disponible:
+[GitHub](../../otro/conceptos-tecnicos.md#github) intenta mantener disponibles tus repositorios públicos, a menos que los elimines. En algunos casos, hacemos que el contenido público no esté disponible:
 
 - Recibimos un [aviso de eliminación de DMCA](https://docs.github.com/es/site-policy/content-removal-policies/dmca-takedown-policy)
   para el contenido de un repositorio.
@@ -37,13 +37,13 @@ GitHub intenta mantener disponibles tus repositorios públicos, a menos que los 
 
 ### Acerca del GitHub Archive Program
 
-Todos los repositorios públicos se incluyen en el GitHub Archive Program, una sociedad entre GitHub y organizaciones tales como Software Heritage Foundation e Internet Archive para garantizar la preservación a largo plazo del software de código abierto en el mundo.
+Todos los repositorios públicos se incluyen en el [GitHub](../../otro/conceptos-tecnicos.md#github) Archive Program, una sociedad entre [GitHub](../../otro/conceptos-tecnicos.md#github) y organizaciones tales como Software Heritage Foundation e Internet Archive para garantizar la preservación a largo plazo del software de código abierto en el mundo.
 
-Permite que los socios terceros archiven repositorios públicos utilizando la API pública. Estos socios archivan diferentes tipos de datos en frecuencias variables y hacen que éstos estén disponibles al público. El GitHub Archive Program también protege los datos constantemente al almacenar varias copias de ellos en formatos de datos y ubicaciones diversas.
+Permite que los socios terceros archiven repositorios públicos utilizando la [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) pública. Estos socios archivan diferentes tipos de datos en frecuencias variables y hacen que éstos estén disponibles al público. El [GitHub](../../otro/conceptos-tecnicos.md#github) Archive Program también protege los datos constantemente al almacenar varias copias de ellos en formatos de datos y ubicaciones diversas.
 
 ### Agregar una licencia de código abierto para aumentar la capacidad de archivado
 
-Bibliotecas e investigadores pueden requerir protecciones legales para crear archivos de contenido disponible públicamente. Si quieres que terceros tengan en cuenta tu trabajo en GitHub para el archivado, puedes agregar una [licencia de código abierto](https://docs.github.com/es/enterprise-cloud@latest/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
+Bibliotecas e investigadores pueden requerir protecciones legales para crear archivos de contenido disponible públicamente. Si quieres que terceros tengan en cuenta tu trabajo en [GitHub](../../otro/conceptos-tecnicos.md#github) para el archivado, puedes agregar una [licencia de código abierto](https://docs.github.com/es/enterprise-cloud@latest/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)
 a los proyectos. Una licencia de código abierto le brinda a los colaboradores permisos explícitos para copiar y distribuir el material en tu repositorio.
 
 ## Eliminar un repositorio
@@ -63,7 +63,7 @@ Algunos repositorios eliminados se pueden restaurar dentro de los 90 días poste
 
 ### Cómo eliminar un repositorio
 
-1. En GitHub, navegue a la página principal del repositorio.
+1. En [GitHub](../../otro/conceptos-tecnicos.md#github), navegue a la página principal del repositorio.
 2. En el nombre de su repositorio, haga clic en `Configuración`. Si no puede ver la pestaña `Configuración`, seleccione el menú desplegable, luego haga clic en `Configuración`.
 3. En la página de configuración `General` (que se selecciona de forma predeterminada), desplácese hacia abajo hasta la sección `Zona de peligro` y haga clic en `Eliminar este repositorio`.
 4. Haga clic `Quiero eliminar este repositorio`.
@@ -77,7 +77,7 @@ Un repositorio eliminado se puede restaurar en un plazo de 90 días, a menos que
 
 ### Cómo restaurar un repositorio
 
-1. En la esquina superior derecha de cualquier página en GitHub, haga clic en la fotografía de perfil y luego en `Configuración`.
+1. En la esquina superior derecha de cualquier página en [GitHub](../../otro/conceptos-tecnicos.md#github), haga clic en la fotografía de perfil y luego en `Configuración`.
 2. En la sección `Código, planificación y automatización` de la barra lateral, haz clic en `Repositorios`.
 3. En `Repositorios`, haga clic en `Repositorios eliminados`.
 4. Junto al repositorio que quiera restaurar, haga clic en `Restore` (Restaurar).
@@ -85,7 +85,7 @@ Un repositorio eliminado se puede restaurar en un plazo de 90 días, a menos que
 
 ### Restaurar un repositorio que le pertenecía a una organización
 
-1. En la esquina superior derecha de GitHub, selecciona la foto del perfil y haz clic en `Tus organizaciones`.
+1. En la esquina superior derecha de [GitHub](../../otro/conceptos-tecnicos.md#github), selecciona la foto del perfil y haz clic en `Tus organizaciones`.
 2. Junto a la organización, haga clic en `Settings`.
 3. En la barra lateral de la izquierda, haga clic en `Deleted repositories`.
 4. Junto al repositorio que quiera restaurar, haga clic en `Restore` (Restaurar).

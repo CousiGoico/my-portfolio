@@ -243,7 +243,7 @@ La sintaxis es similar a los enlaces, pero con `!` delante:
 
 ### Emojis
 
-En GitHub y otras plataformas compatibles puedes usar emojis:
+En [GitHub](../../otro/conceptos-tecnicos.md#github) y otras plataformas compatibles puedes usar emojis:
 
 #### Mediante código de emoji
 
@@ -288,7 +288,7 @@ Para crear una tabla de contenidos con anclas en Markdown:
 
 ### Alertas de GitHub
 
-GitHub Flavored Markdown soporta bloques de alerta especiales:
+[GitHub](../../otro/conceptos-tecnicos.md#github) Flavored Markdown soporta bloques de alerta especiales:
 
 ```
     > [!NOTE]

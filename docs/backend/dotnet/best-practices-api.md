@@ -40,7 +40,7 @@ Reduce el acomplamiento entre componentes.
 
 ## Principios RESTFul
 
-Usa los códigos de estado HTTP y los verbos de manera correcta.
+Usa los códigos de estado [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto) y los verbos de manera correcta.
 
 ```
     [HttpGet("{id}")]
@@ -53,7 +53,7 @@ Usa los códigos de estado HTTP y los verbos de manera correcta.
 
 ## Seguridad, autenticación y autorización
 
-Usa siempre el protocolo seguro HTTPS para encriptar las comunicaciones. Implementa JWT (JSON Web Token) para la autenticación y autorización.
+Usa siempre el [protocolo](../../otro/conceptos-tecnicos.md#protocolo) seguro HTTPS para encriptar las comunicaciones. Implementa JWT ([JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) Web [Token](../../otro/conceptos-tecnicos.md#token)) para la [autenticación](../../otro/conceptos-tecnicos.md#autenticacion) y autorización.
 
 ```
     [Authorize]
@@ -66,7 +66,7 @@ Usa siempre el protocolo seguro HTTPS para encriptar las comunicaciones. Impleme
 
 ## Errores
 
-Usa un middleware para administrar los errores no controlados.
+Usa un [middleware](../../otro/conceptos-tecnicos.md#middleware) para administrar los errores no controlados.
 
 ```
     public class ErrorHandlingMiddleware
@@ -106,7 +106,7 @@ Usa DTO’s (Data Transfer Object) para transferir la información a procesar.
 
 ## Versionado
 
-Versiona las API para mantener retrocompatibilidad y de esta manera, asegurar que no rompas sistemas que esten usando versiones anteriores.
+Versiona las [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) para mantener retrocompatibilidad y de esta manera, asegurar que no rompas sistemas que esten usando versiones anteriores.
 
 ```
     [ApiVersion("1.0")]
@@ -134,7 +134,7 @@ Usa la cache para evitar que el servidor se sobrecargue realizando la misma tare
 
 ## Log
 
-Es muy importante saber que es lo que entra y lo que sale de tu API, por lo que necesitarás registrar en un log dicha informaicón. Puedes usar librerias como **[Seriolog](https://serilog.net/)** o **[NLog](https://nlog-project.org/)**.
+Es muy importante saber que es lo que entra y lo que sale de tu [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones), por lo que necesitarás registrar en un log dicha informaicón. Puedes usar librerias como **[Seriolog](https://serilog.net/)** o **[NLog](https://nlog-project.org/)**.
 
 ```
     public class MyService
@@ -155,7 +155,7 @@ Es muy importante saber que es lo que entra y lo que sale de tu API, por lo que 
 
 ## Validación de datos
 
-Para validar la información que te llega a la API puedes usar herramientas como **Data Annotations** o **Fluent Validation**.
+Para validar la información que te llega a la [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) puedes usar herramientas como **Data Annotations** o **Fluent Validation**.
 
 ```
     public class UserDto
@@ -171,7 +171,7 @@ Para validar la información que te llega a la API puedes usar herramientas como
 
 ## Paginación y filtrado
 
-Si tienes que realizar una consulta muy grande, tu servidor fallará o te dará un Timeout. Para evitar esto tendrás que paginar la consulta y/o filtrarla.
+Si tienes que realizar una [consulta](../../otro/conceptos-tecnicos.md#query-consulta) muy grande, tu servidor fallará o te dará un Timeout. Para evitar esto tendrás que paginar la [consulta](../../otro/conceptos-tecnicos.md#query-consulta) y/o filtrarla.
 
 ```
     [HttpGet]
@@ -184,7 +184,7 @@ Si tienes que realizar una consulta muy grande, tu servidor fallará o te dará 
 
 ## Métodos asíncronos
 
-Para mejorar la escalabilidad y la respuesta usa métodos asíncronos.
+Para mejorar la [escalabilidad](../../otro/conceptos-tecnicos.md#escalabilidad) y la respuesta usa métodos asíncronos.
 
 ```
     public async Task<IActionResult> GetUser(int id)
@@ -196,7 +196,7 @@ Para mejorar la escalabilidad y la respuesta usa métodos asíncronos.
 
 ## Documentación
 
-Es muy importante documentar la API para que el usuario que vaya a usarla entienda como debe realizar las llamadas a los métodos de la misma. Para ello puedes usar herramientas como **[Swagger](https://swagger.io/)** que te proveen de una página web con los métodos, verbos, parámetros, …
+Es muy importante documentar la [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) para que el usuario que vaya a usarla entienda como debe realizar las llamadas a los métodos de la misma. Para ello puedes usar herramientas como **[Swagger](https://swagger.io/)** que te proveen de una página web con los métodos, verbos, parámetros, …
 
 ```
     public void ConfigureServices(IServiceCollection services)

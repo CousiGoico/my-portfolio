@@ -25,9 +25,9 @@ description: "Indice ¿Qué es YAML? Características básicas Tipos de datos Es
 
 ### ¿Qué es YAML?
 
-**YAML** (acrónimo recursivo de *YAML Ain’t Markup Language*) es un formato de serialización de datos legible por humanos. Se utiliza ampliamente en ficheros de configuración, en pipelines de CI/CD y en herramientas de infraestructura como código.
+**[YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language)** (acrónimo recursivo de *[YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language) Ain’t Markup Language*) es un formato de serialización de datos legible por humanos. Se utiliza ampliamente en ficheros de configuración, en pipelines de CI/CD y en herramientas de [infraestructura como código](../../otro/conceptos-tecnicos.md#infraestructura-como-codigo-iac).
 
-Los archivos YAML tienen extensión `.yaml` o `.yml` y son ampliamente usados en herramientas como Docker, Kubernetes, GitHub Actions, Azure DevOps, Ansible, entre muchas otras.
+Los archivos [YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language) tienen extensión `.yaml` o `.yml` y son ampliamente usados en herramientas como [Docker](../../otro/conceptos-tecnicos.md#docker), [Kubernetes](../../otro/conceptos-tecnicos.md#kubernetes), [GitHub](../../otro/conceptos-tecnicos.md#github) Actions, Azure [DevOps](../../otro/conceptos-tecnicos.md#devops), Ansible, entre muchas otras.
 
 ### Características básicas
 
@@ -181,7 +181,7 @@ Un mapa asocia claves con valores:
 
 ### Comentarios
 
-Los comentarios en YAML comienzan con `#` y pueden aparecer en cualquier línea:
+Los comentarios en [YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language) comienzan con `#` y pueden aparecer en cualquier línea:
 
 ```
     # Este es un comentario de bloque
@@ -260,7 +260,7 @@ Los comentarios en YAML comienzan con `#` y pueden aparecer en cualquier línea:
 - Mantener una **indentación consistente** (2 o 4 espacios).
 - Usar comillas para valores que contengan caracteres especiales (`:` `,` `[` `]` `{` `}` `#` `&` `*` `?` `|` `-` `<` `>` `=` `!` `%` `@` `` ` ``).
 - Añadir comentarios para explicar configuraciones no obvias.
-- Validar los archivos YAML con herramientas como [YAML Lint](https://www.yamllint.com/)
+- Validar los archivos [YAML](../../otro/conceptos-tecnicos.md#yaml-yaml-aint-markup-language) con herramientas como [YAML Lint](https://www.yamllint.com/)
   antes de usarlos en producción.
 - Evitar anclas y alias si no son necesarios, ya que pueden dificultar la lectura.
 

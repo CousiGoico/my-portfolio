@@ -43,8 +43,8 @@ Hay límites en el número de espacios de códigos que puede crear y el número 
 
 | Plan de cuenta | Almacenamiento al mes | Horas de núcleo al mes |
 | --- | --- | --- |
-| GitHub Free para cuentas personaes | 15 GB al mes | 120 |
-| GitHub Pro | 20 GB al mes | 180 |
+| [GitHub](../../otro/conceptos-tecnicos.md#github) Free para cuentas personaes | 15 GB al mes | 120 |
+| [GitHub](../../otro/conceptos-tecnicos.md#github) Pro | 20 GB al mes | 180 |
 
 Recibirás una notificación por correo electrónico o por el IDE cuando hayas usado el 75 %, el 90 % y el 100 % de las cuotas incluidas. Cuando se llegue al 100% y no haya ningún límite de gasto configurado, se bloqueará el uso.
 
@@ -61,11 +61,11 @@ Recibirás una notificación por correo electrónico o por el IDE cuando hayas u
 
 Incurrirá en cargos por el tiempo de proceso, mientras esté activa, y por la cantidad de espacio en disco que ocupe el codespace, mientras exista.
 
-GitHub Codespaces se factura en dólares estadounidenses (USD) mensualmente.
+[GitHub](../../otro/conceptos-tecnicos.md#github) Codespaces se factura en dólares estadounidenses (USD) mensualmente.
 
 #### Administrar límite de gasto cuenta personal
 
-1. En la esquina superior derecha de cualquier página en GitHub, haga clic en la fotografía de perfil y luego en `Configuración`.
+1. En la esquina superior derecha de cualquier página en [GitHub](../../otro/conceptos-tecnicos.md#github), haga clic en la fotografía de perfil y luego en `Configuración`.
 2. En la sección `Acceso` de la barra lateral, haz clic en `Facturación y planes` y luego en Límites de gasto.
 3. En la parte superior de la página, en `Información de pago`, haz clic en `Administrar límite de gasto`.
 4. En `Codespaces`, selecciona `Limitar gasto` y escribe un límite de gasto o selecciona `Gasto ilimitado`.
@@ -73,7 +73,7 @@ GitHub Codespaces se factura en dólares estadounidenses (USD) mensualmente.
 
 #### Administrar límite de gasto organización
 
-1. En la esquina superior derecha de cualquier página en GitHub, haga clic en la fotografía de perfil y luego en `Configuración`.
+1. En la esquina superior derecha de cualquier página en [GitHub](../../otro/conceptos-tecnicos.md#github), haga clic en la fotografía de perfil y luego en `Configuración`.
 2. En la sección `Acceso` de la barra lateral, haz clic en `Organizaciones`.
 3. Junto a la organización, haga clic en `Settings`.
 4. Si eres propietario de una organización, en la sección `Acceso` de la barra lateral, haz clic en `Facturación y planes`.
@@ -120,32 +120,32 @@ para compilar y adjuntar un contanedor local a tu repositorio.
 
 ### Codespace a través de una plantilla de GitHub
 
-1. En la esquina superior izquierda de GitHub, seleccione el menu y haga clic en **Codespaces** para acceder a la página de `Sus codespaces` en github.com/codespaces.
+1. En la esquina superior izquierda de [GitHub](../../otro/conceptos-tecnicos.md#github), seleccione el menu y haga clic en **Codespaces** para acceder a la página de `Sus codespaces` en [github](../../otro/conceptos-tecnicos.md#github).com/codespaces.
 2. Para ver la lista completa de plantillas, en `Explorar plantillas de inicio rápido`, haz clic en Ver todo.
 3. Opcionalmente, para ver el repositorio de plantilla que contiene los archivos de una plantilla, haz clic en el nombre de la plantilla.
 4. En el nombre de la plantilla que deseas iniciar, haz clic en Usar esta plantilla.
 
 ### Codespace a través de una plantilla
 
-1. En GitHub, navegue hasta la página principal del repositorio.
+1. En [GitHub](../../otro/conceptos-tecnicos.md#github), navegue hasta la página principal del repositorio.
 2. Haz clic en `Usar esta plantilla` y luego en `Abrir en un codespace`.
 
 ## Configuraciones del codespace
 
 ### Configuración del período de tiempo de espera predeterminado
 
-1. En la esquina superior derecha de cualquier página en GitHub, haga clic en la fotografía de perfil y luego en `Configuración`.
+1. En la esquina superior derecha de cualquier página en [GitHub](../../otro/conceptos-tecnicos.md#github), haga clic en la fotografía de perfil y luego en `Configuración`.
 2. En la sección `Código, planificación y automatización` de la barra lateral, haz clic en `Codespaces`.
 3. En `Período de retención predeterminado`, escribe el número de días para los que deseas que se conserven los codespaces, de forma predeterminada, una vez detenidos.
 4. Haga clic en `Save(Guardar)`.
 
 ### Visualización del uso de GitHub Codespaces
 
-1. En la esquina superior derecha de cualquier página en GitHub, haga clic en la fotografía de perfil y luego en `Configuración`.
+1. En la esquina superior derecha de cualquier página en [GitHub](../../otro/conceptos-tecnicos.md#github), haga clic en la fotografía de perfil y luego en `Configuración`.
 2. En la sección `Acceso` de la barra lateral, haz clic en Facturación y planes y luego en Planes y uso.
-3. En `Codespaces`, puedes ver cuántas horas del uso de núcleo del proceso de GitHub Codespaces y los GB-meses de almacenamiento que has usado hasta ahora en el mes de facturación actual.
+3. En `Codespaces`, puedes ver cuántas horas del uso de núcleo del proceso de [GitHub](../../otro/conceptos-tecnicos.md#github) Codespaces y los GB-meses de almacenamiento que has usado hasta ahora en el mes de facturación actual.
 4. Opcionalmente, haz clic en `Horas de uso y Almacenamiento` para ver más detalles.
-5. Opcionalmente, junto a `Uso este mes`, haz clic en `Obtener informe de uso` para recibir un correo electrónico que contenga un vínculo para descargar un informe CSV de uso de almacenamiento de GitHub Actions, GitHub Packages y GitHub Codespaces. El correo electrónico se envía a la dirección de correo electrónico principal de la cuenta. Puedes elegir si el informe debe abarcar los últimos 7, 30, 90 o 180 días.
+5. Opcionalmente, junto a `Uso este mes`, haz clic en `Obtener informe de uso` para recibir un correo electrónico que contenga un vínculo para descargar un informe CSV de uso de almacenamiento de [GitHub](../../otro/conceptos-tecnicos.md#github) Actions, [GitHub](../../otro/conceptos-tecnicos.md#github) Packages y [GitHub](../../otro/conceptos-tecnicos.md#github) Codespaces. El correo electrónico se envía a la dirección de correo electrónico principal de la cuenta. Puedes elegir si el informe debe abarcar los últimos 7, 30, 90 o 180 días.
 
 <!-- Imagen pendiente: CodespaceBilling.png -->
 

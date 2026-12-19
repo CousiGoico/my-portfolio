@@ -22,7 +22,7 @@ Es posible que, al leer el archivo README de un proyecto, encuentre un vínculo 
 
 ### Uso de la búsqueda de GitHub
 
-Puede usar la búsqueda de GitHub para explorar temas y proyectos relacionados. Vaya a [GitHub search](https://github.com/search)
+Puede usar la búsqueda de [GitHub](../../otro/conceptos-tecnicos.md#github) para explorar temas y proyectos relacionados. Vaya a [GitHub search](https://github.com/search)
 y escriba la palabra correspondiente al tema.
 
 ### Familiarización con un proyecto de código abierto
@@ -37,25 +37,25 @@ La mayoría de los proyectos tendrán estos documentos en el nivel superior del 
 
 Canales de comunicación:
 
-- Issue tracker (Seguimiento de incidencias): donde los usuarios hablan sobre las incidencias y tareas relacionadas con el proyecto. Para encontrar incidencias en GitHub, puede ir a la página principal del repositorio en GitHub y agregar `/issues` al final de la dirección URL (por ejemplo, <https://github.com/jupyter/notebook/issues>
+- Issue tracker (Seguimiento de incidencias): donde los usuarios hablan sobre las incidencias y tareas relacionadas con el proyecto. Para encontrar incidencias en [GitHub](../../otro/conceptos-tecnicos.md#github), puede ir a la página principal del repositorio en [GitHub](../../otro/conceptos-tecnicos.md#github) y agregar `/issues` al final de la dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) (por ejemplo, <https://github.com/jupyter/notebook/issues>
   ).
-- Pull request (Solicitud de incorporación de cambios): aquí es donde los usuarios debaten y revisan los cambios del proyecto. Se puede encontrar en GitHub si agrega `pulls` a la dirección URL del proyecto (por ejemplo, <https://github.com/jupyter/notebook/pulls>
+- Pull request (Solicitud de incorporación de cambios): aquí es donde los usuarios debaten y revisan los cambios del proyecto. Se puede encontrar en [GitHub](../../otro/conceptos-tecnicos.md#github) si agrega `pulls` a la dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) del proyecto (por ejemplo, <https://github.com/jupyter/notebook/pulls>
   ).
 - Chat channels and forums (Canales de chat y foros): algunos proyectos usan canales de chat (como Slack, Gitter e IRC) o foros (como Discourse) para mantener conversaciones y debates.
 
 ### Identificación de tareas en las que trabajar
 
-Es posible que ya haya identificado algo en lo que trabajar, como la corrección de vínculos rotos o la actualización de la documentación. Una buena manera de encontrar incidencias descriptivas para los principiantes en las que ayudar consiste en visitar la dirección URL `/contribute` del proyecto.
+Es posible que ya haya identificado algo en lo que trabajar, como la corrección de vínculos rotos o la actualización de la documentación. Una buena manera de encontrar incidencias descriptivas para los principiantes en las que ayudar consiste en visitar la dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) `/contribute` del proyecto.
 
-Observará que la mayoría de las incidencias que se muestran en la dirección URL contribute tendrán etiquetas como `good-first-issue`, `help wanted`, `beginner-friendly`, etc. Las etiquetas se suelen usar para proporcionar información de nivel superior de la incidencia y el tipo de ayuda que se necesita.
+Observará que la mayoría de las incidencias que se muestran en la dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) contribute tendrán etiquetas como `good-first-issue`, `help wanted`, `beginner-friendly`, etc. Las etiquetas se suelen usar para proporcionar información de nivel superior de la incidencia y el tipo de ayuda que se necesita.
 
 ### Patrocinador de un proyecto
 
 Hay muchas maneras de contribuir en el código abierto. Puede apoyar financieramente a los que crean y mantienen el ecosistema de código abierto a través de código, liderazgo, tutorías, diseño y mucho más.
 
-El código abierto se basa en gran medida en el trabajo voluntario. Los patrocinadores de GitHub le permiten financiar proyectos y usuarios para ayudarles a mantener su trabajo de código abierto, a la vez que les proporciona el reconocimiento que merecen.
+El código abierto se basa en gran medida en el trabajo voluntario. Los patrocinadores de [GitHub](../../otro/conceptos-tecnicos.md#github) le permiten financiar proyectos y usuarios para ayudarles a mantener su trabajo de código abierto, a la vez que les proporciona el reconocimiento que merecen.
 
-Si un proyecto es válido para patrocinarse a través de los patrocinadores de GitHub, encontrará un botón Sponsor (Patrocinar) en su página principal.
+Si un proyecto es válido para patrocinarse a través de los patrocinadores de [GitHub](../../otro/conceptos-tecnicos.md#github), encontrará un botón Sponsor (Patrocinar) en su página principal.
 
 Puede seleccionar el nivel de patrocinio y si quiere que su contribución sea pública.
 
@@ -84,12 +84,12 @@ Después de crear una solicitud de incorporación de cambios, se puede actualiza
 
 ### Creación paso a paso de una solicitud de incorporación de cambios
 
-1. Abra la página de GitHub del proyecto en el que quiera contribuir.
-2. Seleccione el botón Fork (Bifurcar) para crear una copia del repositorio en la cuenta de GitHub. Este paso es necesario, ya que, de forma predeterminada, no cuenta con los permisos necesarios para realizar cambios en un repositorio público, a menos que sea su propia copia. Al bifurcar el proyecto, se crea una copia en la que puede realizar cambios.
+1. Abra la página de [GitHub](../../otro/conceptos-tecnicos.md#github) del proyecto en el que quiera contribuir.
+2. Seleccione el botón Fork (Bifurcar) para crear una copia del repositorio en la cuenta de [GitHub](../../otro/conceptos-tecnicos.md#github). Este paso es necesario, ya que, de forma predeterminada, no cuenta con los permisos necesarios para realizar cambios en un repositorio público, a menos que sea su propia copia. Al bifurcar el proyecto, se crea una copia en la que puede realizar cambios.
 3. Seleccione Los repositorios en el menú de perfil de la cuenta.
 4. Seleccione la bifurcación del repositorio.
-5. Seleccione el botón Code (Código) para obtener información sobre cómo “clonar” el repositorio de Git en la máquina local.
-6. Seleccione el icono del Portapapeles para copiar la dirección URL del repositorio y, después, escriba en un terminal:
+5. Seleccione el botón Code (Código) para obtener información sobre cómo “clonar” el repositorio de [Git](../../otro/conceptos-tecnicos.md#git) en la máquina local.
+6. Seleccione el icono del Portapapeles para copiar la dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) del repositorio y, después, escriba en un terminal:
 
    ```
     git clone <REPOSITORY_URL>
@@ -99,7 +99,7 @@ Este comando creará una copia del repositorio en el equipo local.
 
 También puede usar [GitHub Desktop](https://desktop.github.com/)
 si prefiere usar una aplicación. O bien, puede usar [GitHub Codespaces](https://github.com/features/codespaces)
-si se le ofrece la opción. Si es usuario de Visual Studio Code, GitHub Codespaces le resultará familiar.
+si se le ofrece la opción. Si es usuario de Visual Studio Code, [GitHub](../../otro/conceptos-tecnicos.md#github) Codespaces le resultará familiar.
 
 7. Cuando haya finalizado la clonación del proyecto, acceda a la carpeta del proyecto:
 
@@ -126,9 +126,9 @@ Estos comandos agregarán los cambios al “stage” para confirmarlos y, despu�
     git push --set-upstream origin <BRANCH_NAME>
     ```
 
-Este comando creará una rama en el repositorio ascendente de GitHub (la bifurcación), en la que incluirá todas las confirmaciones. Si antes no ha creado una rama, escriba solo `git push`.
+Este comando creará una rama en el repositorio ascendente de [GitHub](../../otro/conceptos-tecnicos.md#github) (la bifurcación), en la que incluirá todas las confirmaciones. Si antes no ha creado una rama, escriba solo `git push`.
 
-11. Abra la bifurcación del proyecto en GitHub y seleccione el botón Compare & pull request (Comparar y solicitud de incorporación de cambios) en el cuadro de sugerencias que aparece.
+11. Abra la bifurcación del proyecto en [GitHub](../../otro/conceptos-tecnicos.md#github) y seleccione el botón Compare & pull request (Comparar y solicitud de incorporación de cambios) en el cuadro de sugerencias que aparece.
 12. Rellene el título y la descripción, y seleccione **Create pull request** (Crear solicitud de incorporación de cambios).
 
 Si hay una plantilla para la descripción de la solicitud de incorporación de cambios, dedique el tiempo necesario para rellenar toda la información requerida. También debe volver a vincular a la incidencia relacionada; para ello mencione su número mediante `#<ISSUE_NUMBER>`.
@@ -151,7 +151,7 @@ Cuando los mantenedores del proyecto reciban la solicitud de incorporación de c
 
 ## Participación en la comunidad
 
-Encontrará colaboradores frecuentes en el proyecto en la sección de comentarios sobre incidencias y solicitudes de incorporación de cambios. O bien, puede seleccionar **Insights** (Información detallada) en la navegación del repositorio y luego seleccionar **Contributors** (Colaboradores) para buscar otros miembros de la comunidad activos. Visite sus perfiles de GitHub. A veces sugieren formas de ponerse en contacto con ellos.
+Encontrará colaboradores frecuentes en el proyecto en la sección de comentarios sobre incidencias y solicitudes de incorporación de cambios. O bien, puede seleccionar **Insights** (Información detallada) en la navegación del repositorio y luego seleccionar **Contributors** (Colaboradores) para buscar otros miembros de la comunidad activos. Visite sus perfiles de [GitHub](../../otro/conceptos-tecnicos.md#github). A veces sugieren formas de ponerse en contacto con ellos.
 
 También puede [seguir a organizaciones y empresas en GitHub](https://docs.github.com/en/get-started/exploring-projects-on-github)
 para mantenerse en contacto. Su panel personal muestra la actividad pública de cada empresa, usuario u organización que esté siguiendo.
@@ -169,5 +169,5 @@ En ocasiones, el código y las soluciones se pueden reutilizar entre proyectos.
 
 La primera opción es probablemente la más indicada cuando el código es como un complemento que podría usarse entre proyectos de desarrollo web. El reflejo o la bifurcación de un proyecto con la adición del código resulta útil cuando se resuelve un caso de uso restringido para un pequeño subconjunto de clientes, o incluso un solo cliente. Recuerde que tendrá que mantener la bifurcación actualizada con el repositorio ascendente si, por ejemplo, quiere beneficiarse de las revisiones de seguridad.
 
-Las Acciones de GitHub son scripts empaquetados que automatizan tareas en un flujo de trabajo de desarrollo de software en GitHub. Hay dos tipos de acciones diferentes: acciones de contenedor y acciones de JavaScript. Puede enviar la acción al marketplace de GitHub para hacerla visible. [GitHub Marketplace](https://docs.github.com/en/apps/publishing-apps-to-github-marketplace/github-marketplace-overview/about-github-marketplace-for-apps)
-le pone en contacto con desarrolladores que desean ampliar y mejorar sus flujos de trabajo de GitHub. Use esta plataforma para publicar acciones y compartir aplicaciones con otros usuarios de forma gratuita.
+Las Acciones de [GitHub](../../otro/conceptos-tecnicos.md#github) son scripts empaquetados que automatizan tareas en un flujo de trabajo de desarrollo de software en [GitHub](../../otro/conceptos-tecnicos.md#github). Hay dos tipos de acciones diferentes: acciones de [contenedor](../../otro/conceptos-tecnicos.md#container-contenedor) y acciones de [JavaScript](../../otro/conceptos-tecnicos.md#javascript). Puede enviar la acción al marketplace de [GitHub](../../otro/conceptos-tecnicos.md#github) para hacerla visible. [GitHub Marketplace](https://docs.github.com/en/apps/publishing-apps-to-github-marketplace/github-marketplace-overview/about-github-marketplace-for-apps)
+le pone en contacto con desarrolladores que desean ampliar y mejorar sus flujos de trabajo de [GitHub](../../otro/conceptos-tecnicos.md#github). Use esta plataforma para publicar acciones y compartir aplicaciones con otros usuarios de forma gratuita.

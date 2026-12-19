@@ -2,12 +2,12 @@
 
 **Author:** Javier Cousiño  
 **Date:** 2026  
-**Category:** C#  
+**Category:** [C#](../../otro/conceptos-tecnicos.md#c)  
 **Version:** .NET 11
 
 ## Introducción
 
-C# 15 introduce características innovadoras como tipos unión, jerarquías cerradas, indexadores de extensión y un modelo de unsafe rediseñado. Estas características mejoran significativamente la expresividad y seguridad del lenguaje.
+[C# 15](../../otro/conceptos-tecnicos.md#c-15) introduce características innovadoras como tipos unión, jerarquías cerradas, indexadores de extensión y un modelo de unsafe rediseñado. Estas características mejoran significativamente la expresividad y seguridad del lenguaje.
 
 ## Índice
 
@@ -135,7 +135,7 @@ public string GetSound(Animal animal) => animal switch
 - Conjunto fijo de descendientes directos en tiempo de compilación
 - Mejor optimización del compilador
 - Pattern matching más eficiente
-- API más segura y controlada
+- [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) más segura y controlada
 
 ## Indexadores de Extensión
 
@@ -268,7 +268,7 @@ MyCollection<int> values = [with(50), 10, 20, 30];
 
 ## Modelo Unsafe Rediseñado
 
-C# 15 redefine el modelo `unsafe` pasando de un marcador de sintaxis a un contrato que el compilador no puede verificar.
+[C# 15](../../otro/conceptos-tecnicos.md#c-15) redefine el modelo `unsafe` pasando de un marcador de sintaxis a un contrato que el compilador no puede verificar.
 
 ### Declaración de tipos de puntero
 
@@ -360,7 +360,7 @@ public struct Complex : INumeric<Complex>
 
 ## Memory Safety (Preview)
 
-C# 15 introduce características de seguridad de memoria en vista previa.
+[C# 15](../../otro/conceptos-tecnicos.md#c-15) introduce características de seguridad de memoria en vista previa.
 
 ```csharp
 // Atributo de seguridad de memoria
@@ -388,4 +388,4 @@ public unsafe class SafePointerWrapper
 - [Union Types Proposal](https://github.com/dotnet/csharplang/discussions/7050)
 - [Closed Hierarchies](https://github.com/dotnet/csharplang/issues/8773)
 
-**Tags:** C#, .NET 11, Union Types, Unsafe, Punteros, Jerarquías Cerradas
+**Tags:** [C#](../../otro/conceptos-tecnicos.md#c), .NET 11, Union Types, Unsafe, Punteros, Jerarquías Cerradas

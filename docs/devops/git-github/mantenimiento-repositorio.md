@@ -32,7 +32,7 @@ El desarrollo seguro debe formar parte de cada fase del ciclo de vida de desarro
 
 Para que los equipos sean responsables de lo que desarrollan, es necesario aplicar a los procesos el **principio de desplazamiento a la izquierda** o completarse antes, en el ciclo de vida de desarrollo. Al desplazar los pasos de una puerta final en tiempo de implementación a un paso anterior, se producen menos errores y los desarrolladores pueden avanzar más rápidamente.
 
-Si se tiene en cuenta el tiempo de reelaboración, la incorporación de la seguridad a los procedimientos de DevOps al comienzo del proceso de desarrollo ayuda a los equipos de desarrollo a detectar antes los problemas. Detectar los problemas más pronto puede realmente reducir el tiempo total que se tarda en desarrollar software de calidad.
+Si se tiene en cuenta el tiempo de reelaboración, la incorporación de la seguridad a los procedimientos de [DevOps](../../otro/conceptos-tecnicos.md#devops) al comienzo del proceso de desarrollo ayuda a los equipos de desarrollo a detectar antes los problemas. Detectar los problemas más pronto puede realmente reducir el tiempo total que se tarda en desarrollar software de calidad.
 
 El desplazamiento a la izquierda es un cambio de proceso, pero no es un solo control o una herramienta específica. Se trata de hacer que toda la seguridad esté más centrada en el desarrollador y proporcionar a este comentarios de seguridad donde estén.
 
@@ -40,13 +40,13 @@ El desplazamiento a la izquierda es un cambio de proceso, pero no es un solo con
 
 Pestaña seguridad:
 
-1. En GitHub.com, vaya a la página principal del repositorio.
+1. En [GitHub](../../otro/conceptos-tecnicos.md#github).com, vaya a la página principal del repositorio.
 2. En el nombre del repositorio, seleccione Seguridad.
 
-En la pestaña Seguridad, puede agregar características al flujo de trabajo de GitHub para ayudar a evitar vulnerabilidades en el repositorio y el código base. Estas características son las siguientes:
+En la pestaña Seguridad, puede agregar características al flujo de trabajo de [GitHub](../../otro/conceptos-tecnicos.md#github) para ayudar a evitar vulnerabilidades en el repositorio y el código base. Estas características son las siguientes:
 
 - **Directivas de seguridad** que permiten especificar cómo notificar una vulnerabilidad de seguridad en el proyecto agregando un archivo `SECURITY.md` al repositorio.
-- **Alertas de Dependabot** que le notifican cuando GitHub detecta que el repositorio usa una dependencia vulnerable o malware.
+- **Alertas de Dependabot** que le notifican cuando [GitHub](../../otro/conceptos-tecnicos.md#github) detecta que el repositorio usa una dependencia vulnerable o malware.
 - **Avisos de seguridad** que puede usar para analizar, corregir y publicar información sobre vulnerabilidades de seguridad en el repositorio de forma privada.
 - **Examen de código** que le ayuda a encontrar, evaluar y corregir vulnerabilidades y errores en el código.
 
@@ -56,11 +56,11 @@ En la pestaña Seguridad, puede agregar características al flujo de trabajo de 
 
 > Note
 >
-> Los avisos de alertas de Dependabot para malware están actualmente en versión beta y están sujetos a cambios. Solo los avisos revisados por GitHub desencadenarán alertas de Dependabot.
+> Los avisos de alertas de Dependabot para malware están actualmente en versión beta y están sujetos a cambios. Solo los avisos revisados por [GitHub](../../otro/conceptos-tecnicos.md#github) desencadenarán alertas de Dependabot.
 
 ### Comunicación de una directiva de seguridad con SECURITY.md
 
-Las ventajas de la comunidad de GitHub son considerables, pero también conllevan posibles riesgos. La más importante es la revelación responsable de la información que podría dar lugar a vulnerabilidades de seguridad antes de que se pudieran solucionar los errores subyacentes. Los desarrolladores que intentan comunicar o abordar problemas de seguridad buscan un archivo SECURITY.md en la raíz de un repositorio para revelar de forma responsable sus inquietudes. Al proporcionar instrucciones en este archivo, se acelera la resolución de estos problemas críticos.
+Las ventajas de la comunidad de [GitHub](../../otro/conceptos-tecnicos.md#github) son considerables, pero también conllevan posibles riesgos. La más importante es la revelación responsable de la información que podría dar lugar a vulnerabilidades de seguridad antes de que se pudieran solucionar los errores subyacentes. Los desarrolladores que intentan comunicar o abordar problemas de seguridad buscan un archivo SECURITY.md en la raíz de un repositorio para revelar de forma responsable sus inquietudes. Al proporcionar instrucciones en este archivo, se acelera la resolución de estos problemas críticos.
 
 > Tip
 >
@@ -68,7 +68,7 @@ Las ventajas de la comunidad de GitHub son considerables, pero también conlleva
 
 ### Avisos de seguridad de GitHub
 
-Los avisos de seguridad de GitHub permiten a los mantenedores de repositorios analizar y corregir de forma privada una vulnerabilidad de seguridad en un proyecto. Después de que los mantenedores de repositorios colaboren en una corrección, pueden publicar el aviso de seguridad para revelar públicamente la vulnerabilidad de seguridad a la comunidad del proyecto. Al publicar avisos de seguridad, los mantenedores de repositorios facilitan a su comunidad la actualización de dependencias de paquetes y la investigación de las consecuencias de las vulnerabilidades de seguridad. GitHub almacena los avisos publicados en la lista Vulnerabilidades y exposiciones comunes (CVE). Esta lista se usa para notificar automáticamente a los repositorios afectados que usen software que tenga una vulnerabilidad listada.
+Los avisos de seguridad de [GitHub](../../otro/conceptos-tecnicos.md#github) permiten a los mantenedores de repositorios analizar y corregir de forma privada una vulnerabilidad de seguridad en un proyecto. Después de que los mantenedores de repositorios colaboren en una corrección, pueden publicar el aviso de seguridad para revelar públicamente la vulnerabilidad de seguridad a la comunidad del proyecto. Al publicar avisos de seguridad, los mantenedores de repositorios facilitan a su comunidad la actualización de dependencias de paquetes y la investigación de las consecuencias de las vulnerabilidades de seguridad. [GitHub](../../otro/conceptos-tecnicos.md#github) almacena los avisos publicados en la lista Vulnerabilidades y exposiciones comunes (CVE). Esta lista se usa para notificar automáticamente a los repositorios afectados que usen software que tenga una vulnerabilidad listada.
 
 > Tip
 >
@@ -76,7 +76,7 @@ Los avisos de seguridad de GitHub permiten a los mantenedores de repositorios an
 
 ### Mantenimiento de los archivos confidenciales fuera del repositorio con .gitignore
 
-Es fácil para los desarrolladores pasar por alto archivos incluidos en una confirmación. A veces, estos archivos pasados por alto son benignos, como los archivos de compilación intermedios. Una técnica que ayuda a evitar este riesgo consiste en compilar y mantener archivos `.gitignore`. Estos archivos indican a las herramientas cliente, como la utilidad de línea de comandos git, que omitan las rutas de acceso y los patrones al agregar archivos para una confirmación.
+Es fácil para los desarrolladores pasar por alto archivos incluidos en una confirmación. A veces, estos archivos pasados por alto son benignos, como los archivos de compilación intermedios. Una técnica que ayuda a evitar este riesgo consiste en compilar y mantener archivos `.gitignore`. Estos archivos indican a las herramientas cliente, como la utilidad de línea de comandos [git](../../otro/conceptos-tecnicos.md#git), que omitan las rutas de acceso y los patrones al agregar archivos para una confirmación.
 
 Ejemplo de `.gitignore`.
 
@@ -147,11 +147,11 @@ Puede crear el archivo CODEOWNERS en la raíz del repositorio o en la carpeta `d
 
 ### Detectar y corregir dependencias obsoletas con vulnerabilidades de seguridad
 
-Todos los proyectos hoy en día tienen dependencias en paquetes externos. Estar atento a estos paquetes y su estado de vulnerabilidad puede llevar mucho tiempo, especialmente porque cada dependencia podría tener sus propias dependencias, lo que dificulta su seguimiento y mantenimiento. Afortunadamente, GitHub proporciona características que reducen esta carga de trabajo.
+Todos los proyectos hoy en día tienen dependencias en paquetes externos. Estar atento a estos paquetes y su estado de vulnerabilidad puede llevar mucho tiempo, especialmente porque cada dependencia podría tener sus propias dependencias, lo que dificulta su seguimiento y mantenimiento. Afortunadamente, [GitHub](../../otro/conceptos-tecnicos.md#github) proporciona características que reducen esta carga de trabajo.
 
 #### Gráficos de dependencias de repositorios
 
-Una característica predeterminada que incluyen todos los repositorios son los gráficos de dependencias. GitHub examina los manifiestos de paquete comunes, como `package.json`, `requirements.txt` y otros. Estos gráficos permiten a los propietarios de proyectos realizar un seguimiento recurrente de todas las dependencias en las que se basa su proyecto.
+Una característica predeterminada que incluyen todos los repositorios son los gráficos de dependencias. [GitHub](../../otro/conceptos-tecnicos.md#github) examina los manifiestos de paquete comunes, como `package.json`, `requirements.txt` y otros. Estos gráficos permiten a los propietarios de proyectos realizar un seguimiento recurrente de todas las dependencias en las que se basa su proyecto.
 
 > Tip
 >
@@ -159,7 +159,7 @@ Una característica predeterminada que incluyen todos los repositorios son los g
 
 #### Alertas de Dependabot
 
-GitHub proporciona [alertas de Dependabot](https://docs.github.com/code-security/dependabot/dependabot-alerts/about-dependabot-alerts#dependabot-alerts-for-vulnerable-dependencies)
+[GitHub](../../otro/conceptos-tecnicos.md#github) proporciona [alertas de Dependabot](https://docs.github.com/code-security/dependabot/dependabot-alerts/about-dependabot-alerts#dependabot-alerts-for-vulnerable-dependencies)
 que vigilan los gráficos de dependencias automáticamente. Comparan las versiones de destino con las versiones de listas de vulnerabilidades conocidas. Cuando se detecta un riesgo, se alerta al proyecto. La entrada para el análisis procede de [avisos de seguridad de GitHub](https://docs.github.com/code-security/security-advisories/working-with-repository-security-advisories/about-repository-security-advisories#dependabot-alerts-for-published-security-advisories)
 .
 
@@ -173,11 +173,11 @@ Una alerta de dependencia puede llevar a un colaborador del proyecto a cambiar l
 
 #### Análisis automatizado del código
 
-Puede usar el análisis de código para analizar y detectar errores y vulnerabilidades de seguridad en el código de un repositorio de GitHub. Se puede usar para buscar, evaluar y clasificar por orden de prioridad las correcciones de problemas existentes o posibles vulnerabilidades de seguridad. También resulta útil para impedir que los desarrolladores introduzcan nuevos problemas de seguridad en el código.
+Puede usar el análisis de código para analizar y detectar errores y vulnerabilidades de seguridad en el código de un repositorio de [GitHub](../../otro/conceptos-tecnicos.md#github). Se puede usar para buscar, evaluar y clasificar por orden de prioridad las correcciones de problemas existentes o posibles vulnerabilidades de seguridad. También resulta útil para impedir que los desarrolladores introduzcan nuevos problemas de seguridad en el código.
 
 Otra ventaja del análisis de código es su capacidad para usar CodeQL. CodeQL sirve para consultar código como datos, lo que le permite crear consultas personalizadas, o bien usar consultas mantenidas por la comunidad de código abierto. El análisis de código le ofrece libertad para personalizar y mantener la forma en que se examina el código del repositorio.
 
-Puede habilitar alertas y flujos de trabajo de análisis de código en la pestaña de seguridad de un repositorio de GitHub.
+Puede habilitar alertas y flujos de trabajo de análisis de código en la pestaña de seguridad de un repositorio de [GitHub](../../otro/conceptos-tecnicos.md#github).
 
 > Tip
 >
@@ -185,9 +185,9 @@ Puede habilitar alertas y flujos de trabajo de análisis de código en la pesta�
 
 #### Análisis de secretos
 
-Otra característica de análisis automatizada en un repositorio de GitHub es el análisis de secretos. Este análisis se realiza para impedir el uso de comportamientos fraudulentos y para proteger la integridad de los datos confidenciales. De forma predeterminada, el análisis de secretos se produce en repositorios públicos, y se puede habilitar en repositorios privados por los administradores del repositorio o los propietarios de la organización.
+Otra característica de análisis automatizada en un repositorio de [GitHub](../../otro/conceptos-tecnicos.md#github) es el análisis de secretos. Este análisis se realiza para impedir el uso de comportamientos fraudulentos y para proteger la integridad de los datos confidenciales. De forma predeterminada, el análisis de secretos se produce en repositorios públicos, y se puede habilitar en repositorios privados por los administradores del repositorio o los propietarios de la organización.
 
-Cuando el examen de secretos detecta un conjunto de credenciales, GitHub notifica al proveedor de servicios que ha emitido el secreto. El proveedor de servicios valida la credencial. A continuación, decide si se debería revocar el secreto, emitir un nuevo secreto o ponerse en contacto directamente con usted. La acción depende de los riesgos asociados para usted o el proveedor de servicios.
+Cuando el examen de secretos detecta un conjunto de credenciales, [GitHub](../../otro/conceptos-tecnicos.md#github) notifica al proveedor de servicios que ha emitido el secreto. El proveedor de servicios valida la credencial. A continuación, decide si se debería revocar el secreto, emitir un nuevo secreto o ponerse en contacto directamente con usted. La acción depende de los riesgos asociados para usted o el proveedor de servicios.
 
 > Tip
 >

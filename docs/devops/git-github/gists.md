@@ -18,12 +18,12 @@ description: "Contenido Acerca de los Gists Crear un gist Referencias Acerca de 
 
 ## Acerca de los Gists
 
-Proporcionan una manera sencilla de compartir fragmentos de código con otros usuarios. Todo gist es un repositorio Git, lo que significa que se puede bifurcar y clonar.
+Proporcionan una manera sencilla de compartir fragmentos de código con otros usuarios. Todo gist es un repositorio [Git](../../otro/conceptos-tecnicos.md#git), lo que significa que se puede bifurcar y clonar.
 
 Los gists pueden ser públicos o secretos. Los gists públicos aparecen en [Discover](https://gist.github.com/discover)
 , donde los usuarios pueden examinar los nuevos gists a medida que se crean. También se los puede buscar, para que puedas usarlos si deseas que otras personas encuentren tu trabajo y lo vean.
 
-Los gists secretos no aparecen en Discover y no se pueden buscar a menos que haya iniciado sesión y sea el autor del gist secreto. Los gists no son privados. Si envía la dirección URL de un gist secreto a un amigo, podrá verlo. Pero si alguien que no conoces descubre la dirección URL, también podrá ver el gist. Si necesita mantener el código alejado de los ojos indiscretos, es posible que quiera crear un repositorio privado.
+Los gists secretos no aparecen en Discover y no se pueden buscar a menos que haya iniciado sesión y sea el autor del gist secreto. Los gists no son privados. Si envía la dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) de un gist secreto a un amigo, podrá verlo. Pero si alguien que no conoces descubre la dirección [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme), también podrá ver el gist. Si necesita mantener el código alejado de los ojos indiscretos, es posible que quiera crear un repositorio privado.
 
 No se puede convertir de público a secreto. Sin embargo, un gist secreto se puede hacer público editando el gist y actualizando la visibilidad al público.
 
@@ -35,15 +35,15 @@ Recibirás una notificación cuando:
 
 Puedes fijar los gists a tu perfil para que otras personas los puedan ver fácilmente.
 
-Dado que los gists son repositorios Git, puedes ver su historial de confirmaciones completo, que incluye todas las diferencias que existan. También puedes bifurcar o clonar gists.
+Dado que los gists son repositorios [Git](../../otro/conceptos-tecnicos.md#git), puedes ver su historial de confirmaciones completo, que incluye todas las diferencias que existan. También puedes bifurcar o clonar gists.
 
 ## Crear un gist
 
 > Note
 >
-> También puedes crear un gist si utilizas el GitHub CLI. Para más información, vea `gh gist create` en la documentación de GitHub CLI.
+> También puedes crear un gist si utilizas el [GitHub](../../otro/conceptos-tecnicos.md#github) [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos). Para más información, vea `gh gist create` en la documentación de [GitHub](../../otro/conceptos-tecnicos.md#github) [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos).
 
-1. Inicia sesión en GitHub.
+1. Inicia sesión en [GitHub](../../otro/conceptos-tecnicos.md#github).
 2. Dirígete a tu página principal del gist.
 3. Opcionalmente, en el campo `Descripción del gist`, escribe una descripción para el gist.
 4. En el campo `Nombre de archivo incluida la extensión`, escribe un nombre de archivo para el gist, incluidas las extensiones de archivo.

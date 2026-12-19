@@ -17,18 +17,18 @@ Muestra o cambia los ajustes de configuración de gh.
 
 Configuraciones actuales:
 
-- git\_protocol: el protocolo a utilizar para las operaciones de inserción y clonación de git (predeterminado: “https”).
+- [git](../../otro/conceptos-tecnicos.md#git)\_protocol: el [protocolo](../../otro/conceptos-tecnicos.md#protocolo) a utilizar para las operaciones de inserción y clonación de [git](../../otro/conceptos-tecnicos.md#git) (predeterminado: “https”).
 - editor: el programa de edición de texto que se utilizará para crear texto.
 - prompt: alternar mensajes interactivos en la terminal (predeterminado: “habilitado”).
 - pager: el programa de terminal pager para enviar salida estándar.
-- http\_unix\_socket: la ruta a un socket Unix a través del cual realizar una conexión HTTP.
-- browser: el navegador web que se utilizará para abrir URL.
+- [http](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto)\_unix\_socket: la ruta a un socket Unix a través del cual realizar una conexión [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto).
+- browser: el navegador web que se utilizará para abrir [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme).
 
 ## gh config clear-cache
 
 #### Definición
 
-Limpia la cache cli.
+Limpia la cache [cli](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos).
 
 #### Sintaxis
 

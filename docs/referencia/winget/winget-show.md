@@ -26,7 +26,7 @@ Muestra detalles de una especifica aplicación, incluyendo detalles de su fuente
 
 ## Argumentos u opciones
 
--q, –query: consulta usada para buscar una aplicación.
+-q, –[query](../../otro/conceptos-tecnicos.md#query-consulta): [consulta](../../otro/conceptos-tecnicos.md#query-consulta) usada para buscar una aplicación.
 
 -m, –manifest: ruta del manifiesto de la aplicación para instalar.
 
@@ -50,7 +50,7 @@ Muestra detalles de una especifica aplicación, incluyendo detalles de su fuente
 
 –versions: muestra las versiones disponibles de la aplicación.
 
-–header: encabezado HTTP de origen REST de Windows-Package-Manager.
+–header: encabezado [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto) de origen REST de Windows-Package-Manager.
 
 –accept-source-agreements: usado para aceptar la licencia de acuerdos.
 
@@ -74,14 +74,14 @@ Muestra detalles de una especifica aplicación, incluyendo detalles de su fuente
 | Description | Descripción de la aplicación |
 | Homepage | Página inicial de la aplicación |
 | Licence | Licencia de la aplicación |
-| LicenceUrl | Url del fichero de licencia de la aplicación |
+| LicenceUrl | [Url](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) del fichero de licencia de la aplicación |
 
 ## Detalles instaladores
 
 | Valor | Descripción |
 | --- | --- |
 | Type | El tipo de instalador |
-| Download Url | Url del instalador |
+| Download [Url](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) | [Url](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme) del instalador |
 | Locale | Idioma del instalador |
 | SHA256 | Código SHA256 de la aplicación |
 

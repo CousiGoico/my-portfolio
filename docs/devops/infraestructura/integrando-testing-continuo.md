@@ -13,7 +13,7 @@ description: "Definiendo calidad Uno de los primeros objetivos de DevOps es incr
 
 ## Definiendo calidad
 
-Uno de los primeros objetivos de DevOps es incrementar el flujo de valor del usuario final. Para hacer despliegues más frecuentes, dos cosas son importantes: automatización y calidad.
+Uno de los primeros objetivos de [DevOps](../../otro/conceptos-tecnicos.md#devops) es incrementar el flujo de valor del usuario final. Para hacer despliegues más frecuentes, dos cosas son importantes: automatización y calidad.
 
 Es el momento de empezar a medir la calidad de los cambios. Esto permite abortar cambios que no tienen la suficente calidad.
 
@@ -88,7 +88,7 @@ Esos tipos de tests pueden ser comparados a lo largo de varios ejes: el tiempo t
 
 - Tests unitarios: son rápidos de escribir, y son ejecutados muy rápidos, a menudo en menos de un milisegundo. Testean el ámbito o alcance más pequeño en una aplicación, a menudo una clase o un método. Nunca es necesario cambiarlo.
 - Tests de integración: toma más tiempo para escribirlos ya que se ocupan de múltiples unidades que deben configurarse para trabajar juntas. La ejecución de esos tests debe mantenerse rápido, durando desde milisegundos hasta decenas de segundos, lo que significa que, cubrirán una gran parte del código y detectará defectos que son intorducidos con un cambio.
-- Tests de sistema: prueba un ensamblado completo o una aplicación.A menudo sueles ser API tests o tests automatizados de UI. Toman un rato crearlos ya que dependen de un despliegue para ejecutarse y a menudo requiere los ajustes iniciales en la base de datos o en otro almacen permanente. Pueden durar minutos su ejecución. El mínimo cambioen la interface puede causar que un conjunto de tests fallen. Pueden detectarse errores que tanto los tests unitarios y de integración no detectaría, ya que ellos ejecutan los tests del sistema ejecutandose.
+- Tests de sistema: prueba un ensamblado completo o una aplicación.A menudo sueles ser [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) tests o tests automatizados de UI. Toman un rato crearlos ya que dependen de un despliegue para ejecutarse y a menudo requiere los ajustes iniciales en la [base de datos](../../otro/conceptos-tecnicos.md#database-base-de-datos) o en otro almacen permanente. Pueden durar minutos su ejecución. El mínimo cambioen la interface puede causar que un conjunto de tests fallen. Pueden detectarse errores que tanto los tests unitarios y de integración no detectaría, ya que ellos ejecutan los tests del sistema ejecutandose.
 
 > Important
 >
@@ -122,9 +122,9 @@ Una clase imitada (mock) implementa la misma interface pero no tiene el comporta
     }
 ```
 
-Para instanciar esta clase en un test automatizado, la implementación de la inteface IMessageSneder es necesario. Para trabajar con la dependencia un framework de Mocks como [Moq](https://github.com/devlooped/moq)
+Para instanciar esta clase en un test automatizado, la implementación de la inteface IMessageSneder es necesario. Para trabajar con la dependencia un [framework](../../otro/conceptos-tecnicos.md#framework) de Mocks como [Moq](https://github.com/devlooped/moq)
 puede ser usado para tstear *WorkDiver*. En los eemplos [NUnit](https://nunit.org/)
-es usado como framework de testing.
+es usado como [framework](../../otro/conceptos-tecnicos.md#framework) de testing.
 
 ```
     [TestFixture]
@@ -213,7 +213,7 @@ En cada enfoque, falla la integración de tests que no bloquearán los merges de
 
 #### Tests de sistema
 
-Estos tests son para ejecutarlos contra una aplicacón ensamblada y en ejecución. Tiene dos nombres, API tests o UI tests. Puede tomar un largo tiempo ejecutarlos.
+Estos tests son para ejecutarlos contra una aplicacón ensamblada y en ejecución. Tiene dos nombres, [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) tests o UI tests. Puede tomar un largo tiempo ejecutarlos.
 
 > Tip
 >
@@ -248,7 +248,7 @@ Pruebas escritas (scripted testing) es una tecnica que es usada para minimizar e
 
 Una vez que el tests debe ser ejecutado es identificado, las pruebas de scripts manuales son escritas que describen cada paso que deben ser tomados durante la fase de ejecución posterior. Mientras esto toma más tiempo en preparar, todo esto asegura que la ejecución del tiempo gasta poco tiempo.
 
-Mientras eres responsable de la creación de casos, Azure DevOps te apoya en esto. Usando la herramienta Test Plans, puedes crear y registra los casos para una rápida ejecución posteriormente.
+Mientras eres responsable de la creación de casos, Azure [DevOps](../../otro/conceptos-tecnicos.md#devops) te apoya en esto. Usando la herramienta Test Plans, puedes crear y registra los casos para una rápida ejecución posteriormente.
 
 1. Abre el menu **Azure Test Plans**
 
@@ -303,9 +303,9 @@ Las pruebas exploratorias es una gran herramientas cuando el tiempo es limitado 
 
 #### Informan los resultados de pruebas manuales
 
-El informe indicaalgún defecto o otra incidencia encontrada. Debes intentar y reproducir la incidencia una vez más, intentando recordar como se ha generado el error, y escribir todos los pasos. Entonces, tnatos los resultados deseados como los no deseados deben ser descritos, pantallazos deben ser tomados y todo tiene que ser insertado en la traza de errores o en la herramienta de gestión de trabajo, como Azure DevOps.
+El informe indicaalgún defecto o otra incidencia encontrada. Debes intentar y reproducir la incidencia una vez más, intentando recordar como se ha generado el error, y escribir todos los pasos. Entonces, tnatos los resultados deseados como los no deseados deben ser descritos, pantallazos deben ser tomados y todo tiene que ser insertado en la traza de errores o en la herramienta de gestión de trabajo, como Azure [DevOps](../../otro/conceptos-tecnicos.md#devops).
 
-La extensión **Test & Feedback** de Azure DevOps te ayuda a hacer esto fácilmente. Esta simple extensión provee botones para grabar pantallazos o videos y anotar en ellos testos y dibujos. Una vez un error ha sido encontrado y documentado por una grabación, será automaticamente guardado en Azure Boards.
+La extensión **Test & Feedback** de Azure [DevOps](../../otro/conceptos-tecnicos.md#devops) te ayuda a hacer esto fácilmente. Esta simple extensión provee botones para grabar pantallazos o videos y anotar en ellos testos y dibujos. Una vez un error ha sido encontrado y documentado por una grabación, será automaticamente guardado en Azure Boards.
 
 > Important
 >

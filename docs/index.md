@@ -1,6 +1,6 @@
 # Mi Blog de Programación
 
-¡Bienvenido a mi blog! Aquí compartimos artículos prácticos sobre programación, desarrollo web, DevOps y más.
+¡Bienvenido a mi blog! Aquí compartimos artículos prácticos sobre programación, desarrollo web, [DevOps](otro/conceptos-tecnicos.md#devops) y más.
 
 ## 📚 Últimos Artículos
 
@@ -44,11 +44,7 @@ Este blog es completamente estático y está generado con [MKDocs](https://www.m
 - **Código con sintaxis**: Los ejemplos se destacan automáticamente
 - **Responsive design**: Se ve bien en móvil, tablet y desktop
 
-## 🤝 Contribuir
-
-¿Tienes ideas de artículos? Consulta la guía en el repositorio para saber cómo añadir nuevos artículos.
-
 ---
 
-**Última actualización:** 2024  
+**Última actualización:** 2026  
 **Powered by MKDocs & Material Theme**

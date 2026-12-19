@@ -10,16 +10,16 @@ Guía práctica para diseñar software con especificaciones ejecutables y asiste
 
 ## Introducción
 
-Specific-Driven Development (SDD), también conocido como *Spec-Driven Development*, es un enfoque donde la especificación es el artefacto principal del desarrollo: define comportamiento, contratos, restricciones y criterios de aceptación antes del código.
+Specific-Driven Development ([SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development)), también conocido como *[Spec-Driven Development](../otro/conceptos-tecnicos.md#sdd-spec-driven-development)*, es un enfoque donde la especificación es el artefacto principal del desarrollo: define comportamiento, contratos, restricciones y criterios de aceptación antes del código.
 
-Cuando trabajas con IA (Copilot, agentes de código o LLMs), SDD reduce la ambigüedad. En vez de pedir “haz una API de pedidos”, pides “implementa esta especificación con estos contratos, estos tests y estos criterios de no regresión”. El resultado suele ser más predecible, auditable y fácil de mantener.
+Cuando trabajas con IA (Copilot, agentes de código o LLMs), [SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development) reduce la ambigüedad. En vez de pedir “haz una [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) de pedidos”, pides “implementa esta especificación con estos contratos, estos tests y estos criterios de no regresión”. El resultado suele ser más predecible, auditable y fácil de mantener.
 
 ## Conceptos básicos
 
-En SDD con IA hay cuatro piezas clave:
+En [SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development) con IA hay cuatro piezas clave:
 
 1. **Especificación funcional**: qué debe hacer el sistema y qué no.
-2. **Contrato técnico**: formato de entradas/salidas (OpenAPI, JSON Schema, GraphQL SDL, Protobuf, etc.).
+2. **Contrato técnico**: formato de entradas/salidas (OpenAPI, [JSON](../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) Schema, GraphQL SDL, Protobuf, etc.).
 3. **Criterios verificables**: tests, ejemplos, casos límite y reglas de negocio.
 4. **Trazabilidad**: cada cambio de código enlaza con una decisión de especificación.
 
@@ -64,12 +64,12 @@ Este ciclo evita que la IA “adivine” el requisito. La especificación se con
 
 ### Paso 1: Definir el tipo de SDD adecuado
 
-Actualmente, en desarrollo con IA se usan varias variantes de SDD. Elegir bien la variante evita prompts ambiguos y retrabajo.
+Actualmente, en desarrollo con IA se usan varias variantes de [SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development). Elegir bien la variante evita prompts ambiguos y retrabajo.
 
 #### 1) API-First SDD
 
 - La fuente de verdad es un contrato como OpenAPI.
-- Ideal para microservicios, integraciones y equipos frontend/backend separados.
+- Ideal para microservicios, integraciones y equipos frontend/[backend](../otro/conceptos-tecnicos.md#backend) separados.
 - La IA genera controladores, clientes y validadores a partir del contrato.
 
 **Comandos típicos**:
@@ -84,7 +84,7 @@ npx openapi-typescript-codegen --input openapi.yaml --output src/client
 
 #### 2) Schema-First SDD
 
-- La base es un esquema de datos: JSON Schema, Avro, Protobuf o GraphQL.
+- La base es un esquema de datos: [JSON](../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) Schema, Avro, Protobuf o GraphQL.
 - Útil cuando la estabilidad del dato es crítica (eventos, analítica, pipelines).
 - Facilita validación automática y compatibilidad hacia atrás.
 
@@ -127,13 +127,13 @@ Feature: Crear pedidos
 
 **Recomendación práctica**: en la mayoría de equipos funciona un enfoque híbrido:
 
-- API-First para contratos externos.
+- [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones)-First para contratos externos.
 - Behavior-First para reglas de negocio.
 - Policy-Driven para seguridad y cumplimiento.
 
 ### Paso 2: Implementar SDD con GitHub Spec Kit en profundidad
 
-GitHub Spec Kit puede entenderse como un patrón de trabajo en GitHub donde la especificación, el plan y las tareas guían a la IA durante todo el ciclo de desarrollo.
+[GitHub](../otro/conceptos-tecnicos.md#github) Spec Kit puede entenderse como un patrón de trabajo en [GitHub](../otro/conceptos-tecnicos.md#github) donde la especificación, el plan y las tareas guían a la IA durante todo el ciclo de desarrollo.
 
 #### Estructura recomendada del kit
 
@@ -201,7 +201,7 @@ touch .github/spec-kit/specs/2026-11-crear-pedidos/decisions.md
 touch .github/spec-kit/specs/2026-11-crear-pedidos/acceptance-tests.md
 ```
 
-En Windows PowerShell puedes usar:
+En Windows [PowerShell](../otro/conceptos-tecnicos.md#powershell) puedes usar:
 
 ```powershell
 New-Item -ItemType Directory -Force .github\spec-kit\specs\2026-11-crear-pedidos | Out-Null
@@ -307,7 +307,7 @@ gh pr create \
 - **Menos deriva funcional**: la IA trabaja contra una especificación estable.
 - **Más consistencia entre PRs**: todos usan la misma estructura de decisión.
 - **Revisión más rápida**: reviewers validan cumplimiento de spec, no solo estilo de código.
-- **Escalabilidad de equipo**: nuevos miembros entienden rápido qué se decidió y por qué.
+- **[Escalabilidad](../otro/conceptos-tecnicos.md#escalabilidad) de equipo**: nuevos miembros entienden rápido qué se decidió y por qué.
 
 #### Antipatrones frecuentes y corrección
 
@@ -334,17 +334,17 @@ gh pr create \
     Escribe especificaciones testables: evita frases como “rápido”, “robusto” o “fácil”. Sustitúyelas por umbrales y comportamientos verificables.
 
 !!! tip "Consejo"
-    Mantén un catálogo de prompts por tipo de tarea (API, migración, refactor, test) dentro de `.github/spec-kit/prompts/` para estandarizar resultados.
+    Mantén un catálogo de prompts por tipo de tarea ([API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones), migración, refactor, test) dentro de `.github/spec-kit/prompts/` para estandarizar resultados.
 
 !!! warning "Advertencia"
-    No conviertas SDD en burocracia. Si una spec no ayuda a decidir, implementar o validar, simplifícala. El objetivo es reducir incertidumbre, no producir documentación por producirla.
+    No conviertas [SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development) en burocracia. Si una spec no ayuda a decidir, implementar o validar, simplifícala. El objetivo es reducir incertidumbre, no producir documentación por producirla.
 
 !!! warning "Advertencia"
     Nunca delegues decisiones críticas de seguridad a prompts genéricos. Las políticas de seguridad deben estar explicitadas en la spec y validadas en CI.
 
 ## Conclusión
 
-SDD con IA mejora la calidad porque desplaza el foco desde “generar código rápido” hacia “generar código correcto contra una especificación clara”. Las variantes modernas (API-First, Schema-First, Behavior-First, Workflow-First y Policy-Driven) se pueden combinar según el contexto, y GitHub Spec Kit ofrece una forma práctica de operativizar ese enfoque dentro del flujo real de GitHub.
+[SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development) con IA mejora la calidad porque desplaza el foco desde “generar código rápido” hacia “generar código correcto contra una especificación clara”. Las variantes modernas ([API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones)-First, Schema-First, Behavior-First, Workflow-First y Policy-Driven) se pueden combinar según el contexto, y [GitHub](../otro/conceptos-tecnicos.md#github) Spec Kit ofrece una forma práctica de operativizar ese enfoque dentro del flujo real de [GitHub](../otro/conceptos-tecnicos.md#github).
 
 Si implementas el ciclo completo (spec -> plan -> tasks -> implementación IA -> validación -> review trazable), el valor más visible es que la velocidad de desarrollo no sacrifica control técnico.
 

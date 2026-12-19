@@ -25,13 +25,13 @@ El servicio Visión de Azure AI está diseñado para ayudarle a extraer informac
 - Reconocimiento óptico de caracteres: lectura del texto de la imagen.
 - Generación de miniaturas inteligentes: identificación de la región de interés principal en la imagen para crear una versión más pequeña en “miniatura”.
 
-Puede aprovisionar Visión de Azure AI como un recurso de servicio único, o bien puede usar la API de Visión de Azure AI en un recurso de varios servicios de Servicios de Azure AI.
+Puede aprovisionar Visión de Azure AI como un recurso de servicio único, o bien puede usar la [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) de Visión de Azure AI en un recurso de varios servicios de Servicios de Azure AI.
 
 [Lectura de texto en imágenes y documentos con el servicio Visión de Azure AI](https://learn.microsoft.com/es-es/training/modules/read-text-images-documents-with-computer-vision-service/)
 
 ## Análisis de una imagen
 
-Para analizar una imagen, puede usar el método REST de **Analyze Image** o el método equivalente en el SDK para su lenguaje de programación preferido, especificando las características visuales que quiere incluir en el análisis (y si selecciona categorías, si quiere incluir o no los detalles de celebridades o puntos de referencia). Este método devuelve un documento JSON que contiene la información solicitada.
+Para analizar una imagen, puede usar el método REST de **Analyze Image** o el método equivalente en el SDK para su lenguaje de programación preferido, especificando las características visuales que quiere incluir en el análisis (y si selecciona categorías, si quiere incluir o no los detalles de celebridades o puntos de referencia). Este método devuelve un documento [JSON](../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) que contiene la información solicitada.
 
 > Note
 >
@@ -64,7 +64,7 @@ Las características visuales disponibles se incluyen en la enumeración `Visual
 
 La especificación de las características visuales que desea analizar en la imagen determina qué información contendrá la respuesta. La mayoría de las respuestas contendrán un rectángulo de selección (si una ubicación de la imagen es razonable) o una puntuación de confianza (para características como etiquetas o subtítulos).
 
-La respuesta JSON para el análisis de imágenes es similar a este ejemplo, en función de las características solicitadas:
+La respuesta [JSON](../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) para el análisis de imágenes es similar a este ejemplo, en función de las características solicitadas:
 
 ```
     {

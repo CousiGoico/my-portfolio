@@ -10,15 +10,15 @@ Guía práctica para evolucionar software con IA de forma incremental, adaptable
 
 ## Introducción
 
-Organic-Driven Development (ODD) es un enfoque de desarrollo donde el sistema crece por iteraciones pequeñas, guiadas por señales reales: uso de usuarios, métricas de producción, fallos observados y aprendizaje continuo del equipo.
+[Organic-Driven Development](../otro/conceptos-tecnicos.md#odd-organic-driven-development) ([ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development)) es un enfoque de desarrollo donde el sistema crece por iteraciones pequeñas, guiadas por señales reales: uso de usuarios, métricas de producción, fallos observados y aprendizaje continuo del equipo.
 
-En desarrollo con IA, ODD es especialmente útil cuando el dominio cambia rápido o no existe una especificación estable al inicio. En vez de definir todo por adelantado, ODD prioriza hipótesis pequeñas, entregas frecuentes y adaptación continua.
+En desarrollo con IA, [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) es especialmente útil cuando el dominio cambia rápido o no existe una especificación estable al inicio. En vez de definir todo por adelantado, [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) prioriza hipótesis pequeñas, entregas frecuentes y adaptación continua.
 
-Mientras SDD fija una especificación fuerte al principio, ODD acepta que parte del conocimiento aparece durante la ejecución. Por eso ambos enfoques son complementarios.
+Mientras [SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development) fija una especificación fuerte al principio, [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) acepta que parte del conocimiento aparece durante la ejecución. Por eso ambos enfoques son complementarios.
 
 ## Conceptos básicos
 
-ODD con IA se apoya en cinco principios:
+[ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) con IA se apoya en cinco principios:
 
 1. **Incrementos pequeños**: cambios mínimos, frecuentes y reversibles.
 2. **Feedback temprano**: decisiones basadas en telemetría, tests y uso real.
@@ -26,7 +26,7 @@ ODD con IA se apoya en cinco principios:
 4. **Arquitectura adaptable**: diseño modular para cambiar sin romper todo.
 5. **Aprendizaje continuo**: cada iteración produce código y conocimiento reusable.
 
-Ejemplo de ciclo ODD en formato de hipótesis:
+Ejemplo de ciclo [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) en formato de hipótesis:
 
 ```yaml
 hypothesis: "Si reducimos fricción en onboarding, sube la activación un 10%"
@@ -48,7 +48,7 @@ decision:
 
 ### Paso 1: Definir un ciclo ODD operativo
 
-En ODD con IA, la unidad principal no es la “gran feature”, sino la **iteración verificable**. Cada iteración incluye:
+En [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) con IA, la unidad principal no es la “gran feature”, sino la **iteración verificable**. Cada iteración incluye:
 
 - hipótesis,
 - cambio acotado,
@@ -89,7 +89,7 @@ git push -u origin exp/onboarding-v2
 
 ### Paso 2: Aplicar ODD con IA en un flujo real
 
-Una secuencia práctica para usar ODD en un equipo con IA:
+Una secuencia práctica para usar [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) en un equipo con IA:
 
 1. Definir una hipótesis concreta de producto o técnica.
 2. Pedir a IA un cambio mínimo acotado (no una reescritura completa).
@@ -97,7 +97,7 @@ Una secuencia práctica para usar ODD en un equipo con IA:
 4. Activar mediante feature flag o rollout parcial.
 5. Evaluar resultados y decidir: escalar, ajustar o revertir.
 
-Ejemplo de prompt para IA en modo ODD:
+Ejemplo de prompt para IA en modo [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development):
 
 ```markdown
 Implementa un cambio mínimo para reducir abandono en el paso 2 del onboarding.
@@ -110,7 +110,7 @@ Restricciones:
 - Entregar plan de rollback.
 ```
 
-Diagrama de decisión ODD vs SDD:
+Diagrama de decisión [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) vs [SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development):
 
 ```mermaid
 flowchart TD
@@ -125,35 +125,35 @@ flowchart TD
 
 #### Relación entre ODD y SDD
 
-ODD no sustituye a SDD, y SDD no sustituye a ODD:
+[ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) no sustituye a [SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development), y [SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development) no sustituye a [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development):
 
-- **SDD** aporta precisión inicial, contratos y trazabilidad fuerte.
-- **ODD** aporta adaptación continua, exploración controlada y aprendizaje rápido.
+- **[SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development)** aporta precisión inicial, contratos y trazabilidad fuerte.
+- **[ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development)** aporta adaptación continua, exploración controlada y aprendizaje rápido.
 
 Patrón híbrido recomendado:
 
-- Usar SDD para partes críticas (contratos API, seguridad, compliance).
-- Usar ODD para optimizar UX, rendimiento funcional y decisiones de producto con incertidumbre.
+- Usar [SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development) para partes críticas (contratos [API](../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones), seguridad, compliance).
+- Usar [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) para optimizar UX, rendimiento funcional y decisiones de producto con incertidumbre.
 
 ## Mejores prácticas
 
 !!! tip "Consejo"
-    Mantén cada iteración ODD pequeña. Si no puedes validar el resultado en pocos días, probablemente el cambio es demasiado grande.
+    Mantén cada iteración [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) pequeña. Si no puedes validar el resultado en pocos días, probablemente el cambio es demasiado grande.
 
 !!! tip "Consejo"
-    Define guardrails técnicos antes del despliegue: error rate, latencia, consumo y estabilidad. Sin guardrails, ODD se vuelve ensayo y error sin control.
+    Define guardrails técnicos antes del despliegue: error rate, latencia, consumo y estabilidad. Sin guardrails, [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) se vuelve ensayo y error sin control.
 
 !!! warning "Advertencia"
-    Evita usar ODD como excusa para no diseñar. Aunque el enfoque sea evolutivo, cada iteración debe tener hipótesis, métricas y criterio de decisión.
+    Evita usar [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) como excusa para no diseñar. Aunque el enfoque sea evolutivo, cada iteración debe tener hipótesis, métricas y criterio de decisión.
 
 !!! warning "Advertencia"
-    No aceptes propuestas de IA sin validación. En ODD la velocidad importa, pero nunca por encima de pruebas y observabilidad.
+    No aceptes propuestas de IA sin validación. En [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) la velocidad importa, pero nunca por encima de pruebas y observabilidad.
 
 ## Conclusión
 
-ODD con IA permite evolucionar productos en entornos cambiantes con menor riesgo, porque convierte cada cambio en una hipótesis medible y reversible. Combinado con SDD, puedes mantener control técnico en las zonas críticas y flexibilidad en las zonas de aprendizaje.
+[ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) con IA permite evolucionar productos en entornos cambiantes con menor riesgo, porque convierte cada cambio en una hipótesis medible y reversible. Combinado con [SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development), puedes mantener control técnico en las zonas críticas y flexibilidad en las zonas de aprendizaje.
 
-En la práctica, los equipos más eficaces suelen operar con un modelo híbrido: SDD para “lo que debe ser exacto” y ODD para “lo que debe mejorar continuamente”.
+En la práctica, los equipos más eficaces suelen operar con un modelo híbrido: [SDD](../otro/conceptos-tecnicos.md#sdd-spec-driven-development) para “lo que debe ser exacto” y [ODD](../otro/conceptos-tecnicos.md#odd-organic-driven-development) para “lo que debe mejorar continuamente”.
 
 ---
 

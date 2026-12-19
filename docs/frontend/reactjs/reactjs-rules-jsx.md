@@ -31,7 +31,7 @@ Para devolver multiples elementos de un componente, envuelvelos en un tag. Puede
 
 2. **Cierra todos los tags**
 
-JSX requiere que los tags sean explicitamente cerrados. Las etiquetas como `<img>` que no tienen etiquetas de cierre, se deben establecer como `<img />`.
+[JSX](../../otro/conceptos-tecnicos.md#jsx) requiere que los tags sean explicitamente cerrados. Las etiquetas como `<img>` que no tienen etiquetas de cierre, se deben establecer como `<img />`.
 
 ```
     <>
@@ -50,7 +50,7 @@ JSX requiere que los tags sean explicitamente cerrados. Las etiquetas como `<img
 
 3. **Usa camelCase**
 
-JSX se convierte en JavaScript y los atributos escritos se convierten en claves de objetos JavaScript. En sus propios componentes, querrá leer los atributos como variables. Pero JavaScript tiene limitaciones en los nombres de variables, ya que no pueden contener guiones ni ser palabras reservadas como `class` (en su lugar debes usar className). Es el motivo por el que atributos en React están escritos en camelCase.
+[JSX](../../otro/conceptos-tecnicos.md#jsx) se convierte en [JavaScript](../../otro/conceptos-tecnicos.md#javascript) y los atributos escritos se convierten en claves de objetos [JavaScript](../../otro/conceptos-tecnicos.md#javascript). En sus propios componentes, querrá leer los atributos como variables. Pero [JavaScript](../../otro/conceptos-tecnicos.md#javascript) tiene limitaciones en los nombres de variables, ya que no pueden contener guiones ni ser palabras reservadas como `class` (en su lugar debes usar className). Es el motivo por el que atributos en [React](../../otro/conceptos-tecnicos.md#react) están escritos en camelCase.
 
 ```
     <img 
@@ -64,5 +64,5 @@ JSX se convierte en JavaScript y los atributos escritos se convierten en claves 
 
 ### Conversor de HTML a JSX
 
-Existe un conversor gratuito de HTML a JSX en la siguiente [web](https://transform.tools/html-to-jsx)
+Existe un conversor gratuito de HTML a [JSX](../../otro/conceptos-tecnicos.md#jsx) en la siguiente [web](https://transform.tools/html-to-jsx)
 .

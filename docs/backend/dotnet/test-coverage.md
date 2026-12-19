@@ -2,7 +2,7 @@
 
 **Author:** admin  
 **Date:** 19/04/2024  
-**Category:** C#
+**Category:** [C#](../../otro/conceptos-tecnicos.md#c)
 
 ## Tests and Coverage
 
@@ -12,13 +12,13 @@ En nuestro día a día necesitamos que nuestros proyectos sean fiables. Para que
 
 ### Frameworks de testing
 
-En C# conozco tres frameworks de testing (seguramente haya más):
+En [C#](../../otro/conceptos-tecnicos.md#c) conozco tres frameworks de testing (seguramente haya más):
 
-- **MSTest**: MSTest es el marco de pruebas de Microsoft para todos los lenguajes .NET. Es extensible y funciona con la CLI de .NET y Visual Studio.
+- **MSTest**: MSTest es el marco de pruebas de Microsoft para todos los lenguajes .NET. Es extensible y funciona con la [CLI](../../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) de .NET y Visual Studio.
 
 - **NUnit**: NUnit es un marco de pruebas unitarias para todos los lenguajes .Net. Inicialmente portada desde JUnit, la versión de producción actual, la versión 3, ha sido completamente reescrita con muchas características nuevas y soporte para una amplia gama de plataformas .NET.
 
-- **xUnit**: xUnit.net es una herramienta de prueba unitaria gratuita, de código abierto y centrada en la comunidad para .NET Framework. Escrito por el inventor original de NUnit v2, xUnit.net es la última tecnología para pruebas unitarias de C#, F#, VB.NET y otros lenguajes .NET. xUnit.net funciona con ReSharper, CodeRush, TestDriven.NET y Xamarin. Es parte de la Fundación .NET y opera según su código de conducta. Tiene licencia Apache 2 (una licencia aprobada por OSI).
+- **xUnit**: xUnit.net es una herramienta de prueba unitaria gratuita, de código abierto y centrada en la comunidad para .NET [Framework](../../otro/conceptos-tecnicos.md#framework). Escrito por el inventor original de NUnit v2, xUnit.net es la última tecnología para pruebas unitarias de [C#](../../otro/conceptos-tecnicos.md#c), F#, VB.NET y otros lenguajes .NET. xUnit.net funciona con ReSharper, CodeRush, TestDriven.NET y Xamarin. Es parte de la Fundación .NET y opera según su código de conducta. Tiene licencia Apache 2 (una licencia aprobada por OSI).
 
 ### Estructura de un test
 
@@ -36,7 +36,7 @@ Para crear un test se requiere crear una clase en la que crearemos unos métodos
 
 #### MSTest
 
-En el caso de usar este framework, estableceremos la etiqueta `[TestClass]` a la clase y la etiqueta `[TestMethod]` al método correspondiente.
+En el caso de usar este [framework](../../otro/conceptos-tecnicos.md#framework), estableceremos la etiqueta `[TestClass]` a la clase y la etiqueta `[TestMethod]` al método correspondiente.
 
 ```csharp
 [TestClass]
@@ -62,7 +62,7 @@ public class Bank {
 
 #### NUnit
 
-En el caso de usar este framework, estableceremos la etiqueta `[TestFixture]` a la clase y la etiqueta `[Test]` al método correspondiente.
+En el caso de usar este [framework](../../otro/conceptos-tecnicos.md#framework), estableceremos la etiqueta `[TestFixture]` a la clase y la etiqueta `[Test]` al método correspondiente.
 
 ```csharp
 [TestFixture]
@@ -90,7 +90,7 @@ public class PrimeService_IsPrimeShould
 
 #### xUnit
 
-En el caso de usar este framework, estableceremos la etiqueta `[Fact]` al método correspondiente.
+En el caso de usar este [framework](../../otro/conceptos-tecnicos.md#framework), estableceremos la etiqueta `[Fact]` al método correspondiente.
 
 ```csharp
 [Fact]
@@ -130,7 +130,7 @@ Este comando tiene varios argumentos útiles que podemos usar:
 
 ### Herramientas de cobertura de código
 
-- **Recopiladores de datos**: supervisan la ejecución de pruebas y recopilan información, en diversos formatos de salida como XML y JSON, sobre las series de pruebas.
+- **Recopiladores de datos**: supervisan la ejecución de pruebas y recopilan información, en diversos formatos de salida como [XML](../../otro/conceptos-tecnicos.md#xml-lenguaje-de-marcado-extensible) y [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript), sobre las series de pruebas.
 
 - **Generadores de pruebas**: usan los datos recopilados de las series de pruebas para generar informes, a menudo como HTML con estilo.
 
@@ -140,7 +140,7 @@ Este comando tiene varios argumentos útiles que podemos usar:
 
 #### Coverlet
 
-**Coverlet** es una alternativa de código abierto al recopilador integrado. Genera resultados de prueba como archivos XML de Cobertura legibles por usuarios, que luego se pueden usar para generar informes en HTML. A fin de usar Coverlet para la cobertura de código, un proyecto de prueba unitaria existente debe tener las dependencias de paquete [coverlet.msbuild](https://www.nuget.org/packages/coverlet.msbuild).
+**Coverlet** es una alternativa de código abierto al recopilador integrado. Genera resultados de prueba como archivos [XML](../../otro/conceptos-tecnicos.md#xml-lenguaje-de-marcado-extensible) de Cobertura legibles por usuarios, que luego se pueden usar para generar informes en HTML. A fin de usar Coverlet para la cobertura de código, un proyecto de prueba unitaria existente debe tener las dependencias de paquete [coverlet.msbuild](https://www.nuget.org/packages/coverlet.msbuild).
 
 #### Generador de informes
 
@@ -163,4 +163,4 @@ El informe resultante tendría el siguiente aspecto:
 - [GitHub Coverlet](https://github.com/coverlet-coverage/coverlet)
 - [GitHub ReportGenerator](https://github.com/danielpalme/ReportGenerator)
 
-**Tags:** C#, Cobertura, Coverage, Dotnet, MSTest, NUnit, Prueba unitaria, Testing, xUnit
+**Tags:** [C#](../../otro/conceptos-tecnicos.md#c), Cobertura, Coverage, Dotnet, MSTest, NUnit, Prueba unitaria, Testing, xUnit

@@ -17,7 +17,7 @@ El acceso a los recursos de servicios de Azure AI se restringe mediante claves d
 
 ### Regeneración de claves
 
-Debe volver a generar las claves periódicamente para protegerse frente al riesgo de que usuarios no autorizados compartan o accedan a estas claves. Puede regenerar claves mediante Azure Portal o mediante el comando de la interfaz de la línea de comandos (CLI) de Azure `az cognitiveservices account keys regenerate`.
+Debe volver a generar las claves periódicamente para protegerse frente al riesgo de que usuarios no autorizados compartan o accedan a estas claves. Puede regenerar claves mediante Azure Portal o mediante el comando de la interfaz de la línea de comandos ([CLI](../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos)) de Azure `az cognitiveservices account keys regenerate`.
 
 Cada servicio de AI se proporciona con dos claves, lo que le permite regenerar claves sin interrupción del servicio. Para realizar esta acción:
 
@@ -34,32 +34,32 @@ para regenerar claves en Azure Portal, puede hacer lo siguiente:
 
 ### Protección de las claves con Azure Key Vault
 
-Azure Key Vault es un servicio de Azure en el que puede almacenar secretos de forma segura (como contraseñas y claves). Se concede el acceso al almacén de claves a las entidades de seguridad, que se pueden considerar como identidades de usuario autenticadas mediante Microsoft Entra ID. Los administradores pueden asignar una entidad de seguridad a una aplicación (en cuyo caso se conoce como entidad de servicio) para definir una identidad administrada para la aplicación. A continuación, la aplicación puede usar esta identidad para acceder al almacén de claves y recuperar un secreto al que tiene acceso. Controlar el acceso al secreto de esta manera minimiza el riesgo de que se vea comprometido si se codifica de forma rígida en una aplicación o se guarda en un archivo de configuración.
+Azure Key Vault es un servicio de Azure en el que puede almacenar secretos de forma segura (como contraseñas y claves). Se concede el acceso al almacén de claves a las entidades de seguridad, que se pueden considerar como identidades de usuario autenticadas mediante [Microsoft Entra](../otro/conceptos-tecnicos.md#microsoft-entra) ID. Los administradores pueden asignar una entidad de seguridad a una aplicación (en cuyo caso se conoce como entidad de servicio) para definir una identidad administrada para la aplicación. A continuación, la aplicación puede usar esta identidad para acceder al almacén de claves y recuperar un secreto al que tiene acceso. Controlar el acceso al secreto de esta manera minimiza el riesgo de que se vea comprometido si se codifica de forma rígida en una aplicación o se guarda en un archivo de configuración.
 
 Puede almacenar las claves de suscripción de un recurso de servicios de AI en Azure Key Vault y asignar una identidad administrada a las aplicaciones cliente que necesitan usar el servicio. A continuación, las aplicaciones pueden recuperar la clave cuando sea necesario desde el almacén de claves, sin riesgo de exponerla a usuarios no autorizados.
 
 ### Autenticación basada en tokens
 
-Al usar la interfaz de REST, algunos servicios de AI admiten (o incluso requieren) la autenticación basada en tokens. En estos casos, la clave de suscripción se presenta en una solicitud inicial para obtener un token de autenticación, que tiene un período válido de 10 minutos. Las solicitudes posteriores deben presentar el token para validar que el autor de la llamada se ha autenticado.
+Al usar la interfaz de REST, algunos servicios de AI admiten (o incluso requieren) la [autenticación](../otro/conceptos-tecnicos.md#autenticacion) basada en tokens. En estos casos, la clave de suscripción se presenta en una solicitud inicial para obtener un [token](../otro/conceptos-tecnicos.md#token) de [autenticación](../otro/conceptos-tecnicos.md#autenticacion), que tiene un período válido de 10 minutos. Las solicitudes posteriores deben presentar el [token](../otro/conceptos-tecnicos.md#token) para validar que el autor de la llamada se ha autenticado.
 
 > Note
 >
-> Cuando se usa un SDK, este controla las llamadas para obtener y presentar un token.
+> Cuando se usa un SDK, este controla las llamadas para obtener y presentar un [token](../otro/conceptos-tecnicos.md#token).
 
 ### Autenticación de Microsoft Entra ID
 
-Los servicios de Azure AI admiten la autenticación de Microsoft Entra ID, lo que le permite conceder acceso a entidades de servicio específicas o identidades administradas para las aplicaciones y servicios que se ejecutan en Azure.
+Los servicios de Azure AI admiten la [autenticación](../otro/conceptos-tecnicos.md#autenticacion) de [Microsoft Entra](../otro/conceptos-tecnicos.md#microsoft-entra) ID, lo que le permite conceder acceso a entidades de servicio específicas o identidades administradas para las aplicaciones y servicios que se ejecutan en Azure.
 
 > Note
 >
-> Para obtener más información sobre las opciones de autenticación de servicios de AI, consulte la [Documentación de servicios de AI](https://learn.microsoft.com/es-es/azure/ai-services/authentication)
+> Para obtener más información sobre las opciones de [autenticación](../otro/conceptos-tecnicos.md#autenticacion) de servicios de AI, consulte la [Documentación de servicios de AI](https://learn.microsoft.com/es-es/azure/ai-services/authentication)
 > .
 
 #### Autenticación mediante entidades de servicio
 
 ##### Creación de un subdominio personalizado
 
-Puede crear un subdominio personalizado de diferentes maneras, como Azure Portal, la CLI de Azure o PowerShell.
+Puede crear un subdominio personalizado de diferentes maneras, como Azure Portal, la [CLI](../otro/conceptos-tecnicos.md#cli-interfaz-de-linea-de-comandos) de Azure o [PowerShell](../otro/conceptos-tecnicos.md#powershell).
 
 ```
     Set-AzContext -SubscriptionName <Your-Subscription-Name>
@@ -71,7 +71,7 @@ Una vez creado, el nombre del subdominio se devolverá en la respuesta.
 
 ##### Asignación de un rol a una entidad de servicio
 
-Asigne un rol a una entidad de servicio. Deberá registrar una aplicación. Para ello, ejecute el siguiente comando:
+Asigne un [rol](../otro/conceptos-tecnicos.md#rol) a una entidad de servicio. Deberá registrar una aplicación. Para ello, ejecute el siguiente comando:
 
 ```
     $SecureStringPassword = ConvertTo-SecureString -String <your-password> -AsPlainText -Force
@@ -87,7 +87,7 @@ Use el comando New-AzADServicePrincipal para crear una entidad de servicio y pro
     New-AzADServicePrincipal -ApplicationId <app-id>
 ```
 
-Asigne el rol Usuarios de Cognitive Services a la entidad de servicio mediante la ejecución de:
+Asigne el [rol](../otro/conceptos-tecnicos.md#rol) Usuarios de Cognitive Services a la entidad de servicio mediante la ejecución de:
 
 ```
     New-AzRoleAssignment -ObjectId <your-service-principal-object-id> -Scope <account-id> -RoleDefinitionName "Cognitive Services User"
@@ -107,7 +107,7 @@ A continuación, puede conceder acceso a los servicios de Azure AI en Azure Port
 1. Vaya al recurso de servicios de Azure AI que quiere conceder acceso a la identidad administrada de la máquina virtual.
 2. En el panel de información general, seleccione Control de acceso (IAM).
 3. Seleccione Agregar y, después, Agregar asignación de roles.
-4. En la pestaña Rol, seleccione Colaborador de Cognitive Services.
+4. En la pestaña [Rol](../otro/conceptos-tecnicos.md#rol), seleccione Colaborador de Cognitive Services.
 5. En la pestaña Miembros, en Asignar acceso a, seleccione Identidad administrada. Elija + Seleccionar miembros.
 6. Asegúrese de que la suscripción está seleccionada en el menú desplegable Suscripción. Y en Identidad administrada, seleccione Máquina virtual.
 7. Seleccione la máquina virtual de la lista y seleccione Seleccionar.

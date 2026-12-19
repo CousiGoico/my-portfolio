@@ -20,7 +20,7 @@ description: "Contenido Introducción Tipos de sitios web Alojamiento en su prop
 
 ## Introducción
 
-Puede alojar sitios web estáticos (con HTML, JS y CSS), en GitHub mediante su servicio GitHub Pages directamente desde un repositorio. Este servicio está disponible para los repositorios publicos en planes de precios Free y en repositorios publicos y privados para los planes de pago GitHub Pro, GitHub Team y GitHub Enteprise (Server y Cloud). Opcionalmente ejecuta los archivos a través de un proceso de compilación y publica un sitio web.
+Puede alojar sitios web estáticos (con HTML, JS y CSS), en [GitHub](../../otro/conceptos-tecnicos.md#github) mediante su servicio [GitHub](../../otro/conceptos-tecnicos.md#github) Pages directamente desde un repositorio. Este servicio está disponible para los repositorios publicos en planes de precios Free y en repositorios publicos y privados para los planes de pago [GitHub](../../otro/conceptos-tecnicos.md#github) Pro, [GitHub](../../otro/conceptos-tecnicos.md#github) Team y [GitHub](../../otro/conceptos-tecnicos.md#github) Enteprise (Server y [Cloud](../../otro/conceptos-tecnicos.md#cloud-computacion-en-la-nube)). Opcionalmente ejecuta los archivos a través de un proceso de compilación y publica un sitio web.
 
 ### Tipos de sitios web
 
@@ -32,11 +32,11 @@ Puede alojar sitios web estáticos (con HTML, JS y CSS), en GitHub mediante su s
 
 ### Alojamiento en su propio dominio personalizado
 
-Puede alojar su sitio en GitHub’s github.io dominio o su propio dominio personalizado.
+Puede alojar su sitio en [GitHub](../../otro/conceptos-tecnicos.md#github)’s [github](../../otro/conceptos-tecnicos.md#github).io dominio o su propio dominio personalizado.
 
 ### Recopilación de datos
 
-Cuando se visita un sitio de GitHub Pages, la dirección IP del visitante se registra y almacena por motivos de seguridad, independientemente de si el visitante ha iniciado sesión en GitHub o no. [Más información](https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement)
+Cuando se visita un sitio de [GitHub](../../otro/conceptos-tecnicos.md#github) Pages, la dirección IP del visitante se registra y almacena por motivos de seguridad, independientemente de si el visitante ha iniciado sesión en [GitHub](../../otro/conceptos-tecnicos.md#github) o no. [Más información](https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement)
 
 ## Referencias
 

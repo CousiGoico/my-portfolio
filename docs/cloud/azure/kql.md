@@ -22,11 +22,11 @@ description: "Indice ¿Qué es KQL? Instrucciones de consulta de usuario Operaci
 
 ### ¿Qué es KQL?
 
-Kusto Query Language (KQL) es un lenguaje, usado principalmente dentro de Azure, que se suele utilizar para consultar telemetría, métricas y registros con una compatibilidad profunda con la búsqueda y el análisis de texto, operadores y funciones de series temporales, análisis y agregación, geoespaciales, búsquedas de similitud vectorial y muchas otras construcciones de lenguaje que proporcionan el lenguaje más óptimo para el análisis de datos. Permite explorar los datos y descubrir patrones, identificar anomalías y valores atípicos, crear modelos estadísticos, … Es un lenguaje sencillo pero eficaz para consultar datos estructurados, semiestructurados y no estructurados. Es expresivo, fácil de leer y comprender la intención de la consulta, y está optimizado para las experiencias de creación. La consulta utiliza entidades de esquema que se organizan en una jerarquía similar a SQL.
+[Kusto Query Language](../../otro/conceptos-tecnicos.md#kql-kusto-query-language) ([KQL](../../otro/conceptos-tecnicos.md#kql-kusto-query-language)) es un lenguaje, usado principalmente dentro de Azure, que se suele utilizar para consultar telemetría, métricas y registros con una compatibilidad profunda con la búsqueda y el análisis de texto, operadores y funciones de series temporales, análisis y agregación, geoespaciales, búsquedas de similitud vectorial y muchas otras construcciones de lenguaje que proporcionan el lenguaje más óptimo para el análisis de datos. Permite explorar los datos y descubrir patrones, identificar anomalías y valores atípicos, crear modelos estadísticos, … Es un lenguaje sencillo pero eficaz para consultar datos estructurados, semiestructurados y no estructurados. Es expresivo, fácil de leer y comprender la intención de la [consulta](../../otro/conceptos-tecnicos.md#query-consulta), y está optimizado para las experiencias de creación. La [consulta](../../otro/conceptos-tecnicos.md#query-consulta) utiliza entidades de esquema que se organizan en una jerarquía similar a [SQL](../../otro/conceptos-tecnicos.md#sql-lenguaje-de-consulta-estructurado).
 
 #### ¿Qué es una consulta de Kusto?
 
-Una consulta de Kusto es una solicitud de solo lectura para procesar datos y devolver resultados. La solicitud se expresa en texto sin formato, utilizando un modelo de flujo de datos que es fácil de leer, crear y automatizar. Las consultas de Kusto se componen de una o varias instrucciones de consulta.
+Una [consulta](../../otro/conceptos-tecnicos.md#query-consulta) de Kusto es una solicitud de solo lectura para procesar datos y devolver resultados. La solicitud se expresa en texto sin formato, utilizando un modelo de flujo de datos que es fácil de leer, crear y automatizar. Las consultas de Kusto se componen de una o varias instrucciones de [consulta](../../otro/conceptos-tecnicos.md#query-consulta).
 
 ### Instrucciones de consulta de usuario
 
@@ -77,7 +77,7 @@ define un enlace entre un nombre y una expresión.
 
 Una instrucción [set](https://learn.microsoft.com/es-es/kusto/query/set-statement?view=microsoft-fabric)
 se utiliza para establecer una [propiedad de solicitud](https://learn.microsoft.com/es-es/kusto/api/rest/request-properties?view=microsoft-fabric)
-durante la duración de la consulta. En una consulta puede haber más de una instrucción set.
+durante la duración de la [consulta](../../otro/conceptos-tecnicos.md#query-consulta). En una [consulta](../../otro/conceptos-tecnicos.md#query-consulta) puede haber más de una instrucción set.
 
 - Sintaxis:
   **set** OptionName [**=** OptionValue]
@@ -157,7 +157,7 @@ Se usa para obtener los diferentes valores de una columna.
 
 #### Where
 
-Se usa para realizar filtros en la consulta.
+Se usa para realizar filtros en la [consulta](../../otro/conceptos-tecnicos.md#query-consulta).
 
 - Sintaxis:
   | **where** filter
@@ -232,7 +232,7 @@ Los operadores **project**y **extend** pueden crear columnas calculadas.
 
 #### summarize
 
-El operador **summarize** realiza agrupaciones de las filas en función de la clausula. Similar a un group by en SQL.
+El operador **summarize** realiza agrupaciones de las filas en función de la clausula. Similar a un group by en [SQL](../../otro/conceptos-tecnicos.md#sql-lenguaje-de-consulta-estructurado).
 
 - Sintaxis:
   | **summarize** common\_operator **by** column\_name
@@ -468,7 +468,7 @@ El operador **lookup** optimiza el rendimiento de las consultas en las que una t
 
 #### Join
 
-Las combinaciones también se pueden realizar en función de los resultados de la consulta de la misma tabla.
+Las combinaciones también se pueden realizar en función de los resultados de la [consulta](../../otro/conceptos-tecnicos.md#query-consulta) de la misma tabla.
 
 - Sintaxis:
   | **join** kind={innerunique|inner|leftouter|rightouter|fullouter|leftsemi|leftanti|anti|leftantisemi|rightsemi|rightanti|rightantisemi} (subquery)

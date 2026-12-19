@@ -2,9 +2,9 @@
 
 **Author:** Javier Cousiño  
 **Date:** 09/02/2024  
-**Category:** JavaScript
+**Category:** [JavaScript](../../otro/conceptos-tecnicos.md#javascript)
 
-Cuando estamos desarrollando un frontal web, hay ocasiones en las que necesitamos saber qué valor tiene una variable o mostrar un mensaje sin que el usuario lo vea. Para ello, solemos usar el objeto **console** de JavaScript. Este objeto estático tiene diferentes métodos con los que mostraremos textos u objetos JSON en la consola del navegador.
+Cuando estamos desarrollando un frontal web, hay ocasiones en las que necesitamos saber qué valor tiene una variable o mostrar un mensaje sin que el usuario lo vea. Para ello, solemos usar el objeto **console** de [JavaScript](../../otro/conceptos-tecnicos.md#javascript). Este objeto estático tiene diferentes métodos con los que mostraremos textos u objetos [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) en la consola del navegador.
 
 ## Métodos principales
 
@@ -42,7 +42,7 @@ console.error("Error: No se pudo completar la acción");
 
 ### console.table(jsonObj)
 
-Table es un método al que se le puede pasar un objeto JSON y te lo formatea en una tabla.
+Table es un método al que se le puede pasar un objeto [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript) y te lo formatea en una tabla.
 
 ```javascript
 const datos = [
@@ -130,8 +130,8 @@ console.log("%cFondo verde", "background-color: green; color: white; padding: 5p
 ## Referencias
 
 - [jsconsole](https://jsconsole.com/) - Simula una consola con la que puedes probar los comandos anteriormente indicados.
-- [console - Web APIs | MDN](https://developer.mozilla.org/en-US/docs/Web/API/console) - Información de los diferentes métodos que contiene la clase console de JavaScript.
+- [console - Web APIs | MDN](https://developer.mozilla.org/en-US/docs/Web/API/console) - Información de los diferentes métodos que contiene la clase console de [JavaScript](../../otro/conceptos-tecnicos.md#javascript).
 - [El súper poder de console.log 🔥 💪 (youtube.com)](https://www.youtube.com/watch?v=eP8amIx1mRE) - Vídeo del canal _Programación y más_ que inspira este post.
 - [El súper poder de console log 🔥 JavaScript](https://programacionymas.com/blog/super-console-log-javascript) - Post con el código e imágenes de lo anteriormente explicado.
 
-**Tags:** Browser, Chrome, Console, CSS, Debug, Edge, JavaScript, JSON, Log, Navegador, Trace
+**Tags:** Browser, Chrome, Console, CSS, Debug, Edge, [JavaScript](../../otro/conceptos-tecnicos.md#javascript), [JSON](../../otro/conceptos-tecnicos.md#json-notacion-de-objetos-de-javascript), Log, Navegador, Trace

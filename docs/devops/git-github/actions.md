@@ -20,13 +20,13 @@ description: "Contenido Introducción Eventos Ejemplo Referencias Introducción 
 
 ## Introducción
 
-Los GitHub Actions son flujos de trabajo de desarrollo de software que se guardan en tus repositorios como ficheros con extensión .yml. Puedes crear una gran variedad de flujos de trabajo, incluido CI/CD, totalmente personalizado.
+Los [GitHub](../../otro/conceptos-tecnicos.md#github) Actions son flujos de trabajo de desarrollo de software que se guardan en tus repositorios como ficheros con extensión .yml. Puedes crear una gran variedad de flujos de trabajo, incluido CI/CD, totalmente personalizado.
 
-Estos flujos de trabajo pueden ser ejecutados en tu máquina local o en GitHub.
+Estos flujos de trabajo pueden ser ejecutados en tu máquina local o en [GitHub](../../otro/conceptos-tecnicos.md#github).
 
 ### Plantillas
 
-Las plantillas de flujo de trabajo son plantillas que le ayudan a crear flujos de trabajo de GitHub Actions propios para un repositorio. Según la tecnologia que uses en el repositorio, GitHub te ofrece una lista de plantillas para dicha tecnologia.
+Las plantillas de flujo de trabajo son plantillas que le ayudan a crear flujos de trabajo de [GitHub](../../otro/conceptos-tecnicos.md#github) Actions propios para un repositorio. Según la tecnologia que uses en el repositorio, [GitHub](../../otro/conceptos-tecnicos.md#github) te ofrece una lista de plantillas para dicha tecnologia.
 
 - Implementación (CD)
 - Integración continua (CI)
@@ -40,20 +40,20 @@ Los activadores de los flujos de trabajo son eventos que ocasionan que se ejecut
 
 > Note
 >
-> No todos los eventos de webhook activan flujos de trabajo.
+> No todos los eventos de [webhook](../../otro/conceptos-tecnicos.md#webhook) activan flujos de trabajo.
 
 - Eventos que ocurren en el repositorio de su flujo de trabajo
-- Eventos que ocurren fuera de GitHub y desencadenan un repository\_dispatch evento en GitHub
+- Eventos que ocurren fuera de [GitHub](../../otro/conceptos-tecnicos.md#github) y desencadenan un repository\_dispatch evento en [GitHub](../../otro/conceptos-tecnicos.md#github)
 - Tiempos programados
 - Manual
 
 El proceso de la ejecución de un evento sería el siguiente:
 
-1. Un evento ourre en su repositorio. El evento tiene un compromiso asociado SHA y Git ref.
-2. GitHub busca en el directorio `.github/workflows` en la raíz de su repositiorio que estén presentes en la confirmación asociada SHA o Git ref del evento.
+1. Un evento ourre en su repositorio. El evento tiene un compromiso asociado SHA y [Git](../../otro/conceptos-tecnicos.md#git) ref.
+2. [GitHub](../../otro/conceptos-tecnicos.md#github) busca en el directorio `.github/workflows` en la raíz de su repositiorio que estén presentes en la confirmación asociada SHA o [Git](../../otro/conceptos-tecnicos.md#git) ref del evento.
 3. Se activa una ejecución de flujo de trabajo para cualquier flujo de trabajo que tenga `on:` valores que coinciden con el evento desencadenante. Algunos eventos también requieren que el archivo de flujo de trabajo esté presente en la rama predeterminada del repositorio para poder ejecutarse.
 
-Cuando se ejecuta un flujo de trabajo, GitHub establece el GITHUB\_SHA (compromiso SHA) y GITHUB\_REF (Git ref) variables de entorno en el entorno del corredor.
+Cuando se ejecuta un flujo de trabajo, [GitHub](../../otro/conceptos-tecnicos.md#github) establece el [GITHUB](../../otro/conceptos-tecnicos.md#github)\_SHA (compromiso SHA) y [GITHUB](../../otro/conceptos-tecnicos.md#github)\_REF ([Git](../../otro/conceptos-tecnicos.md#git) ref) variables de entorno en el entorno del corredor.
 
 Cuando usas el repositorio `GITHUB_TOKEN` para realizar tareas, eventos activados por el `GITHUB_TOKEN`, con la excepción de `workflow_dispatch` y repository\_dispatch, no creará una nueva ejecución de flujo de trabajo. Esto le impide crear accidentalmente ejecuciones de flujo de trabajo recursivas.
 
@@ -77,8 +77,8 @@ Cuando usas el repositorio `GITHUB_TOKEN` para realizar tareas, eventos activado
   - `pull_request_review_comment`: cuando se comenta en una revisión de PR.
 - Eventos relacionados con seguridad y configuración
 
-  - `workflow_dispatch`: permite ejecutar el workflow manualmente desde la interfaz de GitHub.
-  - `repository_dispatch`: permite ejecutar el workflow desde una solicitud HTTP externa.
+  - `workflow_dispatch`: permite ejecutar el workflow manualmente desde la interfaz de [GitHub](../../otro/conceptos-tecnicos.md#github).
+  - `repository_dispatch`: permite ejecutar el workflow desde una solicitud [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto) externa.
   - `schedule`: permite ejecutar workflows de forma programada (cron).
   - `workflow_call`: permite que un workflow sea llamado desde otro workflow.
   - `workflow_run`: se ejecuta después de que otro workflow se complete.
@@ -88,8 +88,8 @@ Cuando usas el repositorio `GITHUB_TOKEN` para realizar tareas, eventos activado
 
   - `release`: cuando se crea, edita o publica una nueva versión (release).
   - `package`: cuando se publica, actualiza o elimina un paquete.
-  - `pages_build`: cuando se construyen GitHub Pages.
-  - `pages_deployment`: cuando se despliega una página de GitHub Pages.
+  - `pages_build`: cuando se construyen [GitHub](../../otro/conceptos-tecnicos.md#github) Pages.
+  - `pages_deployment`: cuando se despliega una página de [GitHub](../../otro/conceptos-tecnicos.md#github) Pages.
 
 ## Elementos
 

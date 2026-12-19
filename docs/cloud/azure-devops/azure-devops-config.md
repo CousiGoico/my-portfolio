@@ -18,7 +18,7 @@ Los recursos se configuran en los siguientes niveles:
 - Proyecto
 - Organización
 
-Las opciones a configurar dependen del grupo de seguridad o rol administrativo.
+Las opciones a configurar dependen del grupo de seguridad o [rol](../../otro/conceptos-tecnicos.md#rol) administrativo.
 
 ## Configuración de usuario
 
@@ -91,8 +91,8 @@ Configuran los recursos para un proyecto y administran permisos en el nivel de p
   - Administración de grupos y grupos de implementación.
   - Establecer directivas de retención.
 - Repositorios, control de versiones de código
-  - Creación de repositorios de Git adicionales.
-  - Establecimiento de permisos de repositorios Git.
+  - Creación de repositorios de [Git](../../otro/conceptos-tecnicos.md#git) adicionales.
+  - Establecimiento de permisos de repositorios [Git](../../otro/conceptos-tecnicos.md#git).
   - Establecimiento de permisos de repositorios de TFVC.
   - Administrar directivas de rama.
   - Agregar directivas de Check-In de Control de versiones de Team Foundation(TFVC).
@@ -102,17 +102,17 @@ Configuran los recursos para un proyecto y administran permisos en el nivel de p
   - Establecimiento de permisos de prueba de nivel de ruta de acceso de área.
 - Wiki
   - Creación de una wiki para el proyecto.
-  - Publicación de un repositorio de Git en una wiki.
+  - Publicación de un repositorio de [Git](../../otro/conceptos-tecnicos.md#git) en una wiki.
   - Administrar permisos LÉAME y Wiki.
 - Extensiones
   - Solicitud de una extensión de Marketplace.
 - Configuración del equipo
   - Administración y configuración de herramientas de equipo.
   - Administrar notificaciones.
-- Conexiones de GitHub
-  - Conectar Azure Boards con GitHub.
-  - Instalación y configuración de Azure Boards aplicación para GitHub.
-  - Vinculación de confirmaciones, solicitudes de incorporación de cambios y problemas de GitHub a elementos de trabajo.
+- Conexiones de [GitHub](../../otro/conceptos-tecnicos.md#github)
+  - Conectar Azure Boards con [GitHub](../../otro/conceptos-tecnicos.md#github).
+  - Instalación y configuración de Azure Boards aplicación para [GitHub](../../otro/conceptos-tecnicos.md#github).
+  - Vinculación de confirmaciones, solicitudes de incorporación de cambios y problemas de [GitHub](../../otro/conceptos-tecnicos.md#github) a elementos de trabajo.
 - Conexiones de servicio
   - Administración de conexiones de servicio en Azure Pipelines
 

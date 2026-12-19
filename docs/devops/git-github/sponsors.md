@@ -19,7 +19,7 @@ description: "Contenido Introducción Acerca de GitHub Sponsors Acerca de GitHub
 
 ## Introducción
 
-Permite a la comunidad de desarrolladores apoyar financieramente al personal y organizaciones que diseñan, construyen y mantienen los proyectos de código abierto de los cuales dependen, directamente en GitHub
+Permite a la comunidad de desarrolladores apoyar financieramente al personal y organizaciones que diseñan, construyen y mantienen los proyectos de código abierto de los cuales dependen, directamente en [GitHub](../../otro/conceptos-tecnicos.md#github)
 
 ### Acerca de GitHub Sponsors
 
@@ -27,10 +27,10 @@ Puedes patrocinar a cualquiera que tenga un perfil de desarrollador patrocinado 
 
 Tu patrocinio compartirá la fecha de facturación de tu cuenta, así como el método de pago y el recibo.
 
-GitHub Sponsors no cobra ninguna cuota por patrocinio de las cuentas personales, así que el 100 % de estos patrocinios van a la organización o al desarrollador patrocinado. GitHub Sponsors cobra una cuota de hasta un 6 % por patrocinios de cuentas de la organización. La cuota del 6 % se divide entre lo siguiente:
+[GitHub](../../otro/conceptos-tecnicos.md#github) Sponsors no cobra ninguna cuota por patrocinio de las cuentas personales, así que el 100 % de estos patrocinios van a la organización o al desarrollador patrocinado. [GitHub](../../otro/conceptos-tecnicos.md#github) Sponsors cobra una cuota de hasta un 6 % por patrocinios de cuentas de la organización. La cuota del 6 % se divide entre lo siguiente:
 
 - 3 % de la cuota de procesamiento de tarjetas de crédito
-- 3 % de la cuota de procesamiento de servicios de GitHub
+- 3 % de la cuota de procesamiento de servicios de [GitHub](../../otro/conceptos-tecnicos.md#github)
 
 Las organizaciones pueden ahorrar el 3 % de la cuota de procesamiento de tarjetas de crédito cambiando a la facturación por patrocinios.
 
@@ -38,11 +38,11 @@ Las contribuciones incluyen, entre otras, informes de errores, evaluación de pr
 
 ### Acerca de GitHub Sponsors Matching Fund
 
-GitHub Sponsors Matching Fund tiene como objetivo beneficiar a los miembros de la comunidad que desarrollan software de código abierto que promueve las Guías de la comunidad de GitHub. Los pagos desde las organizaciones y hacia las organizaciones patrocinadas no son elegibles para GitHub Sponsors Matching Fund.
+[GitHub](../../otro/conceptos-tecnicos.md#github) Sponsors Matching Fund tiene como objetivo beneficiar a los miembros de la comunidad que desarrollan software de código abierto que promueve las Guías de la comunidad de [GitHub](../../otro/conceptos-tecnicos.md#github). Los pagos desde las organizaciones y hacia las organizaciones patrocinadas no son elegibles para [GitHub](../../otro/conceptos-tecnicos.md#github) Sponsors Matching Fund.
 
 Las donaciones entre los desarrolladores patrocinados no se empatarán.
 
-El GitHub Sponsors Matching Fund es un regalo diseñado para motivar el financiamiento comunitario del trabajo realizado en código abierto y está sujeto a términos y condiciones adicionales.
+El [GitHub](../../otro/conceptos-tecnicos.md#github) Sponsors Matching Fund es un regalo diseñado para motivar el financiamiento comunitario del trabajo realizado en código abierto y está sujeto a términos y condiciones adicionales.
 
 ## Referencias
 

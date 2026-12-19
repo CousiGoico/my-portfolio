@@ -20,9 +20,9 @@ Usa correctamente cada uno de los verbos [HTTP](../../otro/conceptos-tecnicos.md
 - PUT: actualización de recursos en su totalidad.
 - PATCH: actualiza parcialmente un recurso.
 - DELETE: elimina un recurso.
-- HEAD: consulta los metadatos de un recurso.
-- CONNECT: consulta la conectividad.
-- OPTIONS: consulta las opciones de una URL.
+- HEAD: [consulta](../../otro/conceptos-tecnicos.md#query-consulta) los metadatos de un recurso.
+- CONNECT: [consulta](../../otro/conceptos-tecnicos.md#query-consulta) la conectividad.
+- OPTIONS: [consulta](../../otro/conceptos-tecnicos.md#query-consulta) las opciones de una [URL](../../otro/conceptos-tecnicos.md#url-localizador-de-recursos-uniforme).
 - TRACE: realize un tests de conexión con el recurso.
 
 ## Códigos [HTTP](../../otro/conceptos-tecnicos.md#http-protocolo-de-transferencia-de-hipertexto)
@@ -37,8 +37,8 @@ Usa correctamente cada uno de los verbos [HTTP](../../otro/conceptos-tecnicos.md
 
 Es importante mantener un versionado de tu [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programación-de-aplicaciones), de tal manera, que tenga las siguientes cualidades:
 
-- Retrocompatibilidad: de esta manera, alguien que este usando una versión antigua de tu API no se le rompera.
-- Evolución y desarrollo: permite que el equipo de desarrollo avance o evolucione la API sin tener que modificar algo existente.
+- Retrocompatibilidad: de esta manera, alguien que este usando una versión antigua de tu [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) no se le rompera.
+- Evolución y desarrollo: permite que el equipo de desarrollo avance o evolucione la [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones) sin tener que modificar algo existente.
 - Deprecado: puedes indicar de una manera oficial y sencilla que un método se volvió antiguo e innecesario.
 
 ## Rutas
@@ -59,7 +59,7 @@ Correcto
 
 ## Filtrado y paginación
 
-Las buenas prácticas indican que tanto para el filtrado como para la paginación hay que usar las cadenas de consulta (QueryStrings).
+Las buenas prácticas indican que tanto para el filtrado como para la paginación hay que usar las cadenas de [consulta](../../otro/conceptos-tecnicos.md#query-consulta) (QueryStrings).
 
 ```
     GET https://api.es/students?first_name=Javier&sort=first_name&order=desc&offset=50&limit=50
@@ -100,10 +100,10 @@ Las buenas prácticas indican que tanto para el filtrado como para la paginació
 
 ## Seguridad
 
-- Limites: se debe establecer límites de llamadas a la API.
+- Limites: se debe establecer límites de llamadas a la [API](../../otro/conceptos-tecnicos.md#api-interfaz-de-programacion-de-aplicaciones).
 - Puertas de enlace: se podrán usar puertas de enlace para realizar contoles de tráfico y analisis.
 - HTTPS: conexión segura y cifrada.
-- Autenticación y autorización: implementación de un nivel de seguridad para autenticar y autorizar la llamada.
+- [Autenticación](../../otro/conceptos-tecnicos.md#autenticacion) y autorización: implementación de un nivel de seguridad para autenticar y autorizar la llamada.
 
 ## Referencias
 
