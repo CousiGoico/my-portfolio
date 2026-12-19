@@ -60,6 +60,11 @@ nav:
           - Componentes: frontend/reactjs/reactjs-components.md
           - Hooks: frontend/reactjs/reactjs-hooks.md
           - Reglas JSX: frontend/reactjs/reactjs-rules-jsx.md
+      - JavaScript:
+          - Console: frontend/javascript/javascript-console.md
+          - jQuery: frontend/javascript/jquery.md
+      - Blazor:
+          - QuickGrid: frontend/blazor/quickgrid-blazor.md
       - Angular: frontend/angular/angular.md
       - CSS Selectores: frontend/css/css-selectors.md
   - Backend:
@@ -67,16 +72,22 @@ nav:
       - .NET:
           - .NET: backend/dotnet/dotnet.md
           - Best Practices API: backend/dotnet/best-practices-api.md
+          - Buenas Prácticas WebAPI: backend/dotnet/buenas-practicas-webapi.md
           - Bot Telegram: backend/dotnet/bot-telegram.md
           - C# 12: backend/dotnet/csharp-12.md
+          - C# 13: backend/dotnet/csharp-13.md
+          - C# 14: backend/dotnet/csharp-14.md
+          - C# 15: backend/dotnet/csharp-15.md
           - DateOnly y TimeOnly: backend/dotnet/dateonly-timeonly.md
           - RESTful: backend/dotnet/restful.md
+          - Test y Cobertura: backend/dotnet/test-coverage.md
       - Postman:
           - Variables: backend/postman/postman-variables.md
           - Workspaces: backend/postman/postman-workspaces.md
   - Cloud:
       - Azure:
           - App Configuration: cloud/azure/app-configuration.md
+          - App Service: cloud/azure/azure-app-service.md
           - Azure Container Instances: cloud/azure/azure-container-instances.md
           - Azure Container Registry: cloud/azure/azure-container-registry.md
           - Azure Containers: cloud/azure/azure-containers.md

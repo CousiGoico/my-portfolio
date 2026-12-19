@@ -1,0 +1,5 @@
+# Private images directory
+# These images are not committed to the repository
+*
+!.gitignore
+!README.md
