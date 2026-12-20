@@ -23,7 +23,6 @@ theme:
         name: Cambiar a modo claro
   features:
     - navigation.tabs
-    - navigation.instant
     - navigation.tracking
     - content.code.copy
     - content.tooltips
@@ -33,6 +32,80 @@ theme:
 plugins:
   - search:
       lang: es
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: es
+          default: true
+          name: Español
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_name: CousiBlog - My Programming Blog
+          site_description: Programming, DevOps and web development blog
+          copyright: Copyright &copy; 2026 My Programming Blog
+          nav_translations:
+            Mi Blog de Programación: My Programming Blog
+            Frontend: Frontend
+            Backend: Backend
+            Cloud: Cloud
+            IA: AI
+            DevOps: DevOps
+            Referencia y Herramientas: Reference and Tools
+            Glosario: Glossary
+            Python: Python
+            .NET: .NET
+            Postman: Postman
+            React: React
+            React.js: React.js
+            Componentes: Components
+            Hooks: Hooks
+            Reglas JSX: JSX Rules
+            JavaScript: JavaScript
+            Console: Console
+            jQuery: jQuery
+            Blazor: Blazor
+            Angular: Angular
+            CSS Selectores: CSS Selectors
+            Buenas Prácticas WebAPI: Web API Best Practices
+            Bot Telegram: Telegram Bot
+            DateOnly y TimeOnly: DateOnly and TimeOnly
+            RESTful: RESTful
+            Test y Cobertura: Testing and Coverage
+            Variables: Variables
+            Workspaces: Workspaces
+            Azure: Azure
+            Azure DevOps: Azure DevOps
+            App Configuration: App Configuration
+            App Service: App Service
+            Microsoft Entra: Microsoft Entra
+            KQL: KQL
+            Rendimiento de Aplicación: Application Performance
+            Configuración: Configuration
+            Diagramas Mermaid: Mermaid Diagrams
+            CLI: CLI
+            Docker: Docker
+            Infraestructura y Soluciones: Infrastructure and Solutions
+            Infraestructura como Código: Infrastructure as Code
+            Testing Continuo: Continuous Testing
+            Base de Datos en DevOps: Databases in DevOps
+            Git y GitHub: Git and GitHub
+            GitHub CLI: GitHub CLI
+            GitHub Foundations: GitHub Foundations
+            Código Abierto: Open Source
+            Introducción a Git: Introduction to Git
+            Introducción a GitHub: Introduction to GitHub
+            Pull Request: Pull Request
+            Markdown: Markdown
+            YAML: YAML
+            VS Code: VS Code
+            Winget: Winget
+            Hábitos: Habits
+            Conceptos Técnicos: Technical Concepts
   - blog:
       blog_dir: .
       categories_file: null
