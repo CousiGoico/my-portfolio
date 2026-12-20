@@ -110,6 +110,9 @@ plugins:
       blog_dir: .
       categories_file: null
 
+extra_javascript:
+  - assets/javascripts/language-links.js
+
 markdown_extensions:
   - admonition
   - codehilite:
